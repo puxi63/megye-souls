@@ -1,0 +1,20 @@
+{
+  "name": "twohand_shoulder_sword",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-41,-9.75,-60.09]],[2,[-41,-9.75,-60.09]]],
+    "lowerarm_l": [[0,[-49.56,-21.67,-39.23]],[2,[-49.56,-21.67,-39.23]]],
+    "hand_l": [[0,[63.93,-46.13,26.64]],[2,[63.93,-46.13,26.64]]],
+    "clavicle_r": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_r": [[0,[-20.49,9.87,20.97]],[2,[-20.49,9.87,20.97]]],
+    "lowerarm_r": [[0,[-81.5,15.99,65.75]],[2,[-81.5,15.99,65.75]]],
+    "hand_r": [[0,[-21.48,26.63,-6.7]],[2,[-21.48,26.63,-6.7]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17b generated (tools/animedit/gen/hero-attacks.mjs, hero-attack-specs-w17b.mjs)","weapon":"ranger-sword","note":"W-10d: the sword in both hands, resting on the right shoulder (the blade back and up, the edge up, the pommel forward-low)"}
+}
