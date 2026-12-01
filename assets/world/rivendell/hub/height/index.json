@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "area": "rivendell/hub",
+ "generated": "tools/terrainbake/bake.mjs from layout.json — do not edit",
+ "tileSize": 64,
+ "samples": 65,
+ "base": 0,
+ "scale": 0.0025,
+ "layout": "rows from the north edge (map y max = world z min), columns west to east; tile (tx, ty) in MAP tile coordinates; world X = x, Z = -y, world tile tz = -ty - 1",
+ "tx": [
+  15,
+  18
+ ],
+ "ty": [
+  5,
+  12
+ ],
+ "splat": {
+  "size": 128,
+  "layers": [
+   "grass",
+   "chalk",
+   "soil",
+   "rock"
+  ],
+  "encoding": "RGB = grass, chalk, soil; rock = 1 - R - G - B; texel k at k * 64 / 127 m"
+ },
+ "holesIndex": "cell = row * 64 + column (rows from the north)",
+ "tiles": [
+  {
+   "tx": 15,
+   "ty": 5,
+   "min": 6.822,
+   "max": 31.24
+  },
+  {
+   "tx": 16,
+   "ty": 5,
+   "min": 8.947,
+   "max": 32
+  },
+  {
+   "tx": 17,
+   "ty": 5,
+   "min": 14.42,
+   "max": 62.37
+  },
+  {
+   "tx": 18,
+   "ty": 5,
+   "min": 33.928,
+   "max": 91.213
+  },
+  {
+   "tx": 15,
+   "ty": 6,
+   "min": 24.495,
+   "max": 77.713
+  },
+  {
+   "tx": 16,
+   "ty": 6,
+   "min": 29.71,
+   "max": 77.42
+  },
+  {
+   "tx": 17,
+   "ty": 6,
+   "min": 31.123,
+   "max": 92.547
+  },
+  {
+   "tx": 18,
+   "ty": 6,
+   "min": 62.37,
+   "max": 122.073
+  },
+  {
+   "tx": 15,
+   "ty": 7,
+   "min": 73.4,
+   "max": 118.773
+  },
+  {
+   "tx": 16,
+   "ty": 7,
+   "min": 73.748,
+   "max": 119.075
+  },
+  {
+   "tx": 17,
+   "ty": 7,
+   "min": 74.155,
+   "max": 126.338
+  },
+  {
+   "tx": 18,
+   "ty": 7,
+   "min": 92.547,
+   "max": 140.748
+  },
+  {
+   "tx": 15,
+   "ty": 8,
+   "min": 78.325,
+   "max": 120.053
+  },
+  {
+   "tx": 16,
+   "ty": 8,
+   "min": 73.11,
+   "max": 120.055
+  },
+  {
+   "tx": 17,
+   "ty": 8,
+   "min": 78.213,
+   "max": 126.938
+  },
+  {
+   "tx": 18,
+   "ty": 8,
+   "min": 108.39,
+   "max": 141.045
+  },
+  {
+   "tx": 15,
+   "ty": 9,
+   "min": 49.9,
+   "max": 99.52
+  },
+  {
+   "tx": 16,
+   "ty": 9,
+   "min": 49.9,
+   "max": 78.37
+  },
+  {
+   "tx": 17,
+   "ty": 9,
+   "min": 49.9,
+   "max": 108.39
+  },
+  {
+   "tx": 18,
+   "ty": 9,
+   "min": 49.9,
+   "max": 129.447
+  },
+  {
+   "tx": 15,
+   "ty": 10,
+   "min": 54,
+   "max": 72.267
+  },
+  {
+   "tx": 16,
+   "ty": 10,
+   "min": 54,
+   "max": 56.4
+  },
+  {
+   "tx": 17,
+   "ty": 10,
+   "min": 54,
+   "max": 56.4
+  },
+  {
+   "tx": 18,
+   "ty": 10,
+   "min": 49.9,
+   "max": 102.422
+  },
+  {
+   "tx": 15,
+   "ty": 11,
+   "min": 54,
+   "max": 89.75
+  },
+  {
+   "tx": 16,
+   "ty": 11,
+   "min": 56.4,
+   "max": 58.8
+  },
+  {
+   "tx": 17,
+   "ty": 11,
+   "min": 56.4,
+   "max": 58.8
+  },
+  {
+   "tx": 18,
+   "ty": 11,
+   "min": 49.9,
+   "max": 108.748
+  },
+  {
+   "tx": 15,
+   "ty": 12,
+   "min": 54,
+   "max": 100.407
+  },
+  {
+   "tx": 16,
+   "ty": 12,
+   "min": 58.8,
+   "max": 92.263
+  },
+  {
+   "tx": 17,
+   "ty": 12,
+   "min": 58.8,
+   "max": 92.85
+  },
+  {
+   "tx": 18,
+   "ty": 12,
+   "min": 49.9,
+   "max": 113.755
+  }
+ ],
+ "openings": [],
+ "lightmaps": false,
+ "lowpoly": true
+}
