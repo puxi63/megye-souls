@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "generated": "tools/mapbake/mapbake.mjs — do not edit",
+ "id": "shire-proto",
+ "hu": "Hobbitfalva",
+ "saveArea": "shire",
+ "pxPerM": 8,
+ "world": {
+  "x0": -78,
+  "z0": -70,
+  "x1": 78,
+  "z1": 62
+ },
+ "fog": {
+  "cell": 8,
+  "cols": 20,
+  "rows": 17
+ },
+ "fires": [
+  {
+   "id": "wp-mill",
+   "hu": "A malom lámpása",
+   "x": 4.2,
+   "z": -24.6,
+   "hero": {
+    "x": 5.2,
+    "z": -21.8,
+    "yaw": 0.3142
+   }
+  }
+ ],
+ "gates": [
+  {
+   "id": "k1",
+   "x": -43.5,
+   "z": -10
+  },
+  {
+   "id": "boss",
+   "x": 15,
+   "z": 8.1
+  }
+ ],
+ "zones": [
+  {
+   "hu": "Hobbitfalva",
+   "x": 0,
+   "z": -36,
+   "size": "l"
+  },
+  {
+   "hu": "a Domb",
+   "x": 34,
+   "z": -56,
+   "size": "m"
+  },
+  {
+   "hu": "a Víz",
+   "x": -64,
+   "z": 4.8,
+   "size": "m",
+   "water": true
+  },
+  {
+   "hu": "a malom",
+   "x": -28,
+   "z": -12,
+   "size": "s"
+  }
+ ],
+ "w": 1248,
+ "h": 1056,
+ "image": "map.webp",
+ "quality": 0.86,
+ "bytes": 69664
+}

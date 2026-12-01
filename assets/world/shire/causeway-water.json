@@ -1,0 +1,22 @@
+{
+ "format": "souls-shire-water-1",
+ "about": "W-40f: the Brandywine at the Bucklebury Ferry (one flat ribbon), from tools/shire/gen-causeway.mjs",
+ "bodies": [
+  {
+   "name": "brandywine",
+   "level": 3.4,
+   "width": 78,
+   "flow": 0.18,
+   "path": [
+    [
+     1258,
+     64
+    ],
+    [
+     1258,
+     768
+    ]
+   ]
+  }
+ ]
+}

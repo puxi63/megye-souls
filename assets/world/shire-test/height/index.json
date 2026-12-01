@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "area": "shire-test",
+ "generated": "tools/terrainbake/bake.mjs from layout.json — do not edit",
+ "tileSize": 64,
+ "samples": 65,
+ "base": -32,
+ "scale": 0.002,
+ "layout": "rows from the north edge (map y max = world z min), columns west to east; tile (tx, ty) in MAP tile coordinates; world X = x, Z = -y, world tile tz = -ty - 1",
+ "tx": [
+  40,
+  42
+ ],
+ "ty": [
+  40,
+  42
+ ],
+ "splat": {
+  "size": 128,
+  "layers": [
+   "grass",
+   "chalk",
+   "soil",
+   "rock"
+  ],
+  "encoding": "RGB = grass, chalk, soil; rock = 1 - R - G - B; texel k at k * 64 / 127 m"
+ },
+ "holesIndex": "cell = row * 64 + column (rows from the north)",
+ "tiles": [
+  {
+   "tx": 40,
+   "ty": 40,
+   "min": 8.314,
+   "max": 11.528
+  },
+  {
+   "tx": 41,
+   "ty": 40,
+   "min": 8.312,
+   "max": 11.124
+  },
+  {
+   "tx": 42,
+   "ty": 40,
+   "min": 8.288,
+   "max": 11.562
+  },
+  {
+   "tx": 40,
+   "ty": 41,
+   "min": 10.912,
+   "max": 14.622
+  },
+  {
+   "tx": 41,
+   "ty": 41,
+   "min": 10.66,
+   "max": 17.726
+  },
+  {
+   "tx": 42,
+   "ty": 41,
+   "min": 10.732,
+   "max": 15.26
+  },
+  {
+   "tx": 40,
+   "ty": 42,
+   "min": 11.454,
+   "max": 12.578
+  },
+  {
+   "tx": 41,
+   "ty": 42,
+   "min": 11.504,
+   "max": 23.834
+  },
+  {
+   "tx": 42,
+   "ty": 42,
+   "min": 11.5,
+   "max": 15.882
+  }
+ ],
+ "openings": [],
+ "lightmaps": false,
+ "lowpoly": true
+}

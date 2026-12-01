@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "area": "shire-test",
+  "about": "W-31: a small Shire-like test area for the low-poly terrain (TERV-2 4.1; the W-PROTO Hobbiton corner as a model): a rounded hill with a terrace bank in the north, a path from the hill down to a stream (the stand-in Water) with muddy banks, a branch path west, a farm track east, a knoll and a rock patch. 3 x 3 tiles far from the Barrow-downs coordinates (no zone or local preset of that slice applies). Map metres: x east, y north; world X = x, Z = -y. Re-bake after an edit: node tools/terrainbake/bake.mjs --area shire-test",
+  "seed": 4031,
+  "tiles": { "tx": [40, 42], "ty": [40, 42], "size": 64 },
+  "quant": { "base": -32, "scale": 0.002 },
+  "base": {
+    "about": "gently rolling farmland, h 10-13",
+    "x0": 2496, "y0": 2496, "step": 64,
+    "rows": [
+      [11, 11, 10.5, 10.5, 11, 11.5],
+      [11, 11, 10.5, 10.5, 11, 11.5],
+      [11.5, 11.5, 11, 11, 11.5, 12],
+      [12, 12, 11.5, 11.5, 12, 12.5],
+      [12.5, 12.5, 12, 12, 12.5, 13],
+      [12.5, 12.5, 12, 12, 12.5, 13]
+    ],
+    "noise": [{ "amp": 0.9, "wavelength": 48, "octaves": 3 }]
+  },
+  "features": [
+    { "id": "the Hill (Domb): a rounded hill north of the path's start", "shape": { "type": "circle", "c": [2662, 2712], "r": 44 }, "mode": "add", "height": 12, "flat": 0.12, "warp": 6 },
+    { "id": "a knoll west of the path", "shape": { "type": "circle", "c": [2604, 2662], "r": 20 }, "mode": "add", "height": 3.5, "warp": 4 },
+    { "id": "a garden terrace on the hill's south-east foot (a steep turf bank)", "shape": { "type": "rect", "c": [2694, 2672], "half": [11, 6], "round": 3 }, "profile": [[0, 15.2]], "edge": 2.2, "mode": "max" },
+    { "id": "the stream bed (the stand-in Water), west to east", "shape": { "type": "polyline", "r": 3.5, "points": [[2552, 2598], [2596, 2604], [2636, 2596], [2676, 2590], [2716, 2598], [2760, 2606]] }, "profile": [[0, 8.4], [2.5, 8.9]], "edge": 7, "mode": "min", "warp": 2 },
+    { "id": "the path, sunk a little into the ground (the hill foot → bridge point; on the hill itself it is only painted)", "shape": { "type": "polyline", "r": 1.1, "auto": 6, "points": [[2662, 2668], [2654, 2648], [2660, 2628], [2664, 2612]] }, "profile": [[0, "V-0.15"]], "edge": 1.6, "mode": "min" }
+  ],
+  "detail": { "about": "low noise over everything", "amp": 0.22, "wavelength": 16, "octaves": 3, "quiet": [] },
+  "openings": [],
+  "lightmaps": false,
+  "splat": {
+    "layers": ["grass", "chalk", "soil", "rock"],
+    "about": "Shire meaning of the layers: chalk = the dusty path (ösvény), soil = mud / bare earth, rock = stone",
+    "chalkSlope": [72, 85],
+    "grassWalls": [],
+    "paths": [
+      { "id": "main path: hill door → stream", "layer": "chalk", "width": 2.4, "jitter": 0.05, "points": [[2660, 2688], [2662, 2668], [2654, 2648], [2660, 2628], [2664, 2610]] },
+      { "id": "branch west to the knoll", "layer": "chalk", "width": 1.8, "jitter": 0.05, "strength": 0.95, "points": [[2656, 2650], [2636, 2646], [2616, 2640], [2590, 2642], [2560, 2648]] },
+      { "id": "farm track east (two wheel ruts of earth)", "layer": "soil", "width": 3.2, "jitter": 0.08, "strength": 0.9, "points": [[2662, 2630], [2690, 2634], [2720, 2630], [2760, 2626]] }
+    ],
+    "areas": [
+      { "id": "muddy stream banks", "layer": "soil", "shape": { "type": "polyline", "r": 5.2, "points": [[2552, 2598], [2596, 2604], [2636, 2596], [2676, 2590], [2716, 2598], [2760, 2606]] }, "soft": 1.2, "noise": 7, "fill": 0.15, "strength": 0.95 },
+      { "id": "a rock outcrop on the hill's west flank", "layer": "rock", "shape": { "type": "circle", "c": [2630, 2700], "r": 3.2 }, "soft": 0.8, "noise": 3, "fill": 0.3 },
+      { "id": "a trodden mud patch at the path fork", "layer": "soil", "shape": { "type": "circle", "c": [2655, 2649], "r": 2.6 }, "soft": 0.8, "noise": 3, "fill": 0.2, "strength": 0.8 }
+    ]
+  },
+  "checks": { "about": "no TERV heights for a test area", "points": [] },
+  "lowpoly": { "about": "the TERV-2 4.1 Shire palette (src/world/lowpoly.js DEFAULT_LOWPOLY); overrides go here" }
+}

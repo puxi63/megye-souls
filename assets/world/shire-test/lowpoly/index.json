@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "area": "shire-test",
+ "generated": "tools/terrainbake/bake.mjs (lowpoly.mjs) from layout.json `lowpoly` — do not edit",
+ "encoding": "lowpoly/<tx>_<ty>.png: 128 x 128 RGB, corner-aligned like the splat; R dry, G lush, B flower patch (edge at 0.5)",
+ "config": {
+  "palette": {
+   "grassDark": "#4d7a3e",
+   "grass": "#6f9a4c",
+   "grassLight": "#6f9b47",
+   "bank": "#7b6a48",
+   "path": "#9a7b55",
+   "mud": "#6b5840",
+   "rock": "#9c968a",
+   "dry": "#879a50",
+   "lush": "#3f6b3a",
+   "flower": "#9fb05a",
+   "pathEdge": "#7f8a4a",
+   "shore": "#5d6a45",
+   "bankGrass": "#3d6236"
+  },
+  "heightRange": [
+   8.29,
+   23.83
+  ],
+  "heightK": 0.3,
+  "macroK": 0.35,
+  "jitterK": 0.14,
+  "jitterFade": 56,
+  "slopeK": 0.55,
+  "bankSlope": [
+   0.3,
+   0.36
+  ],
+  "soilSlope": [
+   0.5,
+   0.56
+  ],
+  "wornK": 0.14,
+  "pathEdge": 0.22,
+  "patchK": [
+   0.2,
+   0.9,
+   0.45
+  ],
+  "paint": {
+   "dry": {
+    "scale": 22,
+    "cover": 0.12,
+    "slope": [
+     0.18,
+     0.3
+    ],
+    "high": 0.55
+   },
+   "lush": {
+    "scale": 18,
+    "cover": 0.22,
+    "low": 0.45
+   },
+   "flower": {
+    "scale": 5,
+    "cover": 0.06,
+    "cluster": 34,
+    "clusterCover": 0.35
+   },
+   "pathClear": 1.6
+  },
+  "about": "the TERV-2 4.1 Shire palette (src/world/lowpoly.js DEFAULT_LOWPOLY); overrides go here"
+ },
+ "stats": {
+  "tiles": 9,
+  "heightRange": [
+   8.29,
+   23.83
+  ],
+  "snapped": 27462,
+  "kept": 762,
+  "snapShare": 0.973,
+  "thresholds": {
+   "dry": 0.1818,
+   "lush": 0.3177,
+   "flower": 0.4479
+  }
+ }
+}

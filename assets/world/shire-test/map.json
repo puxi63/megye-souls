@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "generated": "tools/mapbake/mapbake.mjs — do not edit",
+ "id": "shire-test",
+ "hu": "Megye-tesztterület",
+ "saveArea": "shire-test",
+ "pxPerM": 6,
+ "world": {
+  "x0": 2560,
+  "z0": -2752,
+  "x1": 2752,
+  "z1": -2560
+ },
+ "fog": {
+  "cell": 8,
+  "cols": 24,
+  "rows": 24
+ },
+ "fires": [],
+ "gates": [],
+ "zones": [],
+ "w": 1152,
+ "h": 1152,
+ "image": "map.webp",
+ "quality": 0.86,
+ "bytes": 95562
+}
