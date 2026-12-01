@@ -1,0 +1,24 @@
+{
+  "name": "bd_common_flinch_r",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 16,
+  "loop": false,
+  "additive": true,
+  "keys": {
+    "hips": [[0,[0,0,0],"smooth"],[3,[-1.25,3.6,-3.4],"easeOut"],[16,[0,0,0],"smooth"]],
+    "spine": [[0,[0,0,0],"smooth"],[3,[-1.12,2.52,-4.08],"easeOut"],[16,[0,0,0],"smooth"]],
+    "spine2": [[0,[0,0,0],"smooth"],[3,[-1.12,2.52,-4.76],"easeOut"],[16,[0,0,0],"smooth"]],
+    "chest": [[0,[0,0,0],"smooth"],[3,[-1.5,3.36,-4.76],"easeOut"],[16,[0,0,0],"smooth"]],
+    "neck": [[0,[0,0,0],"smooth"],[3,[-1.17,-0.08,-2.94],"easeOut"],[16,[0,0,0],"smooth"]],
+    "head": [[0,[0,0,0],"smooth"],[3,[-1.43,-0.12,-2.94],"easeOut"],[16,[0,0,0],"smooth"]],
+    "clavicle_l": [[0,[0,0,0],"smooth"],[3,[0,0,-4],"easeOut"],[16,[0,0,0],"smooth"]],
+    "clavicle_r": [[0,[0,0,0],"smooth"],[3,[0,0,-10],"easeOut"],[16,[0,0,0],"smooth"]]
+  },
+  "hips": [[0,[0,-0.03,0],"smooth"],[3,[0,-0.03,0],"easeOut"],[16,[0,-0.03,0],"smooth"]],
+  "root": [[0,0,0,0]],
+  "events": [
+    {"f":0,"type":"blendIn","frames":1}
+  ],
+  "source": {"author":"W-13a generated key poses (tools/animedit/gen/barrowdead-clips.mjs)","note":"flinch, hit from its right (additive)"}
+}

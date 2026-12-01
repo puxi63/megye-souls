@@ -1,0 +1,30 @@
+{
+  "name": "bd_shield_block",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 18,
+  "loop": false,
+  "additive": true,
+  "keys": {
+    "hips": [[0,[2,3,0],"smooth"],[3,[0,3,0],"easeOut"],[18,[2,3,0],"smooth"]],
+    "spine": [[0,[1.8,2.1,0],"smooth"],[3,[0,3.9,0],"easeOut"],[18,[1.8,2.1,0],"smooth"]],
+    "spine2": [[0,[1.8,2.1,0],"smooth"],[3,[0,3.9,0],"easeOut"],[18,[1.8,2.1,0],"smooth"]],
+    "chest": [[0,[2.4,2.8,0],"smooth"],[3,[0,5.2,0],"easeOut"],[18,[2.4,2.8,0],"smooth"]],
+    "neck": [[0,[-4.25,-5.8,0],"smooth"],[3,[-5.4,-7.84,0],"easeOut"],[18,[-4.25,-5.8,0],"smooth"]],
+    "head": [[0,[-5.19,-8.7,0],"smooth"],[3,[-6.6,-11.76,0],"easeOut"],[18,[-5.19,-8.7,0],"smooth"]],
+    "clavicle_l": [[0,[0,0,0],"smooth"],[3,[0,0,0],"easeOut"],[18,[0,0,0],"smooth"]],
+    "clavicle_r": [[0,[0,0,0],"smooth"],[3,[0,0,0],"easeOut"],[18,[0,0,0],"smooth"]],
+    "upperarm_r": [[0,[16.32,-9.46,9.8],"smooth"],[3,[21.39,-14.65,12.63],"easeOut"],[18,[16.32,-9.46,9.8],"smooth"]],
+    "lowerarm_r": [[0,[-70.77,19.93,56.03],"smooth"],[3,[-68.18,20.5,53.91],"easeOut"],[18,[-70.77,19.93,56.03],"smooth"]],
+    "hand_r": [[0,[-17.08,-25.55,-28.6],"smooth"],[3,[-16.29,-27.04,-27.21],"easeOut"],[18,[-17.08,-25.55,-28.6],"smooth"]],
+    "upperarm_l": [[0,[-41.2,-20.81,-37.53],"smooth"],[3,[-27.54,-24.92,-30.12],"easeOut"],[18,[-41.2,-20.81,-37.53],"smooth"]],
+    "lowerarm_l": [[0,[-50.98,-21.88,-39.69],"smooth"],[3,[-73.74,-19.17,-58.45],"easeOut"],[18,[-50.98,-21.88,-39.69],"smooth"]],
+    "hand_l": [[0,[-38.81,4.82,19.67],"smooth"],[3,[-19.93,-13.71,24.33],"easeOut"],[18,[-38.81,4.82,19.67],"smooth"]]
+  },
+  "hips": [[0,[0,-0.045,0],"smooth"],[3,[0,-0.045,0],"easeOut"],[18,[0,-0.045,0],"smooth"]],
+  "root": [[0,0,0,0]],
+  "events": [
+    {"f":0,"type":"blendIn","frames":1}
+  ],
+  "source": {"author":"W-13a generated key poses (tools/animedit/gen/barrowdead-clips.mjs)","note":"shield block recoil (additive)"}
+}

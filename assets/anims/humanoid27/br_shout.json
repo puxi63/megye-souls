@@ -1,0 +1,23 @@
+{
+  "name": "br_shout",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 60,
+  "loop": false,
+  "keys": {
+    "spine2": [[0,[10.63,0.02,0.03],"smooth"],[14,[-6,0,0],"easeOut"],[42,[-6,0,0],"smooth"],[60,[10.63,0.02,0.03],"smooth"]],
+    "chest": [[0,[2,4,0],"smooth"],[14,[-10,0,0],"easeOut"],[42,[-10,0,0],"smooth"],[60,[2,4,0],"smooth"]],
+    "neck": [[0,[-10.63,-0.02,-0.03],"smooth"],[14,[-14,0,0],"easeOut"],[42,[-14,0,0],"smooth"],[60,[-10.63,-0.02,-0.03],"smooth"]],
+    "head": [[0,[8.9,11.02,0.06],"smooth"],[14,[-10,0,0],"easeOut"],[42,[-10,0,0],"smooth"],[60,[8.9,11.02,0.06],"smooth"]],
+    "upperarm_r": [[0,[-10,32.04,44.51],"smooth"],[14,[-46,75.09,-28.24],"easeOut"],[42,[-46,75.09,-28.24],"smooth"],[60,[-10,32.04,44.51],"smooth"]],
+    "lowerarm_r": [[0,[-20.83,-1.29,-1.45],"smooth"],[14,[-11.38,15.81,-28.9],"easeOut"],[42,[-11.38,15.81,-28.9],"smooth"],[60,[-20.83,-1.29,-1.45],"smooth"]],
+    "hand_r": [[0,[-56.76,45.75,-39.98],"smooth"],[14,[6.54,-9.15,-1.73],"easeOut"],[42,[6.54,-9.15,-1.73],"smooth"],[60,[-56.76,45.75,-39.98],"smooth"]]
+  },
+  "hips": [],
+  "root": [[0,0,0,0]],
+  "events": [
+    {"f":10,"type":"shout"},
+    {"f":60,"type":"end"}
+  ],
+  "source": {"author":"W-13d generated (tools/animedit/gen/brigand-clips.mjs)","note":"the alarm: the head thrown back, the weapon arm up (a shout to the band)"}
+}

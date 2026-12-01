@@ -1,0 +1,20 @@
+{
+  "name": "br_maul_guard",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-14.13,-30.39,-54.18]],[2,[-14.13,-30.39,-54.18]]],
+    "lowerarm_l": [[0,[-29.32,-17.81,-22.41]],[2,[-29.32,-17.81,-22.41]]],
+    "hand_l": [[0,[2.22,66.5,-16.61]],[2,[2.22,66.5,-16.61]]],
+    "clavicle_r": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_r": [[0,[-16.34,17,31.67]],[2,[-16.34,17,31.67]]],
+    "lowerarm_r": [[0,[-28.12,17.4,21.43]],[2,[-28.12,17.4,21.43]]],
+    "hand_r": [[0,[61.05,-39.2,70.01]],[2,[61.05,-39.2,70.01]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-13d generated (tools/animedit/gen/brigand-clips.mjs)","from":"twohand_hold_mace","note":"the heavy’s fighting overlay: the maul in both hands across the body"}
+}

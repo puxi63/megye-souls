@@ -1,0 +1,32 @@
+{
+  "name": "horse-gaits",
+  "note": "W-41c: the mounted Rider's horse (src/actors/rider/horse-gait.js). Speeds m/s, frequencies strides/s, angles degrees, frames at 60 Hz. Phase offsets of the four legs (FL, FR, HL, HR) within one stride; duty = the share of the stride a hoof stands on the ground. A planted hoof is held at its world point (no foot sliding); the body drops just enough for the planted hooves to stay within reach.",
+  "legs": ["FL", "FR", "HL", "HR"],
+  "gaits": {
+    "walk": { "from": 0, "to": 3.2, "freq": [0.8, 0.2], "duty": 0.46, "phase": [0.25, 0.75, 0.0, 0.5], "lift": 0.12, "neck": [4, 4], "tail": [2, 3], "bob": 0.012, "pitch": 0.6 },
+    "trot": { "from": 3.2, "to": 8.0, "freq": [1.3, 0.1], "duty": 0.3, "phase": [0.0, 0.5, 0.5, 0.0], "lift": 0.2, "neck": [2, 3], "tail": [14, 6], "bob": 0.03, "pitch": 1.2 },
+    "gallop": { "from": 8.0, "to": 99, "freq": [1.55, 0.07], "duty": 0.17, "phase": [0.42, 0.52, 0.0, 0.1], "lift": 0.34, "neck": [9, 6], "tail": [38, 10], "bob": 0.03, "pitch": 2.5 }
+  },
+  "settle": { "speed": 0.2, "reach": 0.24, "frames": 22, "lift": 0.1 },
+  "clips": {
+    "rear": { "frames": 70, "pivot": [1.0, -0.85], "keys": {
+      "pitch": [[0, 0], [20, 44], [42, 48], [70, 0]],
+      "fu": [[0, 0], [16, 58], [44, 58], [64, 0]],
+      "fl": [[0, 0], [16, -105], [44, -105], [64, 0]],
+      "neck": [[0, 0], [16, -38], [44, -30], [70, 0]],
+      "tail": [[0, 0], [20, 12], [70, 0]] } },
+    "stomp": { "frames": 88, "pivot": [1.0, -0.85], "hit": 36, "keys": {
+      "pitch": [[0, 0], [22, 50], [30, 52], [36, 4], [44, 0], [88, 0]],
+      "fu": [[0, 0], [16, 62], [30, 60], [36, 8], [44, 0]],
+      "fl": [[0, 0], [16, -110], [30, -100], [36, -6], [44, 0]],
+      "neck": [[0, 0], [18, -40], [32, -34], [38, 14], [56, 4], [88, 0]],
+      "tail": [[0, 0], [22, 16], [40, -4], [88, 0]] } },
+    "bolt": { "frames": 60, "pivot": [1.0, -0.85], "keys": {
+      "pitch": [[0, 0], [16, 36], [30, 38], [52, 0]],
+      "fu": [[0, 0], [14, 50], [32, 50], [48, 0]],
+      "fl": [[0, 0], [14, -95], [32, -95], [48, 0]],
+      "neck": [[0, 0], [12, -45], [36, -20], [60, -10]],
+      "tail": [[0, 0], [16, 34], [60, 34]] } },
+    "flinch": { "frames": 24, "keys": { "neck": [[0, 0], [5, -22], [24, 0]], "pitch": [[0, 0], [6, 3], [24, 0]] } }
+  }
+}

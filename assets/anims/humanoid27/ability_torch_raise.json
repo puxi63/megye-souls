@@ -1,0 +1,17 @@
+{
+  "name": "ability_torch_raise",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-0.36,-45.59,99.87]],[2,[-0.36,-45.59,99.87]]],
+    "lowerarm_l": [[0,[-55.07,10.97,3.25]],[2,[-55.07,10.97,3.25]]],
+    "hand_l": [[0,[-67.85,82.11,28.09]],[2,[-67.85,82.11,28.09]]],
+    "chest": [[0,[-2,6,0]],[2,[-2,6,0]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17c generated (tools/animedit/gen/hero-abilities.mjs)","note":"W-17c: the raised torch (upper-body loop over the walk): held high at the left, the flame above the head"}
+}
