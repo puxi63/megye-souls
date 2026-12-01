@@ -1,0 +1,124 @@
+{
+ "version": 1,
+ "generated": "tools/mapbake/mapbake.mjs — do not edit",
+ "id": "shire",
+ "hu": "A Megye",
+ "saveArea": "shire",
+ "pxPerM": 5,
+ "world": {
+  "x0": 0,
+  "z0": -768,
+  "x1": 1344,
+  "z1": -64
+ },
+ "fog": {
+  "cell": 8,
+  "cols": 168,
+  "rows": 88
+ },
+ "fires": [
+  {
+   "id": "TM-1",
+   "hu": "Zsákos-vég kandallója",
+   "x": 146.6,
+   "z": -625.38,
+   "hero": {
+    "x": 146.6,
+    "z": -624,
+    "yaw": 3.1416
+   }
+  },
+  {
+   "id": "TM-2",
+   "hu": "A Zöld Sárkány kandallója",
+   "x": 386.95,
+   "z": -450.8,
+   "hero": {
+    "x": 388.4,
+    "z": -450.8,
+    "yaw": 4.7124
+   }
+  },
+  {
+   "id": "TM-3",
+   "hu": "Gildor tábortüze",
+   "x": 880,
+   "z": -250,
+   "hero": {
+    "x": 876.6,
+    "z": -248.2,
+    "yaw": 2.0595
+   }
+  },
+  {
+   "id": "TM-2b",
+   "hu": "Az Arany Sügér kandallója",
+   "x": 1054.4,
+   "z": -580.5,
+   "hero": {
+    "x": 1055.8,
+    "z": -580.5,
+    "yaw": 4.7124
+   }
+  },
+  {
+   "id": "TM-4",
+   "hu": "Zsizsik gazda konyhája",
+   "x": 1063,
+   "z": -439.2,
+   "hero": {
+    "x": 1063.8,
+    "z": -439.7,
+    "yaw": 4.7124
+   }
+  },
+  {
+   "id": "TM-5",
+   "hu": "A keleti stég lámpása",
+   "x": 1313,
+   "z": -364.6,
+   "hero": {
+    "x": 1315.2,
+    "z": -362.2,
+    "yaw": 4.3633
+   }
+  }
+ ],
+ "gates": [
+  {
+   "id": "k2",
+   "x": 561.5,
+   "z": -399.5
+  }
+ ],
+ "zones": [
+  {
+   "hu": "Hobbitfalva",
+   "x": 190,
+   "z": -584,
+   "size": "l"
+  },
+  {
+   "hu": "Keleti Út",
+   "x": 610,
+   "z": -372,
+   "size": "m"
+  }
+ ],
+ "sheetPx": 640,
+ "overview": 0.36,
+ "w": 6720,
+ "h": 3520,
+ "image": "map.webp",
+ "quality": 0.86,
+ "sheets": {
+  "px": 640,
+  "cols": 11,
+  "rows": 6,
+  "pattern": "sheets/{row}_{col}.webp"
+ },
+ "overviewW": 2419,
+ "overviewH": 1267,
+ "bytes": 400838,
+ "sheetBytes": 1827836
+}
