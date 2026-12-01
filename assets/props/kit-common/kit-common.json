@@ -1,0 +1,1193 @@
+{
+ "format": "souls-kit-1",
+ "kit": "common",
+ "about": "W-32 low-poly kit (tools/propbake). Piece space: metres, +y up, the foot on y 0, facing +z; linear pieces run along x.",
+ "glb": "kit-common.glb",
+ "impostors": {
+  "albedo": "impostors.png",
+  "normal": "impostors-n.png",
+  "frame": 128,
+  "frames": 8,
+  "rows": 3,
+  "w": 1024,
+  "h": 384
+ },
+ "pieces": [
+  {
+   "id": "stone_s",
+   "label": "kő, kicsi",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    20
+   ],
+   "size": [
+    0.581,
+    0.2783,
+    0.6544
+   ],
+   "min": [
+    -0.3232,
+    0.0062,
+    -0.3428
+   ],
+   "max": [
+    0.2578,
+    0.2783,
+    0.3116
+   ],
+   "radius": 0.4711,
+   "foot": 0.35
+  },
+  {
+   "id": "stone_m",
+   "label": "kő, közepes",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    80
+   ],
+   "size": [
+    1.299,
+    0.5259,
+    1.25
+   ],
+   "min": [
+    -0.6955,
+    0.0172,
+    -0.5784
+   ],
+   "max": [
+    0.6035,
+    0.5259,
+    0.6716
+   ],
+   "radius": 0.9668,
+   "foot": 0.6,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.25,
+      0
+     ],
+     "h": [
+      0.5,
+      0.3,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boulder_a",
+   "label": "szikla, lapos",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    100
+   ],
+   "size": [
+    2.9612,
+    0.9149,
+    1.9312
+   ],
+   "min": [
+    -1.3892,
+    -0.0288,
+    -0.9704
+   ],
+   "max": [
+    1.572,
+    0.9149,
+    0.9608
+   ],
+   "radius": 1.8474,
+   "foot": 1.3,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.45,
+      0
+     ],
+     "h": [
+      1.25,
+      0.55,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boulder_b",
+   "label": "álló kő",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    80
+   ],
+   "size": [
+    1.3103,
+    2.087,
+    1.0617
+   ],
+   "min": [
+    -0.6877,
+    0.1163,
+    -0.5239
+   ],
+   "max": [
+    0.6226,
+    2.087,
+    0.5378
+   ],
+   "radius": 0.873,
+   "foot": 0.8,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.9,
+      0
+     ],
+     "h": [
+      0.6,
+      0.95,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stone_flat",
+   "label": "lépőkő / lapos kő",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    20
+   ],
+   "size": [
+    0.9715,
+    0.1396,
+    0.7736
+   ],
+   "min": [
+    -0.5029,
+    -0.051,
+    -0.3999
+   ],
+   "max": [
+    0.4686,
+    0.1396,
+    0.3737
+   ],
+   "radius": 0.6425,
+   "foot": 0.4
+  },
+  {
+   "id": "tree_oak",
+   "label": "tölgy (fa-blob)",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    458,
+    113
+   ],
+   "size": [
+    9.9582,
+    8.8015,
+    7.5471
+   ],
+   "min": [
+    -5.0305,
+    0,
+    -3.1836
+   ],
+   "max": [
+    4.9277,
+    8.8015,
+    4.3635
+   ],
+   "radius": 6.6593,
+   "foot": 0.8,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.4,
+      0
+     ],
+     "h": [
+      0.42,
+      1.4,
+      0.42
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 0,
+    "S": 13.8513,
+    "y0": -0.277
+   }
+  },
+  {
+   "id": "tree_oak_tall",
+   "label": "magas tölgy",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    445,
+    113
+   ],
+   "size": [
+    8.8822,
+    11.8084,
+    6.2776
+   ],
+   "min": [
+    -4.4272,
+    0,
+    -3.2339
+   ],
+   "max": [
+    4.455,
+    11.8084,
+    3.0437
+   ],
+   "radius": 5.505,
+   "foot": 0.9,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.6,
+      0
+     ],
+     "h": [
+      0.45,
+      1.6,
+      0.45
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 1,
+    "S": 12.2807,
+    "y0": -0.2456
+   }
+  },
+  {
+   "id": "tree_beech",
+   "label": "bükk ősszel",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    442,
+    113
+   ],
+   "size": [
+    7.455,
+    10.2118,
+    6.42
+   ],
+   "min": [
+    -3.6048,
+    0,
+    -3.0897
+   ],
+   "max": [
+    3.8502,
+    10.2118,
+    3.3303
+   ],
+   "radius": 5.0907,
+   "foot": 0.7,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      0.34,
+      1.5,
+      0.34
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 2,
+    "S": 10.6203,
+    "y0": -0.2124
+   }
+  },
+  {
+   "id": "bush_s",
+   "label": "bokor, kicsi",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    40
+   ],
+   "size": [
+    0.949,
+    0.6364,
+    0.8289
+   ],
+   "min": [
+    -0.3808,
+    0.08,
+    -0.4118
+   ],
+   "max": [
+    0.5682,
+    0.6364,
+    0.4171
+   ],
+   "radius": 0.7049,
+   "foot": 0.5
+  },
+  {
+   "id": "bush_m",
+   "label": "bokor, közepes",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    240
+   ],
+   "size": [
+    2.0216,
+    1.1528,
+    1.3505
+   ],
+   "min": [
+    -0.9838,
+    0.144,
+    -0.6272
+   ],
+   "max": [
+    1.0378,
+    1.1528,
+    0.7233
+   ],
+   "radius": 1.265,
+   "foot": 0.9
+  },
+  {
+   "id": "bush_l",
+   "label": "bokor, nagy",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    400
+   ],
+   "size": [
+    3.2302,
+    2.0594,
+    2.3576
+   ],
+   "min": [
+    -1.562,
+    0.225,
+    -1.0323
+   ],
+   "max": [
+    1.6682,
+    2.0594,
+    1.3253
+   ],
+   "radius": 2.1306,
+   "foot": 1.3,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.7,
+      0
+     ],
+     "h": [
+      1,
+      0.7,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hedge_2m",
+   "label": "sövény, 2 m",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    130
+   ],
+   "size": [
+    2.0864,
+    1.8757,
+    1.0208
+   ],
+   "min": [
+    -1.0464,
+    -0.15,
+    -0.5104
+   ],
+   "max": [
+    1.04,
+    1.8757,
+    0.5104
+   ],
+   "radius": 1.1642,
+   "foot": 0.8,
+   "cover": "hedge",
+   "collide": [
+    {
+     "c": [
+      0,
+      0.85,
+      0
+     ],
+     "h": [
+      1,
+      0.95,
+      0.45
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 2
+  },
+  {
+   "id": "hedge_gap",
+   "label": "sövényrés (1,0 m, guggolva)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    266
+   ],
+   "size": [
+    2.6903,
+    1.8858,
+    1.0136
+   ],
+   "min": [
+    -1.3716,
+    -0.15,
+    -0.5068
+   ],
+   "max": [
+    1.3187,
+    1.8858,
+    0.5068
+   ],
+   "radius": 1.4622,
+   "foot": 0.8,
+   "cover": "hedge",
+   "collide": [
+    {
+     "c": [
+      -0.78,
+      0.85,
+      0
+     ],
+     "h": [
+      0.26,
+      0.95,
+      0.45
+     ]
+    },
+    {
+     "c": [
+      0.78,
+      0.85,
+      0
+     ],
+     "h": [
+      0.26,
+      0.95,
+      0.45
+     ]
+    },
+    {
+     "c": [
+      0,
+      1.42,
+      0
+     ],
+     "h": [
+      0.56,
+      0.4,
+      0.45
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 2,
+   "gap": {
+    "w": 1.1,
+    "h": 1
+   }
+  },
+  {
+   "id": "tallgrass",
+   "label": "magas fű-folt (rejtek)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    285
+   ],
+   "size": [
+    4.6917,
+    1.2252,
+    4.8377
+   ],
+   "min": [
+    -2.3077,
+    0,
+    -2.4134
+   ],
+   "max": [
+    2.384,
+    1.2252,
+    2.4243
+   ],
+   "radius": 3.4001,
+   "foot": 0,
+   "cover": "grass",
+   "coverRadius": 2.4
+  },
+  {
+   "id": "fence_2m",
+   "label": "kerítés, 2 m",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    88
+   ],
+   "size": [
+    2.16,
+    1.08,
+    0.15
+   ],
+   "min": [
+    -1.08,
+    -0.15,
+    -0.075
+   ],
+   "max": [
+    1.08,
+    1.08,
+    0.075
+   ],
+   "radius": 1.0826,
+   "foot": 0.2,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.55,
+      0
+     ],
+     "h": [
+      1,
+      0.6,
+      0.08
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 2
+  },
+  {
+   "id": "fence_round",
+   "label": "ívelt kerítés",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    200
+   ],
+   "size": [
+    2.16,
+    1.08,
+    0.2932
+   ],
+   "min": [
+    -1.08,
+    -0.15,
+    -0.075
+   ],
+   "max": [
+    1.08,
+    1.08,
+    0.2182
+   ],
+   "radius": 1.1018,
+   "foot": 0.2,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.55,
+      0.12
+     ],
+     "h": [
+      1,
+      0.6,
+      0.18
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 2
+  },
+  {
+   "id": "gate_green",
+   "label": "zöld kertkapu",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    180
+   ],
+   "size": [
+    1.6732,
+    1.4668,
+    0.2127
+   ],
+   "min": [
+    -0.8354,
+    -0.105,
+    -0.0887
+   ],
+   "max": [
+    0.8378,
+    1.4668,
+    0.124
+   ],
+   "radius": 0.8469,
+   "foot": 0.3,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.6,
+      0
+     ],
+     "h": [
+      0.8,
+      0.62,
+      0.08
+     ]
+    }
+   ],
+   "conform": false,
+   "length": 1.6
+  },
+  {
+   "id": "wall_stone_2m",
+   "label": "kőfal, 2 m",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    228
+   ],
+   "size": [
+    2.0246,
+    1.089,
+    0.677
+   ],
+   "min": [
+    -1.0124,
+    -0.0411,
+    -0.328
+   ],
+   "max": [
+    1.0122,
+    1.089,
+    0.349
+   ],
+   "radius": 1.0709,
+   "foot": 0.5,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.5,
+      0
+     ],
+     "h": [
+      1,
+      0.55,
+      0.3
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 2
+  },
+  {
+   "id": "wall_stone_end",
+   "label": "kőfal-vég (pillér)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    116
+   ],
+   "size": [
+    0.82,
+    1.49,
+    0.82
+   ],
+   "min": [
+    -0.41,
+    -0.042,
+    -0.41
+   ],
+   "max": [
+    0.41,
+    1.49,
+    0.41
+   ],
+   "radius": 0.5798,
+   "foot": 0.5,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.6,
+      0
+     ],
+     "h": [
+      0.36,
+      0.65,
+      0.36
+     ]
+    }
+   ],
+   "conform": false
+  },
+  {
+   "id": "house_wall_2m",
+   "label": "házfal-modul, 2 m",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    228
+   ],
+   "size": [
+    2,
+    2.61,
+    0.4365
+   ],
+   "min": [
+    -1,
+    -0.8409,
+    -0.2194
+   ],
+   "max": [
+    1,
+    2.61,
+    0.2171
+   ],
+   "radius": 1.0238,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.25,
+      0
+     ],
+     "h": [
+      1,
+      1.4,
+      0.16
+     ]
+    }
+   ],
+   "length": 2
+  },
+  {
+   "id": "house_roof",
+   "label": "zsúptető (sapka)",
+   "layer": "roof",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    70
+   ],
+   "size": [
+    5.1,
+    2.42,
+    5.1
+   ],
+   "min": [
+    -2.55,
+    0,
+    -2.55
+   ],
+   "max": [
+    2.55,
+    2.42,
+    2.55
+   ],
+   "radius": 3.6062,
+   "foot": 0
+  },
+  {
+   "id": "house_chimney",
+   "label": "kémény",
+   "layer": "roof",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    164
+   ],
+   "size": [
+    0.8,
+    2.78,
+    0.8
+   ],
+   "min": [
+    -0.4,
+    -0.0398,
+    -0.4
+   ],
+   "max": [
+    0.4,
+    2.78,
+    0.4
+   ],
+   "radius": 0.5657,
+   "foot": 0
+  },
+  {
+   "id": "house_door_round",
+   "label": "kerek ajtó",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    196
+   ],
+   "size": [
+    1.9,
+    1.9062,
+    0.72
+   ],
+   "min": [
+    -0.95,
+    -0.06,
+    -0.02
+   ],
+   "max": [
+    0.95,
+    1.9062,
+    0.7
+   ],
+   "radius": 1.18,
+   "foot": 0
+  },
+  {
+   "id": "house_window_round",
+   "label": "kerek ablak",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    176
+   ],
+   "size": [
+    1.12,
+    0.56,
+    0.32
+   ],
+   "min": [
+    -0.56,
+    -0.64,
+    -0.02
+   ],
+   "max": [
+    0.56,
+    0.56,
+    0.3
+   ],
+   "radius": 0.6353,
+   "foot": 0
+  },
+  {
+   "id": "crate",
+   "label": "láda",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    60
+   ],
+   "size": [
+    0.8588,
+    0.8,
+    0.8588
+   ],
+   "min": [
+    -0.435,
+    0,
+    -0.4238
+   ],
+   "max": [
+    0.4238,
+    0.8,
+    0.435
+   ],
+   "radius": 0.6152,
+   "foot": 0.5,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.4,
+      0
+     ],
+     "h": [
+      0.42,
+      0.42,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barrel",
+   "label": "hordó",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    92
+   ],
+   "size": [
+    0.86,
+    0.96,
+    0.86
+   ],
+   "min": [
+    -0.43,
+    0,
+    -0.43
+   ],
+   "max": [
+    0.43,
+    0.96,
+    0.43
+   ],
+   "radius": 0.6081,
+   "foot": 0.45,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.48,
+      0
+     ],
+     "h": [
+      0.4,
+      0.48,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cart",
+   "label": "szekér",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    424
+   ],
+   "size": [
+    4.715,
+    1.3282,
+    1.8
+   ],
+   "min": [
+    -1.415,
+    0,
+    -0.9
+   ],
+   "max": [
+    3.3,
+    1.3282,
+    0.9
+   ],
+   "radius": 3.4205,
+   "foot": 1.6,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.75,
+      0
+     ],
+     "h": [
+      1.55,
+      0.75,
+      0.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lantern_post",
+   "label": "lámpás-oszlop",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    80
+   ],
+   "size": [
+    0.55,
+    2.4,
+    0.3
+   ],
+   "min": [
+    -0.075,
+    -0.075,
+    -0.15
+   ],
+   "max": [
+    0.475,
+    2.4,
+    0.15
+   ],
+   "radius": 0.4981,
+   "foot": 0.2,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.15,
+      0
+     ],
+     "h": [
+      0.09,
+      1.2,
+      0.09
+     ]
+    }
+   ],
+   "light": [
+    0.32,
+    2.05,
+    0
+   ]
+  },
+  {
+   "id": "signpost",
+   "label": "útjelző tábla",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    64
+   ],
+   "size": [
+    1.7539,
+    2.22,
+    0.5724
+   ],
+   "min": [
+    -0.8441,
+    -0.1,
+    -0.4858
+   ],
+   "max": [
+    0.9098,
+    2.22,
+    0.0866
+   ],
+   "radius": 1.0314,
+   "foot": 0.2,
+   "collide": [
+    {
+     "c": [
+      0,
+      1,
+      0
+     ],
+     "h": [
+      0.08,
+      1.05,
+      0.08
+     ]
+    }
+   ]
+  },
+  {
+   "id": "well",
+   "label": "kút",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    254
+   ],
+   "size": [
+    2.2,
+    3.12,
+    1.807
+   ],
+   "min": [
+    -1.1,
+    0,
+    -0.9035
+   ],
+   "max": [
+    1.1,
+    3.12,
+    0.9035
+   ],
+   "radius": 1.4235,
+   "foot": 1.1,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.45,
+      0
+     ],
+     "h": [
+      0.95,
+      0.5,
+      0.95
+     ]
+    }
+   ]
+  }
+ ]
+}

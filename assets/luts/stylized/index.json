@@ -1,0 +1,35 @@
+{
+ "size": 32,
+ "layout": "RGBA8, red fastest, then green, then blue; coordinate = log2 shaper of the HDR colour (composite.glsl.js); value = grade(sRGB(AgX(hdr)))",
+ "note": "W-30 stylized style: looks.mjs grade + looks-stylized.mjs split tone",
+ "luts": {
+  "neutral": {
+   "file": "neutral.bin",
+   "note": "identity (the default; also generated in code by src/render/lut.js) + stylized (none)"
+  },
+  "morning": {
+   "file": "morning.bin",
+   "note": "Reggel — low sun 18°, warm highlights, slightly cool shadows, muted greens + stylized day"
+  },
+  "noon": {
+   "file": "noon.bin",
+   "note": "Dél — high sun, neutral, a touch more contrast, still muted + stylized day"
+  },
+  "mist": {
+   "file": "mist.bin",
+   "note": "Ködös délután — flat, lifted blacks, grey-green, low saturation + stylized mist"
+  },
+  "night": {
+   "file": "night.bin",
+   "note": "Éjszaka — moonlight #9fb2d6: blue shadows, crushed blacks, desaturated; the cold wight light and fire stay + stylized night"
+  },
+  "dawn": {
+   "file": "dawn.bin",
+   "note": "Hajnal — low sun #ffe2b8 from the east, warm-rose highlights over cool shadows + stylized day"
+  },
+  "barrow": {
+   "file": "barrow.bin",
+   "note": "Halomban — cold green-grey stone #2b302c, the chamber glow #6fcf9a and the wight light stay saturated + stylized barrow"
+  }
+ }
+}

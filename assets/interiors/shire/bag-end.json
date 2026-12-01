@@ -1,0 +1,764 @@
+{
+ "format": "souls-interior-1",
+ "id": "bag-end",
+ "label": "Zsákos-vég [ellenőrizendő] — W-40a (a Megye M01)",
+ "about": "W-40a: the W-36 Bag End plan for the real Shire (TERV-2 3.3 M01, 3.4): the round front door CLOSED (it never opens in the prologue — Lotho / Lobelia have the key [értelmezés]), the kitchen got a round window in its north wall (the one-way exit onto the Hill's back, TERV-2 3.4 [értelmezés: the window looks out onto the hillside behind the kitchen]), so the first cellar is a metre narrower and the kitchen range moved west; the hill cap is kit-shire's smial_hillcap (W-38). Placed by src/areas/shire/area.js with the origin at map (131.7, 626.0), floor h 33. The W-36 trial plan (assets/props/kit-hole/plans/bag-end.json) stays for the camera/interior QA.",
+ "kind": "hole",
+ "atmos": "indoor",
+ "ceiling": 2.4,
+ "kits": {
+  "wall": "hole_wall_2m",
+  "door": "hole_wall_door",
+  "outer": "hole_facade_2m",
+  "window": "hole_facade_window",
+  "front": "hole_facade_door",
+  "floor": "hole_floor_planks"
+ },
+ "rooms": [
+  {
+   "id": "hall",
+   "label": "a cső-folyosó",
+   "rect": [
+    0,
+    0,
+    19.6,
+    2.6
+   ],
+   "items": [
+    {
+     "kit": "hole_lamp",
+     "at": [
+      6.4,
+      2.45
+     ]
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      16.6,
+      2.45
+     ]
+    },
+    {
+     "kit": "hole_pegs",
+     "at": [
+      18.4,
+      2.45
+     ]
+    },
+    {
+     "kit": "crate",
+     "at": [
+      0.75,
+      1.95
+     ],
+     "yaw": 10
+    },
+    {
+     "kit": "crate",
+     "at": [
+      0.8,
+      1.05
+     ],
+     "yaw": -8
+    },
+    {
+     "kit": "crate",
+     "at": [
+      0.75,
+      1.5
+     ],
+     "yaw": 4,
+     "lift": 0.8,
+     "scale": 0.8
+    },
+    {
+     "kit": "hole_chest",
+     "at": [
+      1.9,
+      2.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "entrance",
+   "label": "előtér",
+   "rect": [
+    17,
+    -4,
+    19.6,
+    0
+   ],
+   "items": [
+    {
+     "kit": "hole_rug",
+     "at": [
+      18.3,
+      -2
+     ],
+     "scale": [
+      0.8,
+      1,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parlour",
+   "label": "nappali",
+   "rect": [
+    12,
+    -4,
+    17,
+    0
+   ],
+   "items": [
+    {
+     "kit": "hole_hearth",
+     "at": [
+      14.9,
+      -0.62
+     ]
+    },
+    {
+     "kit": "hole_rug",
+     "at": [
+      14.9,
+      -2.05
+     ]
+    },
+    {
+     "kit": "hole_armchair",
+     "at": [
+      13.75,
+      -2.15
+     ],
+     "yaw": 120
+    },
+    {
+     "kit": "hole_armchair",
+     "at": [
+      16.05,
+      -2.15
+     ],
+     "yaw": 240
+    },
+    {
+     "kit": "hole_shelf",
+     "at": [
+      12.36,
+      -2.2
+     ],
+     "yaw": 270
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      12.95,
+      -0.15
+     ]
+    },
+    {
+     "kit": "crate",
+     "at": [
+      16.35,
+      -3.35
+     ],
+     "yaw": 12
+    },
+    {
+     "kit": "crate",
+     "at": [
+      15.55,
+      -3.4
+     ],
+     "yaw": -6
+    }
+   ]
+  },
+  {
+   "id": "dining",
+   "label": "ebédlő",
+   "rect": [
+    7,
+    -4,
+    12,
+    0
+   ],
+   "items": [
+    {
+     "kit": "hole_table",
+     "at": [
+      9.5,
+      -2
+     ]
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      8.9,
+      -1.3
+     ]
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      10.1,
+      -1.3
+     ]
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      8.9,
+      -2.7
+     ],
+     "yaw": 180
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      10.1,
+      -2.7
+     ],
+     "yaw": 160
+    },
+    {
+     "kit": "hole_dresser",
+     "at": [
+      7.42,
+      -2
+     ],
+     "yaw": 270
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      11.3,
+      -0.15
+     ]
+    },
+    {
+     "kit": "crate",
+     "at": [
+      11.3,
+      -3.25
+     ],
+     "yaw": 6
+    },
+    {
+     "kit": "barrel",
+     "at": [
+      11.35,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bed1",
+   "label": "hálószoba",
+   "rect": [
+    3.5,
+    -4,
+    7,
+    0
+   ],
+   "items": [
+    {
+     "kit": "hole_bed",
+     "at": [
+      5.6,
+      -1.17
+     ]
+    },
+    {
+     "kit": "hole_chest",
+     "at": [
+      5.6,
+      -2.65
+     ]
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      3.95,
+      -3.2
+     ],
+     "yaw": 250
+    }
+   ]
+  },
+  {
+   "id": "bed2",
+   "label": "hálószoba (vendég — a kósza ágya)",
+   "rect": [
+    0,
+    -4,
+    3.5,
+    0
+   ],
+   "items": [
+    {
+     "kit": "hole_bed",
+     "at": [
+      2.4,
+      -1.17
+     ]
+    },
+    {
+     "kit": "hole_chest",
+     "at": [
+      2.4,
+      -2.65
+     ]
+    },
+    {
+     "kit": "crate",
+     "at": [
+      0.75,
+      -3.25
+     ],
+     "yaw": 20
+    }
+   ]
+  },
+  {
+   "id": "pantry2",
+   "label": "kamra",
+   "rect": [
+    2,
+    2.6,
+    4.5,
+    5.1
+   ],
+   "items": [
+    {
+     "kit": "hole_pantry",
+     "at": [
+      3.25,
+      4.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pantry1",
+   "label": "kamra",
+   "rect": [
+    4.5,
+    2.6,
+    7,
+    5.1
+   ],
+   "items": [
+    {
+     "kit": "hole_pantry",
+     "at": [
+      5.75,
+      4.73
+     ]
+    },
+    {
+     "kit": "barrel",
+     "at": [
+      4.95,
+      3.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "label": "konyha",
+   "rect": [
+    7,
+    2.6,
+    12,
+    6.6
+   ],
+   "floor": "hole_floor_tiles",
+   "items": [
+    {
+     "kit": "hole_range",
+     "at": [
+      9.15,
+      6.03
+     ]
+    },
+    {
+     "kit": "hole_dresser",
+     "at": [
+      7.42,
+      4.6
+     ],
+     "yaw": 270
+    },
+    {
+     "kit": "hole_table",
+     "at": [
+      9.7,
+      4.15
+     ],
+     "scale": [
+      0.8,
+      1,
+      0.9
+     ]
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      9.2,
+      3.5
+     ],
+     "yaw": 180
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      10.3,
+      4.8
+     ]
+    },
+    {
+     "kit": "barrel",
+     "at": [
+      11.5,
+      3.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "label": "dolgozószoba (Bilbó csomagja)",
+   "rect": [
+    12,
+    2.6,
+    16,
+    6.6
+   ],
+   "items": [
+    {
+     "kit": "hole_desk",
+     "at": [
+      14.4,
+      6.05
+     ]
+    },
+    {
+     "kit": "hole_chair",
+     "at": [
+      14.25,
+      5.3
+     ],
+     "yaw": 180
+    },
+    {
+     "kit": "hole_shelf",
+     "at": [
+      12.36,
+      4.7
+     ],
+     "yaw": 270
+    },
+    {
+     "kit": "hole_shelf",
+     "at": [
+      15.64,
+      4.7
+     ],
+     "yaw": 90
+    },
+    {
+     "kit": "hole_chest",
+     "at": [
+      13.3,
+      3.35
+     ]
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      12.9,
+      6.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cellar1",
+   "label": "pince (a konyha mögött)",
+   "rect": [
+    7,
+    6.6,
+    10,
+    9.6
+   ],
+   "floor": "floor_flags",
+   "items": [
+    {
+     "kit": "hole_casks",
+     "at": [
+      8.6,
+      9.1
+     ]
+    },
+    {
+     "kit": "crate",
+     "at": [
+      9.3,
+      7.3
+     ],
+     "yaw": 8
+    },
+    {
+     "kit": "crate",
+     "at": [
+      9.25,
+      8.1
+     ],
+     "yaw": -12
+    }
+   ]
+  },
+  {
+   "id": "cellar2",
+   "label": "pince",
+   "rect": [
+    3,
+    6.6,
+    7,
+    9.6
+   ],
+   "floor": "floor_flags",
+   "items": [
+    {
+     "kit": "hole_casks",
+     "at": [
+      5,
+      9.1
+     ]
+    },
+    {
+     "kit": "sack_pile",
+     "at": [
+      4.1,
+      7.3
+     ],
+     "yaw": 15
+    },
+    {
+     "kit": "barrel",
+     "at": [
+      6.3,
+      7.2
+     ]
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "at": [
+    1.6,
+    0
+   ],
+   "rooms": [
+    "hall",
+    "bed2"
+   ]
+  },
+  {
+   "at": [
+    4.5,
+    0
+   ],
+   "rooms": [
+    "hall",
+    "bed1"
+   ]
+  },
+  {
+   "at": [
+    8,
+    0
+   ],
+   "rooms": [
+    "hall",
+    "dining"
+   ]
+  },
+  {
+   "at": [
+    13.9,
+    0
+   ],
+   "rooms": [
+    "hall",
+    "parlour"
+   ]
+  },
+  {
+   "at": [
+    17,
+    -2
+   ],
+   "rooms": [
+    "entrance",
+    "parlour"
+   ]
+  },
+  {
+   "at": [
+    3.25,
+    2.6
+   ],
+   "rooms": [
+    "hall",
+    "pantry2"
+   ]
+  },
+  {
+   "at": [
+    5.75,
+    2.6
+   ],
+   "rooms": [
+    "hall",
+    "pantry1"
+   ]
+  },
+  {
+   "at": [
+    10.5,
+    2.6
+   ],
+   "rooms": [
+    "hall",
+    "kitchen"
+   ]
+  },
+  {
+   "at": [
+    14,
+    2.6
+   ],
+   "rooms": [
+    "hall",
+    "study"
+   ]
+  },
+  {
+   "at": [
+    8,
+    6.6
+   ],
+   "rooms": [
+    "kitchen",
+    "cellar1"
+   ]
+  },
+  {
+   "at": [
+    7,
+    8.1
+   ],
+   "rooms": [
+    "cellar1",
+    "cellar2"
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "at": [
+    18.3,
+    0
+   ],
+   "w": 2.6,
+   "rooms": [
+    "hall",
+    "entrance"
+   ]
+  }
+ ],
+ "windows": [
+  {
+   "at": [
+    1.75,
+    -4
+   ],
+   "moon": true
+  },
+  {
+   "at": [
+    5.25,
+    -4
+   ],
+   "moon": true
+  },
+  {
+   "at": [
+    9.5,
+    -4
+   ],
+   "moon": true
+  },
+  {
+   "at": [
+    13.5,
+    -4
+   ],
+   "moon": true
+  },
+  {
+   "at": [
+    15.8,
+    -4
+   ],
+   "moon": true
+  },
+  {
+   "at": [
+    11,
+    6.6
+   ],
+   "kit": "hole_facade_window",
+   "exit": true
+  }
+ ],
+ "front": {
+  "at": [
+   18.3,
+   -4
+  ],
+  "room": "entrance",
+  "closed": true
+ },
+ "ribs": {
+  "room": "hall",
+  "step": 2
+ },
+ "shell": {
+  "margin": 3.2,
+  "marginN": 2.2,
+  "capH": 5.6,
+  "chimneys": [
+   [
+    9.2,
+    6.3,
+    4.4
+   ],
+   [
+    14.9,
+    0.1,
+    4.8
+   ]
+  ],
+  "cap": "smial_hillcap"
+ }
+}

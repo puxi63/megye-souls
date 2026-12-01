@@ -1,0 +1,55 @@
+{
+ "id": "z11t3",
+ "name": "Z11 T-3 buried crawl",
+ "version": 1,
+ "bbox": [
+  156,
+  169,
+  375,
+  385
+ ],
+ "floor": 30.3,
+ "meshes": [
+  {
+   "name": "main",
+   "vertices": 4666,
+   "triangles": 3810
+  }
+ ],
+ "solid": "solid",
+ "pillars": [],
+ "doors": [],
+ "chunks": {
+  "main.pos": {
+   "offset": 0,
+   "length": 13998,
+   "type": "Float32Array"
+  },
+  "main.nrm": {
+   "offset": 55992,
+   "length": 18664,
+   "type": "Int8Array"
+  },
+  "main.bake": {
+   "offset": 74656,
+   "length": 18664,
+   "type": "Uint8Array"
+  },
+  "main.mat": {
+   "offset": 93320,
+   "length": 4666,
+   "type": "Uint8Array"
+  },
+  "main.index": {
+   "offset": 97988,
+   "length": 11430,
+   "type": "Uint16Array"
+  },
+  "solid": {
+   "offset": 120848,
+   "length": 24786,
+   "type": "Float32Array"
+  }
+ },
+ "bytes": 219992
+}

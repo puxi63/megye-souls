@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "barrows": [
+  {
+   "id": "z04",
+   "json": "z04.json",
+   "bin": "z04.bin",
+   "bbox": [
+    229,
+    248,
+    89,
+    101
+   ],
+   "triangles": 6404
+  },
+  {
+   "id": "z07",
+   "json": "z07.json",
+   "bin": "z07.bin",
+   "bbox": [
+    262,
+    278,
+    175,
+    228
+   ],
+   "triangles": 10042
+  },
+  {
+   "id": "z10",
+   "json": "z10.json",
+   "bin": "z10.bin",
+   "bbox": [
+    436,
+    467,
+    206,
+    224
+   ],
+   "triangles": 6952
+  },
+  {
+   "id": "z11t3",
+   "json": "z11t3.json",
+   "bin": "z11t3.bin",
+   "bbox": [
+    156,
+    169,
+    375,
+    385
+   ],
+   "triangles": 3810
+  },
+  {
+   "id": "z15t2",
+   "json": "z15t2.json",
+   "bin": "z15t2.bin",
+   "bbox": [
+    426,
+    440,
+    465,
+    475
+   ],
+   "triangles": 4004
+  },
+  {
+   "id": "z13",
+   "json": "z13.json",
+   "bin": "z13.bin",
+   "bbox": [
+    261,
+    350,
+    421,
+    451
+   ],
+   "triangles": 29091
+  }
+ ]
+}

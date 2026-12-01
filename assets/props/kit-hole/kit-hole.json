@@ -1,0 +1,1783 @@
+{
+ "format": "souls-kit-1",
+ "kit": "hole",
+ "about": "W-32 low-poly kit (tools/propbake). Piece space: metres, +y up, the foot on y 0, facing +z; linear pieces run along x.",
+ "glb": "kit-hole.glb",
+ "impostors": null,
+ "pieces": [
+  {
+   "id": "hole_wall_2m",
+   "label": "panelfal, 2 m",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    182
+   ],
+   "size": [
+    2,
+    2.4,
+    0.39
+   ],
+   "min": [
+    -1,
+    0,
+    -0.195
+   ],
+   "max": [
+    1,
+    2.4,
+    0.195
+   ],
+   "radius": 1.0188,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.2,
+      0
+     ],
+     "h": [
+      1,
+      1.2,
+      0.15
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.3
+  },
+  {
+   "id": "hole_wall_door",
+   "label": "panelfal, íves ajtónyílás",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    422
+   ],
+   "size": [
+    2,
+    2.4,
+    0.39
+   ],
+   "min": [
+    -1,
+    0,
+    -0.195
+   ],
+   "max": [
+    1,
+    2.4,
+    0.195
+   ],
+   "radius": 1.0188,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -0.75,
+      1.2,
+      0
+     ],
+     "h": [
+      0.25,
+      1.2,
+      0.15
+     ]
+    },
+    {
+     "c": [
+      0.75,
+      1.2,
+      0
+     ],
+     "h": [
+      0.25,
+      1.2,
+      0.15
+     ]
+    },
+    {
+     "c": [
+      0,
+      2.125,
+      0
+     ],
+     "h": [
+      0.5,
+      0.2749999999999999,
+      0.15
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.3,
+   "capGap": 1,
+   "opening": {
+    "w": 1,
+    "h": 1.85
+   }
+  },
+  {
+   "id": "hole_rib",
+   "label": "cső-borda (boltív)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    72
+   ],
+   "size": [
+    0.16,
+    2.4495,
+    1.007
+   ],
+   "min": [
+    -0.08,
+    0,
+    0
+   ],
+   "max": [
+    0.08,
+    2.4495,
+    1.007
+   ],
+   "radius": 1.0102,
+   "foot": 0,
+   "thick": 0.18
+  },
+  {
+   "id": "hole_facade_2m",
+   "label": "homlokzati fal (kívül kő, belül panel)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    86
+   ],
+   "size": [
+    2,
+    2.6,
+    0.635
+   ],
+   "min": [
+    -1,
+    0,
+    -0.335
+   ],
+   "max": [
+    1,
+    2.6,
+    0.3
+   ],
+   "radius": 1.0546,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.3,
+      0
+     ],
+     "h": [
+      1,
+      1.3,
+      0.3
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.6
+  },
+  {
+   "id": "hole_facade_window",
+   "label": "mély kerek ablak (homlokzat)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    450
+   ],
+   "size": [
+    2,
+    2.6,
+    0.715
+   ],
+   "min": [
+    -1,
+    0,
+    -0.335
+   ],
+   "max": [
+    1,
+    2.6,
+    0.38
+   ],
+   "radius": 1.0698,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.3,
+      0
+     ],
+     "h": [
+      1,
+      1.3,
+      0.3
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.6
+  },
+  {
+   "id": "hole_facade_door",
+   "label": "kerek zöld bejárati ajtó (2,0 m Ø, rézgomb középen)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    434
+   ],
+   "size": [
+    2.4,
+    2.6,
+    3.0477
+   ],
+   "min": [
+    -1.2,
+    -0.29,
+    -2.2777
+   ],
+   "max": [
+    1.2,
+    2.6,
+    0.77
+   ],
+   "radius": 2.5745,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -0.8625,
+      1.3,
+      0
+     ],
+     "h": [
+      0.33749999999999997,
+      1.3,
+      0.3
+     ]
+    },
+    {
+     "c": [
+      0.8625,
+      1.3,
+      0
+     ],
+     "h": [
+      0.33749999999999997,
+      1.3,
+      0.3
+     ]
+    },
+    {
+     "c": [
+      0,
+      2.225,
+      0
+     ],
+     "h": [
+      0.525,
+      0.375,
+      0.3
+     ]
+    }
+   ],
+   "length": 2.4,
+   "thick": 0.6,
+   "capGap": 1.87,
+   "opening": {
+    "w": 1.05,
+    "h": 1.85,
+    "round": 2
+   }
+  },
+  {
+   "id": "hole_floor_planks",
+   "label": "padló, deszka 2×2",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    96
+   ],
+   "size": [
+    2,
+    0,
+    1.985
+   ],
+   "min": [
+    -1,
+    -0.04,
+    -0.9925
+   ],
+   "max": [
+    1,
+    0,
+    0.9925
+   ],
+   "radius": 1.4089,
+   "foot": 0
+  },
+  {
+   "id": "hole_floor_tiles",
+   "label": "padló, csempe 2×2 (konyha)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    44
+   ],
+   "size": [
+    2,
+    0,
+    2
+   ],
+   "min": [
+    -1,
+    -0.04,
+    -1
+   ],
+   "max": [
+    1,
+    0,
+    1
+   ],
+   "radius": 1.4142,
+   "foot": 0
+  },
+  {
+   "id": "floor_flags",
+   "label": "padló, kőlap 2×2 (fogadó)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    120
+   ],
+   "size": [
+    1.97,
+    0,
+    1.974
+   ],
+   "min": [
+    -0.985,
+    -0.05,
+    -0.987
+   ],
+   "max": [
+    0.985,
+    0,
+    0.987
+   ],
+   "radius": 1.3944,
+   "foot": 0
+  },
+  {
+   "id": "hole_earth",
+   "label": "föld a szobák között (4×4, méretezve)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    32
+   ],
+   "size": [
+    4,
+    -0.05,
+    4
+   ],
+   "min": [
+    -2,
+    -0.05,
+    -2
+   ],
+   "max": [
+    2,
+    -0.05,
+    2
+   ],
+   "radius": 2.8284,
+   "foot": 0
+  },
+  {
+   "id": "ground_grass",
+   "label": "füves talaj (4×4, a próba-udvar)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    32
+   ],
+   "size": [
+    4,
+    -0.03,
+    4
+   ],
+   "min": [
+    -2,
+    -0.03,
+    -2
+   ],
+   "max": [
+    2,
+    -0.03,
+    2
+   ],
+   "radius": 2.8284,
+   "foot": 0
+  },
+  {
+   "id": "path_chalk",
+   "label": "ösvény-csík (2 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    16
+   ],
+   "size": [
+    2,
+    -0.015,
+    1.4
+   ],
+   "min": [
+    -1,
+    -0.015,
+    -0.7
+   ],
+   "max": [
+    1,
+    -0.015,
+    0.7
+   ],
+   "radius": 1.2207,
+   "foot": 0,
+   "length": 2
+  },
+  {
+   "id": "hole_hillcap",
+   "label": "domb-sapka (4×4×1, méretezve)",
+   "layer": "roof",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    364
+   ],
+   "size": [
+    4,
+    1,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    1,
+    2
+   ],
+   "radius": 2.8284,
+   "foot": 0
+  },
+  {
+   "id": "hole_moonpatch",
+   "label": "holdfény-folt a padlón",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    14
+   ],
+   "size": [
+    1.1,
+    0.012,
+    1.5598
+   ],
+   "min": [
+    -0.55,
+    0.012,
+    -0.7799
+   ],
+   "max": [
+    0.55,
+    0.012,
+    0.7799
+   ],
+   "radius": 0.9543,
+   "foot": 0
+  },
+  {
+   "id": "hole_hearth",
+   "label": "kandalló (párkány, kandallóóra)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    188
+   ],
+   "size": [
+    2,
+    1.73,
+    0.95
+   ],
+   "min": [
+    -1,
+    -0.01,
+    -0.425
+   ],
+   "max": [
+    1,
+    1.73,
+    0.525
+   ],
+   "radius": 1.1294,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.75,
+      -0.05
+     ],
+     "h": [
+      0.85,
+      0.75,
+      0.35
+     ]
+    }
+   ],
+   "fire": [
+    0,
+    0.18,
+    0.12,
+    "hearth"
+   ]
+  },
+  {
+   "id": "hole_range",
+   "label": "konyhai tűzhely (bogrács-kampó, üst)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    104
+   ],
+   "size": [
+    1.7,
+    1.5,
+    0.85
+   ],
+   "min": [
+    -0.85,
+    0,
+    -0.45
+   ],
+   "max": [
+    0.85,
+    1.5,
+    0.4
+   ],
+   "radius": 0.9618,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.6,
+      -0.05
+     ],
+     "h": [
+      0.75,
+      0.6,
+      0.4
+     ]
+    }
+   ],
+   "fire": [
+    0,
+    0.2,
+    0.05,
+    "hearth"
+   ]
+  },
+  {
+   "id": "hole_lamp",
+   "label": "fali lámpás",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    56
+   ],
+   "size": [
+    0.1838,
+    1.92,
+    0.3319
+   ],
+   "min": [
+    -0.0919,
+    1.595,
+    0
+   ],
+   "max": [
+    0.0919,
+    1.92,
+    0.3319
+   ],
+   "radius": 0.3444,
+   "foot": 0,
+   "fire": [
+    0,
+    1.75,
+    0.22,
+    "lantern"
+   ]
+  },
+  {
+   "id": "hole_table",
+   "label": "asztal (1,8 × 0,9)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    136
+   ],
+   "size": [
+    1.8,
+    0.875,
+    0.9
+   ],
+   "min": [
+    -0.9,
+    0,
+    -0.45
+   ],
+   "max": [
+    0.9,
+    0.875,
+    0.45
+   ],
+   "radius": 1.0062,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.38,
+      0
+     ],
+     "h": [
+      0.9,
+      0.38,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_chair",
+   "label": "szék",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    72
+   ],
+   "size": [
+    0.44,
+    0.97,
+    0.425
+   ],
+   "min": [
+    -0.22,
+    0,
+    -0.215
+   ],
+   "max": [
+    0.22,
+    0.97,
+    0.21
+   ],
+   "radius": 0.3076,
+   "foot": 0
+  },
+  {
+   "id": "hole_armchair",
+   "label": "karosszék",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    60
+   ],
+   "size": [
+    0.86,
+    1,
+    0.765
+   ],
+   "min": [
+    -0.43,
+    0,
+    -0.39
+   ],
+   "max": [
+    0.43,
+    1,
+    0.375
+   ],
+   "radius": 0.5805,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.45,
+      0
+     ],
+     "h": [
+      0.45,
+      0.45,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_bed",
+   "label": "ágy foltvarrott takaróval",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    192
+   ],
+   "size": [
+    1.15,
+    0.845,
+    1.995
+   ],
+   "min": [
+    -0.575,
+    -0.005,
+    -1.02
+   ],
+   "max": [
+    0.575,
+    0.845,
+    0.975
+   ],
+   "radius": 1.1709,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.3,
+      0
+     ],
+     "h": [
+      0.55,
+      0.3,
+      0.98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_chest",
+   "label": "láda (vasalt)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    76
+   ],
+   "size": [
+    0.9,
+    0.545,
+    0.6
+   ],
+   "min": [
+    -0.45,
+    0,
+    -0.29
+   ],
+   "max": [
+    0.45,
+    0.545,
+    0.31
+   ],
+   "radius": 0.5464,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.27,
+      0
+     ],
+     "h": [
+      0.45,
+      0.27,
+      0.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_shelf",
+   "label": "könyvespolc",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    540
+   ],
+   "size": [
+    1.21,
+    1.8,
+    0.35
+   ],
+   "min": [
+    -0.605,
+    0,
+    -0.18
+   ],
+   "max": [
+    0.605,
+    1.8,
+    0.17
+   ],
+   "radius": 0.6312,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.9,
+      0
+     ],
+     "h": [
+      0.6,
+      0.9,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_dresser",
+   "label": "konyhaszekrény tányérokkal",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    364
+   ],
+   "size": [
+    1.44,
+    1.825,
+    0.54
+   ],
+   "min": [
+    -0.72,
+    0,
+    -0.27
+   ],
+   "max": [
+    0.72,
+    1.825,
+    0.27
+   ],
+   "radius": 0.769,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.9,
+      0
+     ],
+     "h": [
+      0.7,
+      0.9,
+      0.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_pantry",
+   "label": "kamrapolc (befőttek, sajt)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    488
+   ],
+   "size": [
+    1.275,
+    1.7,
+    0.4
+   ],
+   "min": [
+    -0.605,
+    -0.0206,
+    -0.2
+   ],
+   "max": [
+    0.67,
+    1.7,
+    0.2
+   ],
+   "radius": 0.6992,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.85,
+      0
+     ],
+     "h": [
+      0.6,
+      0.85,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_desk",
+   "label": "íróasztal (Bilbó dolgozószobája)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    116
+   ],
+   "size": [
+    1.3,
+    0.9524,
+    0.7
+   ],
+   "min": [
+    -0.65,
+    0,
+    -0.35
+   ],
+   "max": [
+    0.65,
+    0.9524,
+    0.35
+   ],
+   "radius": 0.7382,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.4,
+      0
+     ],
+     "h": [
+      0.65,
+      0.4,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_rug",
+   "label": "kerek szőnyeg",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    104
+   ],
+   "size": [
+    2.2,
+    0.018,
+    2.1448
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.0724
+   ],
+   "max": [
+    1.1,
+    0.018,
+    1.0724
+   ],
+   "radius": 1.5362,
+   "foot": 0
+  },
+  {
+   "id": "hole_pegs",
+   "label": "fogas kalapokkal, köpenyekkel",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    128
+   ],
+   "size": [
+    1.66,
+    1.92,
+    0.2786
+   ],
+   "min": [
+    -0.8,
+    0.73,
+    0
+   ],
+   "max": [
+    0.86,
+    1.92,
+    0.2786
+   ],
+   "radius": 0.904,
+   "foot": 0
+  },
+  {
+   "id": "hole_casks",
+   "label": "hordóállvány (pince)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    168
+   ],
+   "size": [
+    2,
+    0.85,
+    0.7
+   ],
+   "min": [
+    -1,
+    -0.05,
+    -0.35
+   ],
+   "max": [
+    1,
+    0.85,
+    0.35
+   ],
+   "radius": 1.0595,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.55,
+      0
+     ],
+     "h": [
+      1,
+      0.55,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn_wall_2m",
+   "label": "fogadó-fal (kő lábazat, gerenda + vakolat)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    110
+   ],
+   "size": [
+    2.06,
+    3,
+    0.44
+   ],
+   "min": [
+    -1.03,
+    0,
+    -0.22
+   ],
+   "max": [
+    1.03,
+    3,
+    0.22
+   ],
+   "radius": 1.0532,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      1,
+      1.5,
+      0.175
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.35
+  },
+  {
+   "id": "inn_wall_door",
+   "label": "fogadó-fal kerek ajtóval",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    374
+   ],
+   "size": [
+    2.1787,
+    3,
+    2.2988
+   ],
+   "min": [
+    -1.07,
+    -0.0432,
+    -2.0788
+   ],
+   "max": [
+    1.1087,
+    3,
+    0.22
+   ],
+   "radius": 2.356,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -0.775,
+      1.5,
+      0
+     ],
+     "h": [
+      0.22499999999999998,
+      1.5,
+      0.175
+     ]
+    },
+    {
+     "c": [
+      0.775,
+      1.5,
+      0
+     ],
+     "h": [
+      0.22499999999999998,
+      1.5,
+      0.175
+     ]
+    },
+    {
+     "c": [
+      0,
+      2.475,
+      0
+     ],
+     "h": [
+      0.55,
+      0.525,
+      0.175
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.35,
+   "capGap": 1.6,
+   "opening": {
+    "w": 1.1,
+    "h": 1.95,
+    "round": 1.9
+   }
+  },
+  {
+   "id": "inn_wall_window",
+   "label": "fogadó-fal ablakkal (meleg fény)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    102
+   ],
+   "size": [
+    2,
+    3,
+    0.44
+   ],
+   "min": [
+    -1,
+    0,
+    -0.22
+   ],
+   "max": [
+    1,
+    3,
+    0.22
+   ],
+   "radius": 1.0239,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      1,
+      1.5,
+      0.175
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.35
+  },
+  {
+   "id": "inn_bar",
+   "label": "söntéspult hordókkal",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    296
+   ],
+   "size": [
+    3.1,
+    1.75,
+    1.3
+   ],
+   "min": [
+    -1.55,
+    0,
+    -0.95
+   ],
+   "max": [
+    1.55,
+    1.75,
+    0.35
+   ],
+   "radius": 1.818,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.55,
+      0
+     ],
+     "h": [
+      1.5,
+      0.55,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn_table",
+   "label": "hosszú asztal korsókkal",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    160
+   ],
+   "size": [
+    2.4,
+    0.89,
+    0.85
+   ],
+   "min": [
+    -1.2,
+    0,
+    -0.425
+   ],
+   "max": [
+    1.2,
+    0.89,
+    0.425
+   ],
+   "radius": 1.273,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.38,
+      0
+     ],
+     "h": [
+      1.2,
+      0.38,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn_bench",
+   "label": "pad",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    60
+   ],
+   "size": [
+    2.2,
+    0.475,
+    0.32
+   ],
+   "min": [
+    -1.1,
+    0,
+    -0.16
+   ],
+   "max": [
+    1.1,
+    0.475,
+    0.16
+   ],
+   "radius": 1.1116,
+   "foot": 0
+  },
+  {
+   "id": "inn_hearth",
+   "label": "nagy kandalló (fogadó)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    108
+   ],
+   "size": [
+    2.8,
+    2.1,
+    1.2
+   ],
+   "min": [
+    -1.4,
+    -0.01,
+    -0.5
+   ],
+   "max": [
+    1.4,
+    2.1,
+    0.7
+   ],
+   "radius": 1.5652,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1,
+      -0.1
+     ],
+     "h": [
+      1.25,
+      1,
+      0.4
+     ]
+    }
+   ],
+   "fire": [
+    0,
+    0.2,
+    0.05,
+    "hearth"
+   ]
+  },
+  {
+   "id": "timber_post",
+   "label": "gerenda-oszlop",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    36
+   ],
+   "size": [
+    1.0726,
+    3.0278,
+    0.24
+   ],
+   "min": [
+    -0.5363,
+    0,
+    -0.12
+   ],
+   "max": [
+    0.5363,
+    3.0278,
+    0.12
+   ],
+   "radius": 0.5496,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      0.12,
+      1.5,
+      0.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mill_wall_2m",
+   "label": "malom-fal (terméskő)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    134
+   ],
+   "size": [
+    2,
+    3.2,
+    0.56
+   ],
+   "min": [
+    -1,
+    0,
+    -0.28
+   ],
+   "max": [
+    1,
+    3.2,
+    0.28
+   ],
+   "radius": 1.0385,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.6,
+      0
+     ],
+     "h": [
+      1,
+      1.6,
+      0.25
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.5
+  },
+  {
+   "id": "mill_wall_door",
+   "label": "malom-fal kétszárnyú ajtóval",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    68
+   ],
+   "size": [
+    2,
+    3.2,
+    1.2281
+   ],
+   "min": [
+    -1,
+    0,
+    -0.9481
+   ],
+   "max": [
+    1,
+    3.2,
+    0.28
+   ],
+   "radius": 1.378,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -0.85,
+      1.6,
+      0
+     ],
+     "h": [
+      0.15000000000000002,
+      1.6,
+      0.25
+     ]
+    },
+    {
+     "c": [
+      0.85,
+      1.6,
+      0
+     ],
+     "h": [
+      0.15000000000000002,
+      1.6,
+      0.25
+     ]
+    },
+    {
+     "c": [
+      0,
+      2.6500000000000004,
+      0
+     ],
+     "h": [
+      0.7,
+      0.55,
+      0.25
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.5,
+   "capGap": 1.4,
+   "opening": {
+    "w": 1.4,
+    "h": 2.1
+   }
+  },
+  {
+   "id": "mill_wall_window",
+   "label": "malom-fal résablakkal",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    54
+   ],
+   "size": [
+    2,
+    3.2,
+    0.5
+   ],
+   "min": [
+    -1,
+    0,
+    -0.25
+   ],
+   "max": [
+    1,
+    3.2,
+    0.25
+   ],
+   "radius": 1.0308,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.6,
+      0
+     ],
+     "h": [
+      1,
+      1.6,
+      0.25
+     ]
+    }
+   ],
+   "length": 2,
+   "thick": 0.5
+  },
+  {
+   "id": "mill_stones",
+   "label": "őrlőpad (malomkövek, garat)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    168
+   ],
+   "size": [
+    2.2,
+    2.3841,
+    2.2
+   ],
+   "min": [
+    -1.1,
+    0,
+    -1.1
+   ],
+   "max": [
+    1.1,
+    2.3841,
+    1.1
+   ],
+   "radius": 1.5556,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.6,
+      0
+     ],
+     "h": [
+      1,
+      0.6,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mill_gear",
+   "label": "fogaskerék a vízikerék tengelyén",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    408
+   ],
+   "size": [
+    2.54,
+    2.57,
+    1.4
+   ],
+   "min": [
+    -1.27,
+    0,
+    -1.2
+   ],
+   "max": [
+    1.27,
+    2.57,
+    0.2
+   ],
+   "radius": 1.7473,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.25,
+      0
+     ],
+     "h": [
+      1.25,
+      1.25,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sack_pile",
+   "label": "zsákhalom",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    100
+   ],
+   "size": [
+    1.7612,
+    0.8079,
+    0.7436
+   ],
+   "min": [
+    -0.8096,
+    0.008,
+    -0.4254
+   ],
+   "max": [
+    0.9516,
+    0.8079,
+    0.3182
+   ],
+   "radius": 1.0424,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.35,
+      0
+     ],
+     "h": [
+      0.75,
+      0.35,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grain_bin",
+   "label": "gabonás láda",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    72
+   ],
+   "size": [
+    1.5,
+    1,
+    0.92
+   ],
+   "min": [
+    -0.75,
+    0,
+    -0.45
+   ],
+   "max": [
+    0.75,
+    1,
+    0.47
+   ],
+   "radius": 0.8851,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.5,
+      0
+     ],
+     "h": [
+      0.75,
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  }
+ ]
+}

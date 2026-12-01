@@ -1,0 +1,55 @@
+{
+ "id": "z04",
+ "name": "Z04 fallen barrow",
+ "version": 1,
+ "bbox": [
+  229,
+  248,
+  89,
+  101
+ ],
+ "floor": 32.9,
+ "meshes": [
+  {
+   "name": "main",
+   "vertices": 6371,
+   "triangles": 6404
+  }
+ ],
+ "solid": "solid",
+ "pillars": [],
+ "doors": [],
+ "chunks": {
+  "main.pos": {
+   "offset": 0,
+   "length": 19113,
+   "type": "Float32Array"
+  },
+  "main.nrm": {
+   "offset": 76452,
+   "length": 25484,
+   "type": "Int8Array"
+  },
+  "main.bake": {
+   "offset": 101936,
+   "length": 25484,
+   "type": "Uint8Array"
+  },
+  "main.mat": {
+   "offset": 127420,
+   "length": 6371,
+   "type": "Uint8Array"
+  },
+  "main.index": {
+   "offset": 133792,
+   "length": 19212,
+   "type": "Uint16Array"
+  },
+  "solid": {
+   "offset": 172216,
+   "length": 56952,
+   "type": "Float32Array"
+  }
+ },
+ "bytes": 400024
+}

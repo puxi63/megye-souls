@@ -1,0 +1,58 @@
+{
+ "format": "souls-interior-1",
+ "id": "green-dragon",
+ "label": "a Zöld Sárkány [ellenőrizendő] — W-40a egyeztetés (W-40b helyezi el)",
+ "about": "W-40a (the W-38 hand-over: the Green Dragon's exterior 18 x 10 m vs the W-36 trial taproom 12 x 8 m): the inn as ONE building plan at the TERV-2 3.3 M05 size — 18 x 10 m outside (the walls' centre lines 17.6 x 9.6), the big taproom 10 x 7 m with the hub hearth TM-2 on its west wall (TERV-2 3.7), the counter, two round doors on the south (camera) side, the bar passage, the kitchen, the store and a small back parlour; the plan's own walls are the exterior (no kit-shire inn_dragon shell over it: that piece's single collider box would close the doors), its roof the scaled house_roof with two chimneys; kit-shire's inn_sign_dragon stands outside (the area's placement). Map metres, the origin = the south-west corner. Placed by W-40b (src/areas/shire/bywater.js).",
+ "kind": "building",
+ "atmos": "indoor",
+ "ceiling": 3.0,
+ "kits": { "wall": "inn_wall_2m", "door": "inn_wall_door", "floor": "floor_flags" },
+ "rooms": [
+  { "id": "taproom", "label": "ivó", "rect": [0, 0, 10, 7], "items": [
+    { "kit": "inn_hearth", "at": [0.72, 3.6], "yaw": 270 },
+    { "kit": "inn_table", "at": [4.6, 2.7] }, { "kit": "inn_bench", "at": [4.6, 3.35] }, { "kit": "inn_bench", "at": [4.6, 2.05] },
+    { "kit": "inn_table", "at": [7.9, 2.7] }, { "kit": "inn_bench", "at": [7.9, 3.35] }, { "kit": "inn_bench", "at": [7.9, 2.05] },
+    { "kit": "inn_table", "at": [5.2, 5.6], "yaw": 0 }, { "kit": "inn_bench", "at": [5.2, 6.25] },
+    { "kit": "timber_post", "at": [3.0, 4.4] }, { "kit": "timber_post", "at": [7.0, 4.4] },
+    { "kit": "hole_armchair", "at": [1.9, 2.0], "yaw": 250 },
+    { "kit": "hole_lamp", "at": [2.6, 6.82] }, { "kit": "hole_lamp", "at": [8.6, 6.82] }
+  ] },
+  { "id": "bar", "label": "söntés és átjáró", "rect": [10, 0, 13, 9.6], "items": [
+    { "kit": "inn_bar", "at": [11.5, 3.6], "yaw": 90 },
+    { "kit": "barrel", "at": [12.4, 6.2] }, { "kit": "barrel", "at": [12.4, 7.05] }, { "kit": "barrel", "at": [12.4, 7.9] },
+    { "kit": "hole_lamp", "at": [11.5, 9.42] }
+  ] },
+  { "id": "kitchen", "label": "konyha", "rect": [13, 0, 17.6, 5.2], "floor": "hole_floor_tiles", "items": [
+    { "kit": "hole_range", "at": [15.3, 4.6] },
+    { "kit": "hole_dresser", "at": [17.18, 2.4], "yaw": 90 },
+    { "kit": "hole_table", "at": [15.0, 2.2], "scale": [0.8, 1, 0.9] },
+    { "kit": "barrel", "at": [13.6, 0.7] }
+  ] },
+  { "id": "store", "label": "kamra és pincelejáró", "rect": [13, 5.2, 17.6, 9.6], "items": [
+    { "kit": "hole_casks", "at": [15.3, 9.1] },
+    { "kit": "crate", "at": [16.9, 6.0], "yaw": 10 }, { "kit": "crate", "at": [16.8, 6.85], "yaw": -8 },
+    { "kit": "sack_pile", "at": [14.0, 6.2], "yaw": 20 }
+  ] },
+  { "id": "parlour", "label": "hátsó szoba", "rect": [0, 7, 10, 9.6], "items": [
+    { "kit": "hole_table", "at": [5.0, 8.3] },
+    { "kit": "hole_chair", "at": [4.3, 8.3], "yaw": 90 }, { "kit": "hole_chair", "at": [5.7, 8.3], "yaw": 270 },
+    { "kit": "hole_shelf", "at": [9.64, 8.3], "yaw": 90 },
+    { "kit": "hole_lamp", "at": [1.5, 9.42] }
+  ] }
+ ],
+ "doors": [
+  { "at": [13, 2.6], "rooms": ["bar", "kitchen"] },
+  { "at": [13, 7.4], "rooms": ["bar", "store"] },
+  { "at": [5.0, 7], "rooms": ["taproom", "parlour"] }
+ ],
+ "openings": [ { "at": [10, 3.5], "w": 5, "rooms": ["taproom", "bar"] } ],
+ "outerDoors": [
+  { "at": [3.0, 0], "room": "taproom", "kit": "inn_wall_door" },
+  { "at": [11.5, 0], "room": "bar", "kit": "inn_wall_door" }
+ ],
+ "windows": [
+  { "at": [6.5, 0], "kit": "inn_wall_window" }, { "at": [15.3, 0], "kit": "inn_wall_window" },
+  { "at": [0, 5.8], "kit": "inn_wall_window" }, { "at": [17.6, 7.4], "kit": "inn_wall_window" }
+ ],
+ "shell": { "wallH": 3.0, "roofH": 1.4, "chimneys": [[0.9, 3.6, 2.6], [15.3, 4.6, 2.7]] }
+}

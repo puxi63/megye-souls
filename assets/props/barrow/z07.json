@@ -1,0 +1,105 @@
+{
+ "id": "z07",
+ "name": "Z07 small barrow",
+ "version": 1,
+ "bbox": [
+  262,
+  278,
+  175,
+  228
+ ],
+ "floor": 36,
+ "meshes": [
+  {
+   "name": "main",
+   "vertices": 12123,
+   "triangles": 10042
+  }
+ ],
+ "solid": "solid",
+ "pillars": [],
+ "doors": [
+  {
+   "name": "rv3-wedge",
+   "vertices": 110,
+   "triangles": 128,
+   "id": "rv3-wedge",
+   "open": {
+    "move": [
+     0,
+     -0.9,
+     -0.75
+    ],
+    "tilt": -1.5708
+   },
+   "centre": [
+    270,
+    197.8,
+    36.79
+   ]
+  }
+ ],
+ "chunks": {
+  "main.pos": {
+   "offset": 0,
+   "length": 36369,
+   "type": "Float32Array"
+  },
+  "main.nrm": {
+   "offset": 145476,
+   "length": 48492,
+   "type": "Int8Array"
+  },
+  "main.bake": {
+   "offset": 193968,
+   "length": 48492,
+   "type": "Uint8Array"
+  },
+  "main.mat": {
+   "offset": 242460,
+   "length": 12123,
+   "type": "Uint8Array"
+  },
+  "main.index": {
+   "offset": 254584,
+   "length": 30126,
+   "type": "Uint16Array"
+  },
+  "solid": {
+   "offset": 314836,
+   "length": 80406,
+   "type": "Float32Array"
+  },
+  "rv3-wedge.pos": {
+   "offset": 636460,
+   "length": 330,
+   "type": "Float32Array"
+  },
+  "rv3-wedge.nrm": {
+   "offset": 637780,
+   "length": 440,
+   "type": "Int8Array"
+  },
+  "rv3-wedge.bake": {
+   "offset": 638220,
+   "length": 440,
+   "type": "Uint8Array"
+  },
+  "rv3-wedge.mat": {
+   "offset": 638660,
+   "length": 110,
+   "type": "Uint8Array"
+  },
+  "rv3-wedge.index": {
+   "offset": 638772,
+   "length": 384,
+   "type": "Uint16Array"
+  },
+  "rv3-wedge.tris": {
+   "offset": 639540,
+   "length": 1152,
+   "type": "Float32Array"
+  }
+ },
+ "bytes": 644148
+}

@@ -1,0 +1,28 @@
+{
+ "format": "souls-interior-1",
+ "id": "inn",
+ "label": "fogadó — próba-ivó (a Zöld Sárkány [ellenőrizendő] mintájára)",
+ "about": "W-36 trial: a small taproom 12 x 8 m (TERV-2 3.3 M05: the Green Dragon's taproom is 10 x 7 m in an 18 x 10 m building): a round door on the south (camera) side, the counter along the back wall, the big hearth on the west wall (the hub fire TM-2), long tables and benches, posts. Map metres, the origin = the south-west corner.",
+ "kind": "building",
+ "atmos": "indoor",
+ "ceiling": 3.0,
+ "kits": { "wall": "inn_wall_2m", "door": "inn_wall_door", "floor": "floor_flags" },
+ "rooms": [
+  { "id": "taproom", "label": "ivó", "rect": [0, 0, 12, 8], "items": [
+    { "kit": "inn_bar", "at": [6.6, 6.75] },
+    { "kit": "inn_hearth", "at": [0.72, 4.2], "yaw": 270 },
+    { "kit": "inn_table", "at": [5.4, 3.3] }, { "kit": "inn_bench", "at": [5.4, 3.95] }, { "kit": "inn_bench", "at": [5.4, 2.65] },
+    { "kit": "inn_table", "at": [9.4, 3.3] }, { "kit": "inn_bench", "at": [9.4, 3.95] }, { "kit": "inn_bench", "at": [9.4, 2.65] },
+    { "kit": "timber_post", "at": [3.4, 5.2] }, { "kit": "timber_post", "at": [8.6, 5.2] },
+    { "kit": "hole_lamp", "at": [3.0, 7.82] }, { "kit": "hole_lamp", "at": [10.8, 7.82] },
+    { "kit": "barrel", "at": [11.3, 0.8] }, { "kit": "barrel", "at": [11.3, 1.65] }, { "kit": "crate", "at": [10.5, 0.75], "yaw": 14 },
+    { "kit": "hole_armchair", "at": [2.1, 2.6], "yaw": 250 }
+  ] }
+ ],
+ "outerDoors": [ { "at": [3.0, 0], "room": "taproom", "kit": "inn_wall_door" } ],
+ "windows": [
+  { "at": [7.0, 0], "kit": "inn_wall_window" }, { "at": [10.0, 0], "kit": "inn_wall_window" },
+  { "at": [12, 3.0], "kit": "inn_wall_window" }, { "at": [12, 6.0], "kit": "inn_wall_window" }
+ ],
+ "shell": { "wallH": 3.0, "roofH": 1.25, "chimneys": [[0.9, 4.2, 2.6]] }
+}

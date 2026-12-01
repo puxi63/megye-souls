@@ -1,0 +1,38 @@
+{
+ "format": "souls-interior-1",
+ "id": "golden-perch",
+ "label": "az Arany Sügér [ellenőrizendő: a magyar név] — W-40g belső tér",
+ "about": "W-40g: the Golden Perch's taproom as a BURIED interior (src/areas/shire/inns-data.js): the exterior stays the kit-shire inn_perch of W-40e; its door is an interaction (a short fade) into this plan, placed under the building's footprint at a fixed depth (the one-sided terrain ignores the hero there). The taproom with TM-2b's hearth on the west wall, the bar with the landlord, a back store. Only interior kit pieces (kit-hole / kit-common: no new program). Map metres, the origin = the south-west corner (map 1053.2, 577.4). [értelmezés: the layout is ours; FR I/4 only names the inn and its beer]",
+ "kind": "building",
+ "atmos": "indoor",
+ "ceiling": 3.0,
+ "kits": { "wall": "inn_wall_2m", "door": "inn_wall_door", "floor": "floor_flags" },
+ "rooms": [
+  { "id": "taproom", "label": "ivó", "rect": [0, 0, 8.6, 6.2], "items": [
+    { "kit": "inn_hearth", "at": [0.72, 3.1], "yaw": 270 },
+    { "kit": "inn_table", "at": [4.6, 1.9] }, { "kit": "inn_bench", "at": [4.6, 2.55] }, { "kit": "inn_bench", "at": [4.6, 1.25] },
+    { "kit": "inn_table", "at": [4.6, 4.7] }, { "kit": "inn_bench", "at": [4.6, 5.35] }, { "kit": "inn_bench", "at": [4.6, 4.05] },
+    { "kit": "timber_post", "at": [7.0, 3.1] },
+    { "kit": "hole_armchair", "at": [1.8, 1.3], "yaw": 250 },
+    { "kit": "hole_lamp", "at": [1.4, 6.02] }, { "kit": "hole_lamp", "at": [4.6, 6.02] }
+  ] },
+  { "id": "bar", "label": "söntés", "rect": [8.6, 0, 13.6, 6.2], "items": [
+    { "kit": "inn_bar", "at": [10.9, 3.2], "yaw": 90 },
+    { "kit": "barrel", "at": [13.0, 4.9] }, { "kit": "barrel", "at": [13.0, 5.7] }, { "kit": "barrel", "at": [12.2, 5.7] },
+    { "kit": "hole_shelf", "at": [13.4, 2.2], "yaw": 90 },
+    { "kit": "hole_lamp", "at": [11.2, 0.18], "yaw": 180 }
+  ] },
+  { "id": "store", "label": "kamra", "rect": [0, 6.2, 13.6, 9.0], "items": [
+    { "kit": "hole_casks", "at": [7.0, 8.55] },
+    { "kit": "sack_pile", "at": [2.0, 8.3], "yaw": 10 },
+    { "kit": "crate", "at": [12.6, 7.2], "yaw": 8 }, { "kit": "crate", "at": [12.5, 8.2], "yaw": -6 },
+    { "kit": "barrel", "at": [10.6, 8.5] },
+    { "kit": "hole_lamp", "at": [4.0, 8.82] }
+  ] }
+ ],
+ "doors": [ { "at": [7.6, 6.2], "rooms": ["taproom", "store"] } ],
+ "openings": [ { "at": [8.6, 3.1], "w": 4.0, "rooms": ["taproom", "bar"] } ],
+ "front": { "at": [6.8, 0], "room": "taproom", "closed": true },
+ "shell": { "wallH": 3.0, "roofH": 1.2 },
+ "camera": { "yaw": 0 }
+}

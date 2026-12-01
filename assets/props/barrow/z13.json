@@ -1,0 +1,323 @@
+{
+ "id": "z13",
+ "name": "Z13 great barrow",
+ "version": 1,
+ "bbox": [
+  261,
+  350,
+  421,
+  451
+ ],
+ "floor": 56,
+ "meshes": [
+  {
+   "name": "main",
+   "vertices": 40840,
+   "triangles": 29091
+  }
+ ],
+ "solid": "solid",
+ "pillars": [
+  {
+   "name": "z13-pillar-nw",
+   "vertices": 252,
+   "triangles": 440,
+   "id": "z13-pillar-nw",
+   "at": [
+    297,
+    436
+   ],
+   "r": 0.7,
+   "y0": 56,
+   "y1": 60.9427288128431
+  },
+  {
+   "name": "z13-pillar-se",
+   "vertices": 252,
+   "triangles": 440,
+   "id": "z13-pillar-se",
+   "at": [
+    305,
+    428
+   ],
+   "r": 0.7,
+   "y0": 56,
+   "y1": 60.9427288128431
+  },
+  {
+   "name": "z13-standing-stone",
+   "vertices": 294,
+   "triangles": 432,
+   "id": "z13-standing-stone",
+   "at": [
+    288.5,
+    432
+   ],
+   "r": 0.42,
+   "y0": 56,
+   "y1": 57.6
+  }
+ ],
+ "doors": [
+  {
+   "name": "rv2-slab",
+   "vertices": 104,
+   "triangles": 116,
+   "id": "rv2-slab",
+   "open": {
+    "move": [
+     0,
+     0,
+     -1.68
+    ],
+    "tilt": 0
+   },
+   "centre": [
+    285.74,
+    432,
+    57.19
+   ]
+  },
+  {
+   "name": "rv4-crack",
+   "vertices": 95,
+   "triangles": 112,
+   "id": "rv4-crack",
+   "open": {
+    "hide": true
+   },
+   "centre": [
+    310.01,
+    432,
+    57
+   ]
+  },
+  {
+   "name": "rv4-plug",
+   "vertices": 182,
+   "triangles": 240,
+   "id": "rv4-plug",
+   "open": {
+    "hide": true
+   },
+   "centre": [
+    346.05,
+    432,
+    57.425
+   ]
+  }
+ ],
+ "chunks": {
+  "main.pos": {
+   "offset": 0,
+   "length": 122520,
+   "type": "Float32Array"
+  },
+  "main.nrm": {
+   "offset": 490080,
+   "length": 163360,
+   "type": "Int8Array"
+  },
+  "main.bake": {
+   "offset": 653440,
+   "length": 163360,
+   "type": "Uint8Array"
+  },
+  "main.mat": {
+   "offset": 816800,
+   "length": 40840,
+   "type": "Uint8Array"
+  },
+  "main.index": {
+   "offset": 857640,
+   "length": 87273,
+   "type": "Uint16Array"
+  },
+  "solid": {
+   "offset": 1032188,
+   "length": 229833,
+   "type": "Float32Array"
+  },
+  "z13-pillar-nw.pos": {
+   "offset": 1951520,
+   "length": 756,
+   "type": "Float32Array"
+  },
+  "z13-pillar-nw.nrm": {
+   "offset": 1954544,
+   "length": 1008,
+   "type": "Int8Array"
+  },
+  "z13-pillar-nw.bake": {
+   "offset": 1955552,
+   "length": 1008,
+   "type": "Uint8Array"
+  },
+  "z13-pillar-nw.mat": {
+   "offset": 1956560,
+   "length": 252,
+   "type": "Uint8Array"
+  },
+  "z13-pillar-nw.index": {
+   "offset": 1956812,
+   "length": 1320,
+   "type": "Uint16Array"
+  },
+  "z13-pillar-nw.tris": {
+   "offset": 1959452,
+   "length": 3960,
+   "type": "Float32Array"
+  },
+  "z13-pillar-se.pos": {
+   "offset": 1975292,
+   "length": 756,
+   "type": "Float32Array"
+  },
+  "z13-pillar-se.nrm": {
+   "offset": 1978316,
+   "length": 1008,
+   "type": "Int8Array"
+  },
+  "z13-pillar-se.bake": {
+   "offset": 1979324,
+   "length": 1008,
+   "type": "Uint8Array"
+  },
+  "z13-pillar-se.mat": {
+   "offset": 1980332,
+   "length": 252,
+   "type": "Uint8Array"
+  },
+  "z13-pillar-se.index": {
+   "offset": 1980584,
+   "length": 1320,
+   "type": "Uint16Array"
+  },
+  "z13-pillar-se.tris": {
+   "offset": 1983224,
+   "length": 3960,
+   "type": "Float32Array"
+  },
+  "z13-standing-stone.pos": {
+   "offset": 1999064,
+   "length": 882,
+   "type": "Float32Array"
+  },
+  "z13-standing-stone.nrm": {
+   "offset": 2002592,
+   "length": 1176,
+   "type": "Int8Array"
+  },
+  "z13-standing-stone.bake": {
+   "offset": 2003768,
+   "length": 1176,
+   "type": "Uint8Array"
+  },
+  "z13-standing-stone.mat": {
+   "offset": 2004944,
+   "length": 294,
+   "type": "Uint8Array"
+  },
+  "z13-standing-stone.index": {
+   "offset": 2005240,
+   "length": 1296,
+   "type": "Uint16Array"
+  },
+  "z13-standing-stone.tris": {
+   "offset": 2007832,
+   "length": 3888,
+   "type": "Float32Array"
+  },
+  "rv2-slab.pos": {
+   "offset": 2023384,
+   "length": 312,
+   "type": "Float32Array"
+  },
+  "rv2-slab.nrm": {
+   "offset": 2024632,
+   "length": 416,
+   "type": "Int8Array"
+  },
+  "rv2-slab.bake": {
+   "offset": 2025048,
+   "length": 416,
+   "type": "Uint8Array"
+  },
+  "rv2-slab.mat": {
+   "offset": 2025464,
+   "length": 104,
+   "type": "Uint8Array"
+  },
+  "rv2-slab.index": {
+   "offset": 2025568,
+   "length": 348,
+   "type": "Uint16Array"
+  },
+  "rv2-slab.tris": {
+   "offset": 2026264,
+   "length": 1044,
+   "type": "Float32Array"
+  },
+  "rv4-crack.pos": {
+   "offset": 2030440,
+   "length": 285,
+   "type": "Float32Array"
+  },
+  "rv4-crack.nrm": {
+   "offset": 2031580,
+   "length": 380,
+   "type": "Int8Array"
+  },
+  "rv4-crack.bake": {
+   "offset": 2031960,
+   "length": 380,
+   "type": "Uint8Array"
+  },
+  "rv4-crack.mat": {
+   "offset": 2032340,
+   "length": 95,
+   "type": "Uint8Array"
+  },
+  "rv4-crack.index": {
+   "offset": 2032436,
+   "length": 336,
+   "type": "Uint16Array"
+  },
+  "rv4-crack.tris": {
+   "offset": 2033108,
+   "length": 1008,
+   "type": "Float32Array"
+  },
+  "rv4-plug.pos": {
+   "offset": 2037140,
+   "length": 546,
+   "type": "Float32Array"
+  },
+  "rv4-plug.nrm": {
+   "offset": 2039324,
+   "length": 728,
+   "type": "Int8Array"
+  },
+  "rv4-plug.bake": {
+   "offset": 2040052,
+   "length": 728,
+   "type": "Uint8Array"
+  },
+  "rv4-plug.mat": {
+   "offset": 2040780,
+   "length": 182,
+   "type": "Uint8Array"
+  },
+  "rv4-plug.index": {
+   "offset": 2040964,
+   "length": 720,
+   "type": "Uint16Array"
+  },
+  "rv4-plug.tris": {
+   "offset": 2042404,
+   "length": 2160,
+   "type": "Float32Array"
+  }
+ },
+ "bytes": 2051044
+}

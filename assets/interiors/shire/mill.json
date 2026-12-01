@@ -1,0 +1,213 @@
+{
+ "format": "souls-interior-1",
+ "id": "mill",
+ "label": "a malom (MO2) — W-40a",
+ "about": "W-40a: the W-36 mill floor as the real mill of M04 / MO2 (TERV-2 3.3): placed by src/areas/shire/area.js with the origin (its south-west corner) at map (166, 530.5), floor h 9.3; the double door on the south side is LOCKED until the key of ME-02 (the area lays a collider in the doorway), the niche under the wheel holds MT-2 (Lotho's money chest [értelmezés]).",
+ "kind": "building",
+ "atmos": "indoor",
+ "ceiling": 3.2,
+ "kits": {
+  "wall": "mill_wall_2m",
+  "door": "mill_wall_door",
+  "floor": "hole_floor_planks"
+ },
+ "rooms": [
+  {
+   "id": "floor-s",
+   "label": "őrlő-padló",
+   "rect": [
+    0,
+    0,
+    12,
+    5
+   ],
+   "items": [
+    {
+     "kit": "mill_stones",
+     "at": [
+      5.6,
+      2.6
+     ]
+    },
+    {
+     "kit": "mill_gear",
+     "at": [
+      11.15,
+      2.4
+     ],
+     "yaw": 90
+    },
+    {
+     "kit": "grain_bin",
+     "at": [
+      0.75,
+      1.6
+     ],
+     "yaw": 270
+    },
+    {
+     "kit": "sack_pile",
+     "at": [
+      8.3,
+      0.9
+     ],
+     "yaw": 180
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      0.25,
+      4.2
+     ],
+     "yaw": 270
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      11.75,
+      4.4
+     ],
+     "yaw": 90
+    }
+   ]
+  },
+  {
+   "id": "floor-n",
+   "label": "zsákraktár",
+   "rect": [
+    0,
+    5,
+    9,
+    8
+   ],
+   "items": [
+    {
+     "kit": "sack_pile",
+     "at": [
+      1.8,
+      7
+     ]
+    },
+    {
+     "kit": "sack_pile",
+     "at": [
+      4.2,
+      7.1
+     ],
+     "yaw": 10
+    },
+    {
+     "kit": "crate",
+     "at": [
+      7.6,
+      7.2
+     ],
+     "yaw": 6
+    },
+    {
+     "kit": "barrel",
+     "at": [
+      6.6,
+      7.25
+     ]
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      3,
+      7.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "niche",
+   "label": "fülke a vízikerék alatt",
+   "rect": [
+    9,
+    5,
+    12,
+    8
+   ],
+   "floor": "floor_flags",
+   "items": [
+    {
+     "kit": "hole_chest",
+     "at": [
+      10.6,
+      7.2
+     ]
+    },
+    {
+     "kit": "hole_lamp",
+     "at": [
+      11.2,
+      7.75
+     ]
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "at": [
+    10.5,
+    5
+   ],
+   "rooms": [
+    "floor-s",
+    "niche"
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "at": [
+    4.5,
+    5
+   ],
+   "w": 9,
+   "rooms": [
+    "floor-s",
+    "floor-n"
+   ]
+  }
+ ],
+ "outerDoors": [
+  {
+   "at": [
+    3,
+    0
+   ],
+   "room": "floor-s",
+   "kit": "mill_wall_door"
+  }
+ ],
+ "windows": [
+  {
+   "at": [
+    8,
+    0
+   ],
+   "kit": "mill_wall_window"
+  },
+  {
+   "at": [
+    0,
+    3
+   ],
+   "kit": "mill_wall_window"
+  },
+  {
+   "at": [
+    5,
+    8
+   ],
+   "kit": "mill_wall_window"
+  }
+ ],
+ "shell": {
+  "wallH": 3.2,
+  "roofH": 1.3
+ }
+}

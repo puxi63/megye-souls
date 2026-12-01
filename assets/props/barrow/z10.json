@@ -1,0 +1,105 @@
+{
+ "id": "z10",
+ "name": "Z10 middle barrow",
+ "version": 1,
+ "bbox": [
+  436,
+  467,
+  206,
+  224
+ ],
+ "floor": 35.1,
+ "meshes": [
+  {
+   "name": "main",
+   "vertices": 7965,
+   "triangles": 6952
+  }
+ ],
+ "solid": "solid",
+ "pillars": [],
+ "doors": [
+  {
+   "name": "t1-slab",
+   "vertices": 76,
+   "triangles": 76,
+   "id": "t1-slab",
+   "open": {
+    "move": [
+     0.05,
+     -0.6,
+     0
+    ],
+    "tilt": -1.2
+   },
+   "centre": [
+    462.93,
+    215,
+    36.225
+   ]
+  }
+ ],
+ "chunks": {
+  "main.pos": {
+   "offset": 0,
+   "length": 23895,
+   "type": "Float32Array"
+  },
+  "main.nrm": {
+   "offset": 95580,
+   "length": 31860,
+   "type": "Int8Array"
+  },
+  "main.bake": {
+   "offset": 127440,
+   "length": 31860,
+   "type": "Uint8Array"
+  },
+  "main.mat": {
+   "offset": 159300,
+   "length": 7965,
+   "type": "Uint8Array"
+  },
+  "main.index": {
+   "offset": 167268,
+   "length": 20856,
+   "type": "Uint16Array"
+  },
+  "solid": {
+   "offset": 208980,
+   "length": 60624,
+   "type": "Float32Array"
+  },
+  "t1-slab.pos": {
+   "offset": 451476,
+   "length": 228,
+   "type": "Float32Array"
+  },
+  "t1-slab.nrm": {
+   "offset": 452388,
+   "length": 304,
+   "type": "Int8Array"
+  },
+  "t1-slab.bake": {
+   "offset": 452692,
+   "length": 304,
+   "type": "Uint8Array"
+  },
+  "t1-slab.mat": {
+   "offset": 452996,
+   "length": 76,
+   "type": "Uint8Array"
+  },
+  "t1-slab.index": {
+   "offset": 453072,
+   "length": 228,
+   "type": "Uint16Array"
+  },
+  "t1-slab.tris": {
+   "offset": 453528,
+   "length": 684,
+   "type": "Float32Array"
+  }
+ },
+ "bytes": 456264
+}

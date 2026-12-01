@@ -1,0 +1,105 @@
+{
+ "id": "z15t2",
+ "name": "Z15 T-2 small closed barrow",
+ "version": 1,
+ "bbox": [
+  426,
+  440,
+  465,
+  475
+ ],
+ "floor": 50.6,
+ "meshes": [
+  {
+   "name": "main",
+   "vertices": 4812,
+   "triangles": 4004
+  }
+ ],
+ "solid": "solid",
+ "pillars": [],
+ "doors": [
+  {
+   "name": "t2-slab",
+   "vertices": 90,
+   "triangles": 96,
+   "id": "t2-slab",
+   "open": {
+    "move": [
+     0,
+     -1.56,
+     0
+    ],
+    "tilt": 0
+   },
+   "centre": [
+    429.20000000000005,
+    470,
+    52.38
+   ]
+  }
+ ],
+ "chunks": {
+  "main.pos": {
+   "offset": 0,
+   "length": 14436,
+   "type": "Float32Array"
+  },
+  "main.nrm": {
+   "offset": 57744,
+   "length": 19248,
+   "type": "Int8Array"
+  },
+  "main.bake": {
+   "offset": 76992,
+   "length": 19248,
+   "type": "Uint8Array"
+  },
+  "main.mat": {
+   "offset": 96240,
+   "length": 4812,
+   "type": "Uint8Array"
+  },
+  "main.index": {
+   "offset": 101052,
+   "length": 12012,
+   "type": "Uint16Array"
+  },
+  "solid": {
+   "offset": 125076,
+   "length": 27234,
+   "type": "Float32Array"
+  },
+  "t2-slab.pos": {
+   "offset": 234012,
+   "length": 270,
+   "type": "Float32Array"
+  },
+  "t2-slab.nrm": {
+   "offset": 235092,
+   "length": 360,
+   "type": "Int8Array"
+  },
+  "t2-slab.bake": {
+   "offset": 235452,
+   "length": 360,
+   "type": "Uint8Array"
+  },
+  "t2-slab.mat": {
+   "offset": 235812,
+   "length": 90,
+   "type": "Uint8Array"
+  },
+  "t2-slab.index": {
+   "offset": 235904,
+   "length": 288,
+   "type": "Uint16Array"
+  },
+  "t2-slab.tris": {
+   "offset": 236480,
+   "length": 864,
+   "type": "Float32Array"
+  }
+ },
+ "bytes": 239936
+}
