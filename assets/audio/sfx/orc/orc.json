@@ -1,0 +1,1 @@
+{"version":1,"rate":48000,"format":"pcm16-mono","file":"orc.wav","sounds":{"orc_shout":{"variants":[[0,50224],[51184,41138],[93282,49135]]},"orc_snarl":{"variants":[[143377,27528],[171865,30125],[202950,24416]]},"orc_hurt":{"variants":[[228326,16345],[245631,16945],[263536,18173]]},"orc_death":{"variants":[[282669,54482],[338111,51729]]}},"samples":390800,"seconds":8.14}
