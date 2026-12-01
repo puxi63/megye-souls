@@ -1,0 +1,3505 @@
+{
+ "format": "souls-nav-1",
+ "area": "barrow-downs",
+ "generated": "tools/navbake/navbake.mjs — do not edit (input: nav/groups.json, layout.json, height/, stones, barrowkit.js)",
+ "grid": {
+  "x0": 0,
+  "y0": 0,
+  "w": 576,
+  "h": 512,
+  "file": "grid.bin",
+  "cell": "src/nav/grid.js CELL",
+  "slope": [
+   25,
+   35,
+   40
+  ],
+  "agentR": 0.4
+ },
+ "flowFile": "flow.bin",
+ "stats": {
+  "cells": 294912,
+  "walk": 284306,
+  "steep": 7712,
+  "holes": 56,
+  "stone": 666,
+  "bombadil": 2744,
+  "edge": 2172,
+  "soft": 31752,
+  "hard": 4668,
+  "stones": 327,
+  "spaces": 35,
+  "portals": 37,
+  "doors": 6,
+  "groups": 50,
+  "flowBytes": 272714
+ },
+ "graph": {
+  "version": 1,
+  "spaces": [
+   {
+    "id": "z04-stair",
+    "barrow": "z04",
+    "kind": "stair",
+    "x0": 243.5,
+    "x1": 245,
+    "y0": 93.8,
+    "y1": 96.2,
+    "floor": {
+     "axis": "x",
+     "from": 245,
+     "to": 243.5,
+     "f0": 34,
+     "f1": 32.9,
+     "steps": 3
+    },
+    "h": 2.8,
+    "tags": [
+     "corridor",
+     "mouth"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     0,
+     2
+    ]
+   },
+   {
+    "id": "z04-corridor",
+    "barrow": "z04",
+    "kind": "corridor",
+    "x0": 237.5,
+    "x1": 243.5,
+    "y0": 93.8,
+    "y1": 96.2,
+    "floor": 32.9,
+    "h": 2.8,
+    "tags": [
+     "corridor"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "z04-chamber",
+    "barrow": "z04",
+    "kind": "chamber",
+    "x0": 232.5,
+    "x1": 237.5,
+    "y0": 92.5,
+    "y1": 97.5,
+    "floor": 32.9,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     1
+    ]
+   },
+   {
+    "id": "z07-stair",
+    "barrow": "z07",
+    "kind": "stair",
+    "x0": 268.8,
+    "x1": 271.2,
+    "y0": 178,
+    "y1": 181.5,
+    "floor": {
+     "axis": "y",
+     "from": 178,
+     "to": 181.5,
+     "f0": 38,
+     "f1": 36,
+     "steps": 6
+    },
+    "h": 2.8,
+    "tags": [
+     "corridor",
+     "mouth"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     3,
+     8
+    ]
+   },
+   {
+    "id": "z07-corridor",
+    "barrow": "z07",
+    "kind": "corridor",
+    "x0": 268.8,
+    "x1": 271.2,
+    "y0": 181.5,
+    "y1": 193.5,
+    "floor": 36,
+    "h": 2.8,
+    "tags": [
+     "corridor"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "z07-side-e",
+    "barrow": "z07",
+    "kind": "chamber",
+    "x0": 271.2,
+    "x1": 274.7,
+    "y0": 183.75,
+    "y1": 187.25,
+    "floor": 36,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     4
+    ]
+   },
+   {
+    "id": "z07-side-w",
+    "barrow": "z07",
+    "kind": "chamber",
+    "x0": 265.3,
+    "x1": 268.8,
+    "y0": 187.75,
+    "y1": 191.25,
+    "floor": 36,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     5
+    ]
+   },
+   {
+    "id": "z07-end",
+    "barrow": "z07",
+    "kind": "chamber",
+    "x0": 267.5,
+    "x1": 272.5,
+    "y0": 193.5,
+    "y1": 197.5,
+    "floor": 36,
+    "h": 3,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     6,
+     7
+    ]
+   },
+   {
+    "id": "z07-rv3",
+    "barrow": "z07",
+    "kind": "crawl",
+    "x0": 269.4,
+    "x1": 270.6,
+    "y0": 197.5,
+    "y1": 225,
+    "floor": {
+     "axis": "y",
+     "from": 197.5,
+     "to": 225,
+     "f0": 36,
+     "f1": 38,
+     "linear": true
+    },
+    "h": 1.6,
+    "tags": [
+     "tunnel",
+     "crawl"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     7,
+     9
+    ]
+   },
+   {
+    "id": "z10-stair",
+    "barrow": "z10",
+    "kind": "stair",
+    "x0": 439,
+    "x1": 440.5,
+    "y0": 213.8,
+    "y1": 216.2,
+    "floor": {
+     "axis": "x",
+     "from": 439,
+     "to": 440.5,
+     "f0": 36,
+     "f1": 35.1,
+     "steps": 3
+    },
+    "h": 2.8,
+    "tags": [
+     "corridor",
+     "mouth"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     10,
+     17
+    ]
+   },
+   {
+    "id": "z10-corridor",
+    "barrow": "z10",
+    "kind": "corridor",
+    "x0": 440.5,
+    "x1": 449,
+    "y0": 213.8,
+    "y1": 216.2,
+    "floor": 35.1,
+    "h": 2.8,
+    "tags": [
+     "corridor"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     10,
+     11
+    ]
+   },
+   {
+    "id": "z10-cross",
+    "barrow": "z10",
+    "kind": "chamber",
+    "x0": 449,
+    "x1": 453,
+    "y0": 213,
+    "y1": 217,
+    "floor": 35.1,
+    "h": 3,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "id": "z10-side-n",
+    "barrow": "z10",
+    "kind": "chamber",
+    "x0": 449.25,
+    "x1": 452.75,
+    "y0": 217,
+    "y1": 220.5,
+    "floor": 35.1,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     12
+    ]
+   },
+   {
+    "id": "z10-side-s",
+    "barrow": "z10",
+    "kind": "chamber",
+    "x0": 449.25,
+    "x1": 452.75,
+    "y0": 209.5,
+    "y1": 213,
+    "floor": 35.1,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     13
+    ]
+   },
+   {
+    "id": "z10-corridor2",
+    "barrow": "z10",
+    "kind": "corridor",
+    "x0": 453,
+    "x1": 457,
+    "y0": 213.8,
+    "y1": 216.2,
+    "floor": 35.1,
+    "h": 2.8,
+    "tags": [
+     "corridor"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     14,
+     15
+    ]
+   },
+   {
+    "id": "z10-end",
+    "barrow": "z10",
+    "kind": "chamber",
+    "x0": 457,
+    "x1": 463,
+    "y0": 212.5,
+    "y1": 217.5,
+    "floor": 35.1,
+    "h": 3.2,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     15,
+     16
+    ]
+   },
+   {
+    "id": "z10-t1-niche",
+    "barrow": "z10",
+    "kind": "niche",
+    "x0": 463,
+    "x1": 463.8,
+    "y0": 214.4,
+    "y1": 215.6,
+    "floor": 35.7,
+    "h": 1,
+    "tags": [
+     "niche"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     16
+    ]
+   },
+   {
+    "id": "t3-crawl",
+    "barrow": "z11t3",
+    "kind": "crawl",
+    "x0": 162,
+    "x1": 166,
+    "y0": 379.5,
+    "y1": 380.5,
+    "floor": 30.4,
+    "h": 0.9,
+    "tags": [
+     "tunnel",
+     "crawl",
+     "mouth"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     18,
+     19
+    ]
+   },
+   {
+    "id": "t3-chamber",
+    "barrow": "z11t3",
+    "kind": "chamber",
+    "x0": 159,
+    "x1": 162,
+    "y0": 378.5,
+    "y1": 381.5,
+    "floor": 30.3,
+    "h": 1.9,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     18
+    ]
+   },
+   {
+    "id": "t2-crawl",
+    "barrow": "z15t2",
+    "kind": "crawl",
+    "x0": 429,
+    "x1": 433.5,
+    "y0": 469.4,
+    "y1": 470.6,
+    "floor": {
+     "axis": "x",
+     "from": 429,
+     "to": 433.5,
+     "f0": 51.6,
+     "f1": 50.6,
+     "linear": true
+    },
+    "h": 1.6,
+    "tags": [
+     "tunnel",
+     "crawl",
+     "mouth"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     20,
+     21
+    ]
+   },
+   {
+    "id": "t2-chamber",
+    "barrow": "z15t2",
+    "kind": "chamber",
+    "x0": 433.5,
+    "x1": 436.5,
+    "y0": 468.8,
+    "y1": 471.2,
+    "floor": 50.6,
+    "h": 1.7,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     20
+    ]
+   },
+   {
+    "id": "z13-corridor",
+    "barrow": "z13",
+    "kind": "corridor",
+    "x0": 264,
+    "x1": 285.5,
+    "y0": 430.8,
+    "y1": 433.2,
+    "floor": 56,
+    "h": 2.8,
+    "tags": [
+     "corridor",
+     "mouth"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     22,
+     23,
+     24,
+     35
+    ]
+   },
+   {
+    "id": "z13-side-a",
+    "barrow": "z13",
+    "kind": "chamber",
+    "x0": 270.25,
+    "x1": 273.75,
+    "y0": 433.2,
+    "y1": 436.7,
+    "floor": 56,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     22
+    ]
+   },
+   {
+    "id": "z13-side-b",
+    "barrow": "z13",
+    "kind": "chamber",
+    "x0": 277.25,
+    "x1": 280.75,
+    "y0": 427.3,
+    "y1": 430.8,
+    "floor": 56,
+    "h": 2.8,
+    "tags": [
+     "smallChamber",
+     "chamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     23
+    ]
+   },
+   {
+    "id": "z13-rv2",
+    "barrow": "z13",
+    "kind": "door",
+    "x0": 285.5,
+    "x1": 286,
+    "y0": 431.2,
+    "y1": 432.8,
+    "floor": 56,
+    "h": 2.4,
+    "tags": [
+     "corridor"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     24,
+     25
+    ]
+   },
+   {
+    "id": "z13-ante",
+    "barrow": "z13",
+    "kind": "chamber",
+    "x0": 286,
+    "x1": 291,
+    "y0": 429.5,
+    "y1": 434.5,
+    "floor": 56,
+    "h": 3.2,
+    "tags": [
+     "smallChamber",
+     "chamber",
+     "antechamber"
+    ],
+    "hall": null,
+    "obstacles": [
+     [
+      288.5,
+      432,
+      0.42
+     ]
+    ],
+    "portals": [
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "id": "z13-passage",
+    "barrow": "z13",
+    "kind": "corridor",
+    "x0": 287.3,
+    "x1": 289.7,
+    "y0": 434.5,
+    "y1": 442.5,
+    "floor": 56,
+    "h": 2.8,
+    "tags": [
+     "corridor"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     26,
+     28
+    ]
+   },
+   {
+    "id": "z13-small",
+    "barrow": "z13",
+    "kind": "chamber",
+    "x0": 285.5,
+    "x1": 291.5,
+    "y0": 442.5,
+    "y1": 447.5,
+    "floor": 56,
+    "h": 2.2,
+    "tags": [
+     "smallChamber",
+     "chamber",
+     "graveChamber"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "id": "z13-hole-nw",
+    "barrow": "z13",
+    "kind": "niche",
+    "x0": 284.75,
+    "x1": 285.5,
+    "y0": 446.6,
+    "y1": 447.2,
+    "floor": 56,
+    "h": 0.6,
+    "tags": [],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     29
+    ]
+   },
+   {
+    "id": "z13-hole-ne",
+    "barrow": "z13",
+    "kind": "niche",
+    "x0": 291.5,
+    "x1": 292.25,
+    "y0": 446.6,
+    "y1": 447.2,
+    "floor": 56,
+    "h": 0.6,
+    "tags": [],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     30
+    ]
+   },
+   {
+    "id": "z13-hole-se",
+    "barrow": "z13",
+    "kind": "niche",
+    "x0": 291.5,
+    "x1": 292.25,
+    "y0": 442.8,
+    "y1": 443.4,
+    "floor": 56,
+    "h": 0.6,
+    "tags": [],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     31
+    ]
+   },
+   {
+    "id": "z13-fog",
+    "barrow": "z13",
+    "kind": "corridor",
+    "x0": 291,
+    "x1": 292.6,
+    "y0": 430.8,
+    "y1": 433.2,
+    "floor": 56,
+    "h": 2.8,
+    "tags": [
+     "corridor",
+     "fogwall"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     27,
+     32
+    ]
+   },
+   {
+    "id": "z13-hall",
+    "barrow": "z13",
+    "kind": "hall",
+    "x0": 292,
+    "x1": 310,
+    "y0": 424,
+    "y1": 440,
+    "floor": 56,
+    "h": 7.5,
+    "tags": [
+     "bigChamber",
+     "chamber"
+    ],
+    "hall": {
+     "c": [
+      301,
+      432
+     ],
+     "a": 9,
+     "b": 8
+    },
+    "obstacles": [
+     [
+      297,
+      436,
+      0.7
+     ],
+     [
+      305,
+      428,
+      0.7
+     ]
+    ],
+    "portals": [
+     32,
+     33
+    ]
+   },
+   {
+    "id": "z13-rv4-gap",
+    "barrow": "z13",
+    "kind": "door",
+    "x0": 309.5,
+    "x1": 311,
+    "y0": 431.2,
+    "y1": 432.8,
+    "floor": 56,
+    "h": 2,
+    "tags": [
+     "corridor",
+     "rv4"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     33,
+     34
+    ]
+   },
+   {
+    "id": "z13-rv4",
+    "barrow": "z13",
+    "kind": "corridor",
+    "x0": 311,
+    "x1": 346.5,
+    "y0": 430.8,
+    "y1": 433.2,
+    "floor": 56,
+    "h": 2.8,
+    "tags": [
+     "corridor",
+     "rv4"
+    ],
+    "hall": null,
+    "obstacles": [],
+    "portals": [
+     34,
+     36
+    ]
+   }
+  ],
+  "portals": [
+   {
+    "id": "z04-stair|z04-corridor",
+    "barrow": "z04",
+    "a": 0,
+    "b": 1,
+    "x": 243.5,
+    "y": 95,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z04-corridor|z04-chamber",
+    "barrow": "z04",
+    "a": 1,
+    "b": 2,
+    "x": 237.5,
+    "y": 95,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z04-stair|out",
+    "barrow": "z04",
+    "a": 0,
+    "b": -1,
+    "x": 245,
+    "y": 95,
+    "w": 2.5,
+    "door": null,
+    "mouth": {
+     "id": "Z04 entrance (rubble gap, east)",
+     "dir": 180,
+     "inside": [
+      244.4,
+      95
+     ],
+     "outside": [
+      245.6,
+      95
+     ]
+    }
+   },
+   {
+    "id": "z07-stair|z07-corridor",
+    "barrow": "z07",
+    "a": 3,
+    "b": 4,
+    "x": 270,
+    "y": 181.5,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z07-corridor|z07-side-e",
+    "barrow": "z07",
+    "a": 4,
+    "b": 5,
+    "x": 271.2,
+    "y": 185.5,
+    "w": 3.5,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z07-corridor|z07-side-w",
+    "barrow": "z07",
+    "a": 4,
+    "b": 6,
+    "x": 268.8,
+    "y": 189.5,
+    "w": 3.5,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z07-corridor|z07-end",
+    "barrow": "z07",
+    "a": 4,
+    "b": 7,
+    "x": 270,
+    "y": 193.5,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z07-end|z07-rv3",
+    "barrow": "z07",
+    "a": 7,
+    "b": 8,
+    "x": 270,
+    "y": 197.5,
+    "w": 1.2,
+    "door": "rv3-wedge",
+    "mouth": null
+   },
+   {
+    "id": "z07-stair|out",
+    "barrow": "z07",
+    "a": 3,
+    "b": -1,
+    "x": 270,
+    "y": 178,
+    "w": 2.5,
+    "door": null,
+    "mouth": {
+     "id": "Z07 entrance (south facade)",
+     "dir": 90,
+     "inside": [
+      270,
+      178.6
+     ],
+     "outside": [
+      270,
+      177.4
+     ]
+    }
+   },
+   {
+    "id": "z07-rv3|out",
+    "barrow": "z07",
+    "a": 8,
+    "b": -1,
+    "x": 270,
+    "y": 225,
+    "w": 1.2,
+    "door": null,
+    "mouth": {
+     "id": "Z07 RV-3 crawl exit",
+     "dir": 270,
+     "inside": [
+      270,
+      224.4
+     ],
+     "outside": [
+      270,
+      225.6
+     ]
+    }
+   },
+   {
+    "id": "z10-stair|z10-corridor",
+    "barrow": "z10",
+    "a": 9,
+    "b": 10,
+    "x": 440.5,
+    "y": 215,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z10-corridor|z10-cross",
+    "barrow": "z10",
+    "a": 10,
+    "b": 11,
+    "x": 449,
+    "y": 215,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z10-cross|z10-side-n",
+    "barrow": "z10",
+    "a": 11,
+    "b": 12,
+    "x": 451,
+    "y": 217,
+    "w": 3.5,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z10-cross|z10-side-s",
+    "barrow": "z10",
+    "a": 11,
+    "b": 13,
+    "x": 451,
+    "y": 213,
+    "w": 3.5,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z10-cross|z10-corridor2",
+    "barrow": "z10",
+    "a": 11,
+    "b": 14,
+    "x": 453,
+    "y": 215,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z10-corridor2|z10-end",
+    "barrow": "z10",
+    "a": 14,
+    "b": 15,
+    "x": 457,
+    "y": 215,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z10-end|z10-t1-niche",
+    "barrow": "z10",
+    "a": 15,
+    "b": 16,
+    "x": 463,
+    "y": 215,
+    "w": 1.2,
+    "door": "t1-slab",
+    "mouth": null
+   },
+   {
+    "id": "z10-stair|out",
+    "barrow": "z10",
+    "a": 9,
+    "b": -1,
+    "x": 439,
+    "y": 215,
+    "w": 2.5,
+    "door": null,
+    "mouth": {
+     "id": "Z10 entrance (west)",
+     "dir": 0,
+     "inside": [
+      439.6,
+      215
+     ],
+     "outside": [
+      438.4,
+      215
+     ]
+    }
+   },
+   {
+    "id": "t3-crawl|t3-chamber",
+    "barrow": "z11t3",
+    "a": 17,
+    "b": 18,
+    "x": 162,
+    "y": 380,
+    "w": 1,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "t3-crawl|out",
+    "barrow": "z11t3",
+    "a": 17,
+    "b": -1,
+    "x": 166,
+    "y": 380,
+    "w": 1,
+    "door": null,
+    "mouth": {
+     "id": "Z11 T-3 buried crawl (west wall)",
+     "dir": 180,
+     "inside": [
+      165.4,
+      380
+     ],
+     "outside": [
+      166.6,
+      380
+     ]
+    }
+   },
+   {
+    "id": "t2-crawl|t2-chamber",
+    "barrow": "z15t2",
+    "a": 19,
+    "b": 20,
+    "x": 433.5,
+    "y": 470,
+    "w": 1.2,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "t2-crawl|out",
+    "barrow": "z15t2",
+    "a": 19,
+    "b": -1,
+    "x": 429,
+    "y": 470,
+    "w": 1.2,
+    "door": "t2-slab",
+    "mouth": {
+     "id": "Z15 small barrow (T-2, from the west)",
+     "dir": 0,
+     "inside": [
+      429.6,
+      470
+     ],
+     "outside": [
+      428.4,
+      470
+     ]
+    }
+   },
+   {
+    "id": "z13-corridor|z13-side-a",
+    "barrow": "z13",
+    "a": 21,
+    "b": 22,
+    "x": 272,
+    "y": 433.2,
+    "w": 3.5,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-corridor|z13-side-b",
+    "barrow": "z13",
+    "a": 21,
+    "b": 23,
+    "x": 279,
+    "y": 430.8,
+    "w": 3.5,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-corridor|z13-rv2",
+    "barrow": "z13",
+    "a": 21,
+    "b": 24,
+    "x": 285.5,
+    "y": 432,
+    "w": 1.6,
+    "door": "rv2-slab",
+    "mouth": null
+   },
+   {
+    "id": "z13-rv2|z13-ante",
+    "barrow": "z13",
+    "a": 24,
+    "b": 25,
+    "x": 286,
+    "y": 432,
+    "w": 1.6,
+    "door": "rv2-slab",
+    "mouth": null
+   },
+   {
+    "id": "z13-ante|z13-passage",
+    "barrow": "z13",
+    "a": 25,
+    "b": 26,
+    "x": 288.5,
+    "y": 434.5,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-ante|z13-fog",
+    "barrow": "z13",
+    "a": 25,
+    "b": 31,
+    "x": 291,
+    "y": 432,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-passage|z13-small",
+    "barrow": "z13",
+    "a": 26,
+    "b": 27,
+    "x": 288.5,
+    "y": 442.5,
+    "w": 2.4,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-small|z13-hole-nw",
+    "barrow": "z13",
+    "a": 27,
+    "b": 28,
+    "x": 285.5,
+    "y": 446.9,
+    "w": 0.6,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-small|z13-hole-ne",
+    "barrow": "z13",
+    "a": 27,
+    "b": 29,
+    "x": 291.5,
+    "y": 446.9,
+    "w": 0.6,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-small|z13-hole-se",
+    "barrow": "z13",
+    "a": 27,
+    "b": 30,
+    "x": 291.5,
+    "y": 443.1,
+    "w": 0.6,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-fog|z13-hall",
+    "barrow": "z13",
+    "a": 31,
+    "b": 32,
+    "x": 292,
+    "y": 432,
+    "w": 1.6,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-hall|z13-rv4-gap",
+    "barrow": "z13",
+    "a": 32,
+    "b": 33,
+    "x": 310,
+    "y": 432,
+    "w": 1.5,
+    "door": "rv4-crack",
+    "mouth": null
+   },
+   {
+    "id": "z13-rv4-gap|z13-rv4",
+    "barrow": "z13",
+    "a": 33,
+    "b": 34,
+    "x": 311,
+    "y": 432,
+    "w": 1.6,
+    "door": null,
+    "mouth": null
+   },
+   {
+    "id": "z13-corridor|out",
+    "barrow": "z13",
+    "a": 21,
+    "b": -1,
+    "x": 264,
+    "y": 432,
+    "w": 2.5,
+    "door": null,
+    "mouth": {
+     "id": "Z13 entrance (west facade)",
+     "dir": 0,
+     "inside": [
+      264.6,
+      432
+     ],
+     "outside": [
+      263.4,
+      432
+     ]
+    }
+   },
+   {
+    "id": "z13-rv4|out",
+    "barrow": "z13",
+    "a": 34,
+    "b": -1,
+    "x": 346.5,
+    "y": 432,
+    "w": 2.5,
+    "door": "rv4-plug",
+    "mouth": {
+     "id": "Z13 RV-4 east end wall",
+     "dir": 180,
+     "inside": [
+      345.9,
+      432
+     ],
+     "outside": [
+      347.1,
+      432
+     ]
+    }
+   }
+  ],
+  "doors": [
+   {
+    "id": "rv3-wedge",
+    "barrow": "z07",
+    "portals": [
+     "z07-end|z07-rv3"
+    ]
+   },
+   {
+    "id": "t1-slab",
+    "barrow": "z10",
+    "portals": [
+     "z10-end|z10-t1-niche"
+    ]
+   },
+   {
+    "id": "t2-slab",
+    "barrow": "z15t2",
+    "portals": [
+     "t2-crawl|out"
+    ]
+   },
+   {
+    "id": "rv2-slab",
+    "barrow": "z13",
+    "portals": [
+     "z13-corridor|z13-rv2",
+     "z13-rv2|z13-ante"
+    ]
+   },
+   {
+    "id": "rv4-crack",
+    "barrow": "z13",
+    "portals": [
+     "z13-hall|z13-rv4-gap"
+    ]
+   },
+   {
+    "id": "rv4-plug",
+    "barrow": "z13",
+    "portals": [
+     "z13-rv4|out"
+    ]
+   }
+  ],
+  "barrows": [
+   {
+    "id": "z04",
+    "spaces": [
+     0,
+     3
+    ],
+    "bbox": [
+     232.5,
+     245,
+     92.5,
+     97.5
+    ],
+    "_pr": [
+     0,
+     3
+    ]
+   },
+   {
+    "id": "z07",
+    "spaces": [
+     3,
+     9
+    ],
+    "bbox": [
+     265.3,
+     274.7,
+     178,
+     225
+    ],
+    "_pr": [
+     3,
+     10
+    ]
+   },
+   {
+    "id": "z10",
+    "spaces": [
+     9,
+     17
+    ],
+    "bbox": [
+     439,
+     463.8,
+     209.5,
+     220.5
+    ],
+    "_pr": [
+     10,
+     18
+    ]
+   },
+   {
+    "id": "z11t3",
+    "spaces": [
+     17,
+     19
+    ],
+    "bbox": [
+     159,
+     166,
+     378.5,
+     381.5
+    ],
+    "_pr": [
+     18,
+     20
+    ]
+   },
+   {
+    "id": "z15t2",
+    "spaces": [
+     19,
+     21
+    ],
+    "bbox": [
+     429,
+     436.5,
+     468.8,
+     471.2
+    ],
+    "_pr": [
+     20,
+     22
+    ]
+   },
+   {
+    "id": "z13",
+    "spaces": [
+     21,
+     35
+    ],
+    "bbox": [
+     264,
+     346.5,
+     424,
+     447.5
+    ],
+    "_pr": [
+     22,
+     37
+    ]
+   }
+  ]
+ },
+ "groups": [
+  {
+   "id": "z04-chamber",
+   "layer": "z04",
+   "zone": "z04-chamber",
+   "home": [
+    235,
+    95
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-01",
+     "at": [
+      233,
+      93.4
+     ],
+     "yaw": 60
+    },
+    {
+     "id": "E-02",
+     "at": [
+      236.4,
+      93.9
+     ],
+     "yaw": 300
+    }
+   ],
+   "homeSpace": 2,
+   "anchor": [
+    245.6,
+    95
+   ],
+   "flow": {
+    "offset": 0,
+    "cx0": 203,
+    "cy0": 53,
+    "w": 85,
+    "h": 85,
+    "hx": 245.6,
+    "hy": 95,
+    "r": 42
+   }
+  },
+  {
+   "id": "z07-corridor",
+   "layer": "z07",
+   "zone": "z07-corridor",
+   "home": [
+    270,
+    187.5
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-03",
+     "at": [
+      269.6,
+      183
+     ],
+     "yaw": 0
+    },
+    {
+     "id": "E-04",
+     "at": [
+      270.5,
+      191.5
+     ],
+     "yaw": 180
+    }
+   ],
+   "homeSpace": 4,
+   "anchor": [
+    270,
+    177.4
+   ],
+   "flow": {
+    "offset": 7225,
+    "cx0": 228,
+    "cy0": 135,
+    "w": 85,
+    "h": 85,
+    "hx": 270,
+    "hy": 177.4,
+    "r": 42
+   }
+  },
+  {
+   "id": "z07-side-e",
+   "layer": "z07",
+   "zone": "z07-side-e",
+   "home": [
+    273,
+    185.5
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-05",
+     "at": [
+      273.6,
+      185
+     ],
+     "yaw": 270
+    }
+   ],
+   "homeSpace": 5,
+   "anchor": [
+    270,
+    177.4
+   ],
+   "flow": {
+    "offset": 14450,
+    "cx0": 228,
+    "cy0": 135,
+    "w": 85,
+    "h": 85,
+    "hx": 270,
+    "hy": 177.4,
+    "r": 42
+   }
+  },
+  {
+   "id": "z07-end",
+   "layer": "z07",
+   "zone": "z07-end",
+   "home": [
+    270,
+    195.5
+   ],
+   "leash": 34,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-06",
+     "at": [
+      268.2,
+      196
+     ],
+     "yaw": 180
+    },
+    {
+     "id": "E-07",
+     "at": [
+      268.4,
+      194.2
+     ],
+     "yaw": 90
+    }
+   ],
+   "homeSpace": 7,
+   "anchor": [
+    270,
+    177.4
+   ],
+   "flow": {
+    "offset": 21675,
+    "cx0": 228,
+    "cy0": 135,
+    "w": 85,
+    "h": 85,
+    "hx": 270,
+    "hy": 177.4,
+    "r": 42
+   }
+  },
+  {
+   "id": "z07-side-w",
+   "layer": "z07",
+   "zone": "z07-side-w",
+   "home": [
+    267.1,
+    189.5
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-08",
+     "at": [
+      266,
+      190.6
+     ]
+    },
+    {
+     "id": "E-09",
+     "at": [
+      266.2,
+      188.4
+     ]
+    },
+    {
+     "id": "E-10",
+     "at": [
+      267.6,
+      190.9
+     ]
+    }
+   ],
+   "homeSpace": 6,
+   "anchor": [
+    270,
+    177.4
+   ],
+   "flow": {
+    "offset": 28900,
+    "cx0": 240,
+    "cy0": 147,
+    "w": 61,
+    "h": 61,
+    "hx": 270,
+    "hy": 177.4,
+    "r": 30
+   }
+  },
+  {
+   "id": "z10-corridor",
+   "layer": "z10",
+   "zone": "z10-corridor",
+   "home": [
+    444.8,
+    215
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-11",
+     "at": [
+      441.8,
+      214.6
+     ],
+     "yaw": 90
+    },
+    {
+     "id": "E-12",
+     "at": [
+      447.6,
+      215.4
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-25",
+     "at": [
+      444.6,
+      215
+     ],
+     "yaw": 270
+    }
+   ],
+   "homeSpace": 10,
+   "anchor": [
+    438.4,
+    215
+   ],
+   "flow": {
+    "offset": 32621,
+    "cx0": 396,
+    "cy0": 173,
+    "w": 85,
+    "h": 85,
+    "hx": 438.4,
+    "hy": 215,
+    "r": 42
+   }
+  },
+  {
+   "id": "z10-cross",
+   "layer": "z10",
+   "zone": "z10-cross",
+   "home": [
+    451,
+    215
+   ],
+   "leash": 34,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-16",
+     "at": [
+      451.4,
+      215
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-26",
+     "at": [
+      450,
+      215.5
+     ],
+     "yaw": 270
+    }
+   ],
+   "homeSpace": 11,
+   "anchor": [
+    438.4,
+    215
+   ],
+   "flow": {
+    "offset": 39846,
+    "cx0": 396,
+    "cy0": 173,
+    "w": 85,
+    "h": 85,
+    "hx": 438.4,
+    "hy": 215,
+    "r": 42
+   }
+  },
+  {
+   "id": "z10-side-n",
+   "layer": "z10",
+   "zone": "z10-side-n",
+   "home": [
+    451,
+    218.8
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-13",
+     "at": [
+      451,
+      219.4
+     ],
+     "yaw": 180
+    }
+   ],
+   "homeSpace": 12,
+   "anchor": [
+    438.4,
+    215
+   ],
+   "flow": {
+    "offset": 47071,
+    "cx0": 396,
+    "cy0": 173,
+    "w": 85,
+    "h": 85,
+    "hx": 438.4,
+    "hy": 215,
+    "r": 42
+   }
+  },
+  {
+   "id": "z10-side-s",
+   "layer": "z10",
+   "zone": "z10-side-s",
+   "home": [
+    451,
+    211.3
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-14",
+     "at": [
+      451,
+      210.6
+     ],
+     "yaw": 0
+    },
+    {
+     "id": "E-22",
+     "at": [
+      452.2,
+      211.8
+     ]
+    }
+   ],
+   "homeSpace": 13,
+   "anchor": [
+    438.4,
+    215
+   ],
+   "flow": {
+    "offset": 54296,
+    "cx0": 396,
+    "cy0": 173,
+    "w": 85,
+    "h": 85,
+    "hx": 438.4,
+    "hy": 215,
+    "r": 42
+   }
+  },
+  {
+   "id": "z10-end",
+   "layer": "z10",
+   "zone": "z10-end",
+   "home": [
+    460,
+    215
+   ],
+   "leash": 34,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-15",
+     "at": [
+      459.4,
+      214
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-20",
+     "at": [
+      461.6,
+      214.6
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-21",
+     "at": [
+      462.4,
+      212.9
+     ]
+    }
+   ],
+   "homeSpace": 15,
+   "anchor": [
+    438.4,
+    215
+   ],
+   "flow": {
+    "offset": 61521,
+    "cx0": 396,
+    "cy0": 173,
+    "w": 85,
+    "h": 85,
+    "hx": 438.4,
+    "hy": 215,
+    "r": 42
+   }
+  },
+  {
+   "id": "z13-forecourt",
+   "layer": "out",
+   "zone": "Z13",
+   "home": [
+    254,
+    428.5
+   ],
+   "leash": 34,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-32",
+     "at": [
+      254,
+      428.5
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-33",
+     "at": [
+      254,
+      435.5
+     ],
+     "yaw": 270
+    }
+   ],
+   "flow": {
+    "offset": 68746,
+    "cx0": 212,
+    "cy0": 386,
+    "w": 85,
+    "h": 85,
+    "hx": 254,
+    "hy": 428.5,
+    "r": 42
+   }
+  },
+  {
+   "id": "z13-corridor",
+   "layer": "z13",
+   "zone": "z13-corridor",
+   "home": [
+    274.8,
+    432
+   ],
+   "leash": 34,
+   "height": 1.9,
+   "points": [
+    {
+     "id": "E-34",
+     "at": [
+      283.6,
+      431.5
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-35",
+     "at": [
+      283.6,
+      432.5
+     ],
+     "yaw": 270
+    }
+   ],
+   "homeSpace": 21,
+   "anchor": [
+    263.4,
+    432
+   ],
+   "flow": {
+    "offset": 75971,
+    "cx0": 221,
+    "cy0": 390,
+    "w": 85,
+    "h": 85,
+    "hx": 263.4,
+    "hy": 432,
+    "r": 42
+   }
+  },
+  {
+   "id": "z08-stone",
+   "layer": "out",
+   "zone": "Z08",
+   "home": [
+    302.8,
+    292.2
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-17",
+     "at": [
+      297.4,
+      292.4
+     ]
+    },
+    {
+     "id": "E-18",
+     "at": [
+      302.8,
+      292.2
+     ]
+    },
+    {
+     "id": "E-19",
+     "at": [
+      300.3,
+      287
+     ]
+    }
+   ],
+   "flow": {
+    "offset": 83196,
+    "cx0": 272,
+    "cy0": 262,
+    "w": 61,
+    "h": 61,
+    "hx": 302.8,
+    "hy": 292.2,
+    "r": 30
+   }
+  },
+  {
+   "id": "z07-forecourt",
+   "layer": "out",
+   "zone": "Z07",
+   "home": [
+    270.5,
+    173.5
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-23",
+     "at": [
+      270.5,
+      173.5
+     ],
+     "yaw": 180
+    }
+   ],
+   "flow": {
+    "offset": 86917,
+    "cx0": 228,
+    "cy0": 131,
+    "w": 85,
+    "h": 85,
+    "hx": 270.5,
+    "hy": 173.5,
+    "r": 42
+   }
+  },
+  {
+   "id": "z10-forecourt",
+   "layer": "out",
+   "zone": "Z10",
+   "home": [
+    434,
+    213.4
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-24a",
+     "at": [
+      434,
+      213.4
+     ],
+     "yaw": 270
+    },
+    {
+     "id": "E-24b",
+     "at": [
+      434,
+      216.6
+     ],
+     "yaw": 270
+    }
+   ],
+   "flow": {
+    "offset": 94142,
+    "cx0": 392,
+    "cy0": 171,
+    "w": 85,
+    "h": 85,
+    "hx": 434,
+    "hy": 213.4,
+    "r": 42
+   }
+  },
+  {
+   "id": "z11-valley",
+   "layer": "out",
+   "zone": "Z11",
+   "home": [
+    179,
+    326
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-27",
+     "at": [
+      179,
+      326
+     ]
+    },
+    {
+     "id": "E-28",
+     "at": [
+      181.5,
+      334
+     ]
+    }
+   ],
+   "flow": {
+    "offset": 101367,
+    "cx0": 149,
+    "cy0": 296,
+    "w": 61,
+    "h": 61,
+    "hx": 179,
+    "hy": 326,
+    "r": 30
+   }
+  },
+  {
+   "id": "z15-circle",
+   "layer": "out",
+   "zone": "Z15",
+   "home": [
+    421,
+    459
+   ],
+   "leash": 30,
+   "height": 2.2,
+   "points": [
+    {
+     "id": "E-30",
+     "at": [
+      421,
+      459
+     ],
+     "yaw": 250
+    }
+   ],
+   "flow": {
+    "offset": 105088,
+    "cx0": 383,
+    "cy0": 421,
+    "w": 77,
+    "h": 77,
+    "hx": 421,
+    "hy": 459,
+    "r": 38
+   }
+  },
+  {
+   "id": "z16-rampart",
+   "layer": "out",
+   "zone": "Z16",
+   "home": [
+    500,
+    401
+   ],
+   "leash": 30,
+   "height": 2.2,
+   "points": [
+    {
+     "id": "E-31",
+     "at": [
+      500,
+      401
+     ],
+     "yaw": 90
+    }
+   ],
+   "flow": {
+    "offset": 111017,
+    "cx0": 462,
+    "cy0": 363,
+    "w": 77,
+    "h": 77,
+    "hx": 500,
+    "hy": 401,
+    "r": 38
+   }
+  },
+  {
+   "id": "out-z05-stone",
+   "layer": "out",
+   "zone": "out-z05-stone",
+   "home": [
+    318,
+    100
+   ],
+   "leash": 36,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-61",
+     "at": [
+      318,
+      100
+     ],
+     "yaw": 250
+    },
+    {
+     "id": "E-62",
+     "at": [
+      322,
+      104
+     ],
+     "yaw": 200
+    }
+   ],
+   "flow": {
+    "offset": 116946,
+    "cx0": 274,
+    "cy0": 56,
+    "w": 89,
+    "h": 89,
+    "hx": 318,
+    "hy": 100,
+    "r": 44
+   }
+  },
+  {
+   "id": "out-z06-traveller",
+   "layer": "out",
+   "zone": "out-z06-traveller",
+   "home": [
+    361,
+    238
+   ],
+   "leash": 36,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-63",
+     "at": [
+      361,
+      238
+     ],
+     "yaw": 220
+    },
+    {
+     "id": "E-64",
+     "at": [
+      356,
+      239.5
+     ],
+     "yaw": 160
+    }
+   ],
+   "flow": {
+    "offset": 124867,
+    "cx0": 317,
+    "cy0": 194,
+    "w": 89,
+    "h": 89,
+    "hx": 361,
+    "hy": 238,
+    "r": 44
+   }
+  },
+  {
+   "id": "out-z12-stones",
+   "layer": "out",
+   "zone": "out-z12-stones",
+   "home": [
+    192,
+    452
+   ],
+   "leash": 34,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-65",
+     "at": [
+      192,
+      452
+     ],
+     "yaw": 180
+    },
+    {
+     "id": "E-66",
+     "at": [
+      196.8,
+      452
+     ],
+     "yaw": 200
+    },
+    {
+     "id": "E-67",
+     "at": [
+      191,
+      454.5
+     ],
+     "yaw": 160
+    }
+   ],
+   "flow": {
+    "offset": 132788,
+    "cx0": 150,
+    "cy0": 410,
+    "w": 85,
+    "h": 85,
+    "hx": 192,
+    "hy": 452,
+    "r": 42
+   }
+  },
+  {
+   "id": "out-z17-cart",
+   "layer": "out",
+   "zone": "out-z17-cart",
+   "home": [
+    351,
+    466
+   ],
+   "leash": 36,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-68",
+     "at": [
+      335.7,
+      466
+     ],
+     "yaw": 90
+    },
+    {
+     "id": "E-69",
+     "at": [
+      351,
+      466
+     ],
+     "yaw": 270
+    }
+   ],
+   "flow": {
+    "offset": 140013,
+    "cx0": 307,
+    "cy0": 422,
+    "w": 89,
+    "h": 89,
+    "hx": 351,
+    "hy": 466,
+    "r": 44
+   }
+  },
+  {
+   "id": "out-patrol-z04-z07",
+   "layer": "out",
+   "zone": "out-patrol-z04-z07",
+   "home": [
+    250,
+    100
+   ],
+   "leash": 40,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-70",
+     "at": [
+      250,
+      100
+     ],
+     "yaw": 10
+    }
+   ],
+   "flow": {
+    "offset": 147934,
+    "cx0": 202,
+    "cy0": 52,
+    "w": 97,
+    "h": 97,
+    "hx": 250,
+    "hy": 100,
+    "r": 48
+   }
+  },
+  {
+   "id": "out-patrol-z07-z10",
+   "layer": "out",
+   "zone": "out-patrol-z07-z10",
+   "home": [
+    290,
+    190
+   ],
+   "leash": 40,
+   "height": 1.95,
+   "points": [
+    {
+     "id": "E-71",
+     "at": [
+      290,
+      190
+     ],
+     "yaw": 80
+    },
+    {
+     "id": "E-72",
+     "at": [
+      300,
+      194
+     ],
+     "yaw": 80
+    }
+   ],
+   "flow": {
+    "offset": 157343,
+    "cx0": 242,
+    "cy0": 142,
+    "w": 97,
+    "h": 97,
+    "hx": 290,
+    "hy": 190,
+    "r": 48
+   }
+  },
+  {
+   "id": "day-cairn1",
+   "layer": "out",
+   "zone": "day-cairn1",
+   "home": [
+    203,
+    215
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-73",
+     "at": [
+      203,
+      215
+     ],
+     "yaw": 270
+    }
+   ],
+   "flow": {
+    "offset": 166752,
+    "cx0": 173,
+    "cy0": 185,
+    "w": 61,
+    "h": 61,
+    "hx": 203,
+    "hy": 215,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-camp",
+   "layer": "out",
+   "zone": "day-camp",
+   "home": [
+    253.5,
+    254.5
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-74",
+     "at": [
+      253.5,
+      254.5
+     ],
+     "yaw": 200
+    },
+    {
+     "id": "E-75",
+     "at": [
+      247,
+      249.5
+     ],
+     "yaw": 40
+    }
+   ],
+   "flow": {
+    "offset": 170473,
+    "cx0": 223,
+    "cy0": 224,
+    "w": 61,
+    "h": 61,
+    "hx": 253.5,
+    "hy": 254.5,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-traveller",
+   "layer": "out",
+   "zone": "day-traveller",
+   "home": [
+    359.2,
+    234.8
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-76",
+     "at": [
+      359.2,
+      234.8
+     ],
+     "yaw": 300
+    }
+   ],
+   "flow": {
+    "offset": 174194,
+    "cx0": 329,
+    "cy0": 204,
+    "w": 61,
+    "h": 61,
+    "hx": 359.2,
+    "hy": 234.8,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-cart",
+   "layer": "out",
+   "zone": "day-cart",
+   "home": [
+    343.6,
+    470.5
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-77",
+     "at": [
+      343.6,
+      470.5
+     ],
+     "yaw": 180
+    }
+   ],
+   "flow": {
+    "offset": 177915,
+    "cx0": 313,
+    "cy0": 440,
+    "w": 61,
+    "h": 61,
+    "hx": 343.6,
+    "hy": 470.5,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-ruin-ridge",
+   "layer": "out",
+   "zone": "day-ruin-ridge",
+   "home": [
+    333,
+    147.2
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-78",
+     "at": [
+      333,
+      147.2
+     ],
+     "yaw": 90
+    }
+   ],
+   "flow": {
+    "offset": 181636,
+    "cx0": 303,
+    "cy0": 117,
+    "w": 61,
+    "h": 61,
+    "hx": 333,
+    "hy": 147.2,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-ruin-gate",
+   "layer": "out",
+   "zone": "day-ruin-gate",
+   "home": [
+    452.6,
+    297.2
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-79",
+     "at": [
+      452.6,
+      297.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "flow": {
+    "offset": 185357,
+    "cx0": 422,
+    "cy0": 267,
+    "w": 61,
+    "h": 61,
+    "hx": 452.6,
+    "hy": 297.2,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-fallen-stone",
+   "layer": "out",
+   "zone": "day-fallen-stone",
+   "home": [
+    343.5,
+    269
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-80",
+     "at": [
+      343.5,
+      269
+     ],
+     "yaw": 220
+    }
+   ],
+   "flow": {
+    "offset": 189078,
+    "cx0": 313,
+    "cy0": 239,
+    "w": 61,
+    "h": 61,
+    "hx": 343.5,
+    "hy": 269,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-cairn4",
+   "layer": "out",
+   "zone": "day-cairn4",
+   "home": [
+    252.8,
+    380
+   ],
+   "leash": 22,
+   "height": 0.3,
+   "points": [
+    {
+     "id": "E-81",
+     "at": [
+      252.8,
+      380
+     ],
+     "yaw": 270
+    }
+   ],
+   "flow": {
+    "offset": 192799,
+    "cx0": 222,
+    "cy0": 350,
+    "w": 61,
+    "h": 61,
+    "hx": 252.8,
+    "hy": 380,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-z06-shade",
+   "layer": "out",
+   "zone": "day-z06-shade",
+   "home": [
+    354,
+    213
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-82",
+     "at": [
+      354,
+      213
+     ],
+     "yaw": 240
+    }
+   ],
+   "flow": {
+    "offset": 196520,
+    "cx0": 312,
+    "cy0": 171,
+    "w": 85,
+    "h": 85,
+    "hx": 354,
+    "hy": 213,
+    "r": 42
+   }
+  },
+  {
+   "id": "z04-corridor",
+   "layer": "z04",
+   "zone": "z04-corridor",
+   "home": [
+    240.5,
+    95
+   ],
+   "leash": 34,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-83",
+     "at": [
+      241.5,
+      95
+     ],
+     "yaw": 90
+    }
+   ],
+   "homeSpace": 1,
+   "anchor": [
+    245.6,
+    95
+   ],
+   "flow": {
+    "offset": 203745,
+    "cx0": 203,
+    "cy0": 53,
+    "w": 85,
+    "h": 85,
+    "hx": 245.6,
+    "hy": 95,
+    "r": 42
+   }
+  },
+  {
+   "id": "mist-shades-z07",
+   "layer": "out",
+   "zone": "mist-shades-z07",
+   "home": [
+    285,
+    175
+   ],
+   "leash": 22,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-84",
+     "at": [
+      285,
+      175
+     ],
+     "yaw": 100
+    },
+    {
+     "id": "E-85",
+     "at": [
+      288,
+      172
+     ],
+     "yaw": 100
+    }
+   ],
+   "flow": {
+    "offset": 210970,
+    "cx0": 255,
+    "cy0": 145,
+    "w": 61,
+    "h": 61,
+    "hx": 285,
+    "hy": 175,
+    "r": 30
+   }
+  },
+  {
+   "id": "mist-shades-z08",
+   "layer": "out",
+   "zone": "mist-shades-z08",
+   "home": [
+    312,
+    318
+   ],
+   "leash": 22,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-86",
+     "at": [
+      312,
+      318
+     ],
+     "yaw": 200
+    }
+   ],
+   "flow": {
+    "offset": 214691,
+    "cx0": 282,
+    "cy0": 288,
+    "w": 61,
+    "h": 61,
+    "hx": 312,
+    "hy": 318,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-b1-cart",
+   "layer": "out",
+   "zone": "day-b1-cart",
+   "home": [
+    340.5,
+    458
+   ],
+   "leash": 22,
+   "height": 1.82,
+   "points": [
+    {
+     "id": "E-90",
+     "at": [
+      338,
+      461.5
+     ],
+     "yaw": 20
+    },
+    {
+     "id": "E-91",
+     "at": [
+      345.5,
+      463
+     ],
+     "yaw": 330
+    },
+    {
+     "id": "E-92",
+     "at": [
+      340.5,
+      458
+     ],
+     "yaw": 0
+    },
+    {
+     "id": "E-93",
+     "at": [
+      349,
+      456
+     ],
+     "yaw": 310
+    }
+   ],
+   "flow": {
+    "offset": 218412,
+    "cx0": 310,
+    "cy0": 428,
+    "w": 61,
+    "h": 61,
+    "hx": 340.5,
+    "hy": 458,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-b2-road",
+   "layer": "out",
+   "zone": "day-b2-road",
+   "home": [
+    301,
+    474.5
+   ],
+   "leash": 22,
+   "height": 2.02,
+   "points": [
+    {
+     "id": "E-94",
+     "at": [
+      301,
+      474.5
+     ],
+     "yaw": 90
+    },
+    {
+     "id": "E-95",
+     "at": [
+      303.5,
+      477.5
+     ],
+     "yaw": 80
+    },
+    {
+     "id": "E-96",
+     "at": [
+      302,
+      472
+     ],
+     "yaw": 100
+    }
+   ],
+   "flow": {
+    "offset": 222133,
+    "cx0": 271,
+    "cy0": 444,
+    "w": 61,
+    "h": 61,
+    "hx": 301,
+    "hy": 474.5,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-b3-camp",
+   "layer": "out",
+   "zone": "day-b3-camp",
+   "home": [
+    259,
+    256.5
+   ],
+   "leash": 22,
+   "height": 2.02,
+   "points": [
+    {
+     "id": "E-97",
+     "at": [
+      259,
+      256.5
+     ],
+     "yaw": 250
+    },
+    {
+     "id": "E-98",
+     "at": [
+      262.5,
+      252
+     ],
+     "yaw": 230
+    },
+    {
+     "id": "E-99",
+     "at": [
+      257,
+      249
+     ],
+     "yaw": 280
+    },
+    {
+     "id": "E-100",
+     "at": [
+      263.5,
+      259.5
+     ],
+     "yaw": 240
+    }
+   ],
+   "flow": {
+    "offset": 225854,
+    "cx0": 229,
+    "cy0": 226,
+    "w": 61,
+    "h": 61,
+    "hx": 259,
+    "hy": 256.5,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-b4-fire",
+   "layer": "out",
+   "zone": "day-b4-fire",
+   "home": [
+    323.5,
+    340
+   ],
+   "leash": 22,
+   "height": 1.82,
+   "points": [
+    {
+     "id": "E-101",
+     "at": [
+      320,
+      337
+     ],
+     "yaw": 170
+    },
+    {
+     "id": "E-102",
+     "at": [
+      323.5,
+      340
+     ],
+     "yaw": 190
+    },
+    {
+     "id": "E-103",
+     "at": [
+      326,
+      334
+     ],
+     "yaw": 200
+    }
+   ],
+   "flow": {
+    "offset": 229575,
+    "cx0": 293,
+    "cy0": 310,
+    "w": 61,
+    "h": 61,
+    "hx": 323.5,
+    "hy": 340,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-b5-meadow",
+   "layer": "out",
+   "zone": "day-b5-meadow",
+   "home": [
+    318,
+    218.5
+   ],
+   "leash": 22,
+   "height": 1.76,
+   "points": [
+    {
+     "id": "E-104",
+     "at": [
+      314,
+      214
+     ],
+     "yaw": 130
+    },
+    {
+     "id": "E-105",
+     "at": [
+      318,
+      218.5
+     ],
+     "yaw": 150
+    },
+    {
+     "id": "E-106",
+     "at": [
+      311.5,
+      223
+     ],
+     "yaw": 140
+    }
+   ],
+   "flow": {
+    "offset": 233296,
+    "cx0": 288,
+    "cy0": 188,
+    "w": 61,
+    "h": 61,
+    "hx": 318,
+    "hy": 218.5,
+    "r": 30
+   }
+  },
+  {
+   "id": "night-o1-ridge",
+   "layer": "out",
+   "zone": "night-o1-ridge",
+   "home": [
+    380,
+    50
+   ],
+   "leash": 22,
+   "height": 1.9,
+   "points": [
+    {
+     "id": "E-110",
+     "at": [
+      380,
+      50
+     ],
+     "yaw": 200
+    },
+    {
+     "id": "E-111",
+     "at": [
+      376.5,
+      53.5
+     ],
+     "yaw": 180
+    },
+    {
+     "id": "E-112",
+     "at": [
+      384,
+      54
+     ],
+     "yaw": 220
+    },
+    {
+     "id": "E-113",
+     "at": [
+      379,
+      44.5
+     ],
+     "yaw": 200
+    }
+   ],
+   "flow": {
+    "offset": 237017,
+    "cx0": 350,
+    "cy0": 20,
+    "w": 61,
+    "h": 61,
+    "hx": 380,
+    "hy": 50,
+    "r": 30
+   }
+  },
+  {
+   "id": "night-o2-ruinwall",
+   "layer": "out",
+   "zone": "night-o2-ruinwall",
+   "home": [
+    380,
+    140
+   ],
+   "leash": 22,
+   "height": 1.9,
+   "points": [
+    {
+     "id": "E-114",
+     "at": [
+      380,
+      140
+     ],
+     "yaw": 250
+    },
+    {
+     "id": "E-115",
+     "at": [
+      376,
+      136.5
+     ],
+     "yaw": 230
+    },
+    {
+     "id": "E-116",
+     "at": [
+      386,
+      143.5
+     ],
+     "yaw": 250
+    }
+   ],
+   "flow": {
+    "offset": 240738,
+    "cx0": 350,
+    "cy0": 110,
+    "w": 61,
+    "h": 61,
+    "hx": 380,
+    "hy": 140,
+    "r": 30
+   }
+  },
+  {
+   "id": "night-o3-lookout",
+   "layer": "out",
+   "zone": "night-o3-lookout",
+   "home": [
+    170,
+    125
+   ],
+   "leash": 22,
+   "height": 1.9,
+   "points": [
+    {
+     "id": "E-117",
+     "at": [
+      170,
+      125
+     ],
+     "yaw": 90
+    },
+    {
+     "id": "E-118",
+     "at": [
+      173.5,
+      121.5
+     ],
+     "yaw": 70
+    },
+    {
+     "id": "E-119",
+     "at": [
+      166.5,
+      128.5
+     ],
+     "yaw": 110
+    }
+   ],
+   "flow": {
+    "offset": 244459,
+    "cx0": 140,
+    "cy0": 95,
+    "w": 61,
+    "h": 61,
+    "hx": 170,
+    "hy": 125,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-o4-eastmeadow",
+   "layer": "out",
+   "zone": "day-o4-eastmeadow",
+   "home": [
+    455,
+    262
+   ],
+   "leash": 22,
+   "height": 1.6,
+   "points": [
+    {
+     "id": "E-120",
+     "at": [
+      455,
+      262
+     ],
+     "yaw": 250
+    },
+    {
+     "id": "E-121",
+     "at": [
+      459,
+      266.5
+     ],
+     "yaw": 230
+    },
+    {
+     "id": "E-122",
+     "at": [
+      462.5,
+      258
+     ],
+     "yaw": 250
+    }
+   ],
+   "flow": {
+    "offset": 248180,
+    "cx0": 425,
+    "cy0": 232,
+    "w": 61,
+    "h": 61,
+    "hx": 455,
+    "hy": 262,
+    "r": 30
+   }
+  },
+  {
+   "id": "day-o5-valley",
+   "layer": "out",
+   "zone": "day-o5-valley",
+   "home": [
+    398,
+    96
+   ],
+   "leash": 22,
+   "height": 1.6,
+   "points": [
+    {
+     "id": "E-123",
+     "at": [
+      398,
+      96
+     ],
+     "yaw": 200
+    },
+    {
+     "id": "E-124",
+     "at": [
+      402.5,
+      92
+     ],
+     "yaw": 210
+    }
+   ],
+   "flow": {
+    "offset": 251901,
+    "cx0": 368,
+    "cy0": 66,
+    "w": 61,
+    "h": 61,
+    "hx": 398,
+    "hy": 96,
+    "r": 30
+   }
+  },
+  {
+   "id": "w1-meadow",
+   "layer": "out",
+   "zone": "w1-meadow",
+   "home": [
+    335,
+    250
+   ],
+   "leash": 22,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-150",
+     "at": [
+      335,
+      250
+     ],
+     "yaw": 200
+    },
+    {
+     "id": "E-151",
+     "at": [
+      331.5,
+      253
+     ],
+     "yaw": 170
+    },
+    {
+     "id": "E-152",
+     "at": [
+      338.5,
+      253.5
+     ],
+     "yaw": 220
+    }
+   ],
+   "flow": {
+    "offset": 255622,
+    "cx0": 305,
+    "cy0": 220,
+    "w": 61,
+    "h": 61,
+    "hx": 335,
+    "hy": 250,
+    "r": 30
+   }
+  },
+  {
+   "id": "w2-eastmeadow",
+   "layer": "out",
+   "zone": "w2-eastmeadow",
+   "home": [
+    490,
+    280
+   ],
+   "leash": 22,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-153",
+     "at": [
+      490,
+      280
+     ],
+     "yaw": 250
+    },
+    {
+     "id": "E-154",
+     "at": [
+      486,
+      283.5
+     ],
+     "yaw": 230
+    },
+    {
+     "id": "E-155",
+     "at": [
+      493.5,
+      284
+     ],
+     "yaw": 260
+    },
+    {
+     "id": "E-156",
+     "at": [
+      488,
+      276
+     ],
+     "yaw": 280
+    }
+   ],
+   "flow": {
+    "offset": 259343,
+    "cx0": 460,
+    "cy0": 250,
+    "w": 61,
+    "h": 61,
+    "hx": 490,
+    "hy": 280,
+    "r": 30
+   }
+  },
+  {
+   "id": "w3-slope",
+   "layer": "out",
+   "zone": "w3-slope",
+   "home": [
+    290,
+    318
+   ],
+   "leash": 22,
+   "height": 1.85,
+   "points": [
+    {
+     "id": "E-157",
+     "at": [
+      290,
+      318
+     ],
+     "yaw": 20
+    },
+    {
+     "id": "E-158",
+     "at": [
+      286.5,
+      315
+     ],
+     "yaw": 350
+    },
+    {
+     "id": "E-159",
+     "at": [
+      293.5,
+      314.5
+     ],
+     "yaw": 40
+    }
+   ],
+   "flow": {
+    "offset": 263064,
+    "cx0": 260,
+    "cy0": 288,
+    "w": 61,
+    "h": 61,
+    "hx": 290,
+    "hy": 318,
+    "r": 30
+   }
+  },
+  {
+   "id": "z13-hall",
+   "layer": "z13",
+   "zone": "z13-hall",
+   "home": [
+    303,
+    432
+   ],
+   "leash": 30,
+   "height": 2.2,
+   "points": [
+    {
+     "id": "BOSS",
+     "at": [
+      303,
+      432
+     ],
+     "yaw": 270
+    }
+   ],
+   "homeSpace": 32,
+   "anchor": [
+    263.4,
+    432
+   ],
+   "flow": {
+    "offset": 266785,
+    "cx0": 225,
+    "cy0": 394,
+    "w": 77,
+    "h": 77,
+    "hx": 263.4,
+    "hy": 432,
+    "r": 38
+   }
+  }
+ ]
+}

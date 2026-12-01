@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "area": "barrow-downs",
+ "generated": "tools/terrainbake/bake.mjs (lowpoly.mjs) from layout.json `lowpoly` — do not edit",
+ "encoding": "lowpoly/<tx>_<ty>.png: 128 x 128 RGB, corner-aligned like the splat; R dry, G lush, B flower patch (edge at 0.5)",
+ "config": {
+  "palette": {
+   "grassDark": "#4b5d3f",
+   "grass": "#6a7b51",
+   "grassLight": "#7c875a",
+   "bank": "#6c604d",
+   "path": "#c2bca4",
+   "mud": "#5c5141",
+   "rock": "#8e8b83",
+   "dry": "#8b8a58",
+   "lush": "#47603f",
+   "flower": "#8a8f5e",
+   "pathEdge": "#97977a",
+   "shore": "#59634a",
+   "bankGrass": "#44563b"
+  },
+  "heightRange": [
+   -6.7,
+   78.32
+  ],
+  "heightK": 0.35,
+  "macroK": 0.35,
+  "jitterK": 0.14,
+  "jitterFade": 56,
+  "slopeK": 0.55,
+  "bankSlope": [
+   0.3,
+   0.36
+  ],
+  "soilSlope": [
+   0.5,
+   0.56
+  ],
+  "wornK": 0.14,
+  "pathEdge": 0.22,
+  "patchK": [
+   0.35,
+   0.7,
+   0.2
+  ],
+  "paint": {
+   "dry": {
+    "scale": 26,
+    "cover": 0.2,
+    "slope": [
+     0.15,
+     0.28
+    ],
+    "high": 0.5
+   },
+   "lush": {
+    "scale": 18,
+    "cover": 0.16,
+    "low": 0.4
+   },
+   "flower": {
+    "scale": 5,
+    "cover": 0.02,
+    "cluster": 34,
+    "clusterCover": 0.2
+   },
+   "pathClear": 1.6
+  },
+  "about": "W-46: the Barrow-downs palette of the stylized look — grey-green downs turf, paler on the tops, white chalk on the worn paths, grey sarsen; fewer flowers (late September, the downs are dry); the rest from src/world/lowpoly.js DEFAULT_LOWPOLY"
+ },
+ "stats": {
+  "tiles": 110,
+  "heightRange": [
+   -6.7,
+   78.32
+  ],
+  "snapped": 331733,
+  "kept": 13227,
+  "snapShare": 0.962,
+  "thresholds": {
+   "dry": 0.1866,
+   "lush": 0.1558,
+   "flower": 0.5936
+  }
+ }
+}
