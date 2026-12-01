@@ -1,0 +1,9 @@
+Characters in assets/characters/ — sources and licences
+======================================================
+
+Every character GLB here is our own work (baked by tools/figbake/ from the designs in tools/figbake/designs/), with
+one exception:
+
+- wolf.glb (W-13f): converted from Quaternius' CC0 "Wolf" (https://poly.pizza/m/P1gU3Qkr9r, CC0 1.0 Universal —
+  public domain dedication; credited anyway) by tools/wolfbake/wolfbake.mjs. The full record (source file, sha1,
+  download date, what was changed) is entry 3 of assets/anims/LICENSE.txt, beside the wolf's animation clips.
