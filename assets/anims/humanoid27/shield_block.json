@@ -1,0 +1,17 @@
+{
+  "name": "shield_block",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-35.74,-25.6,-13.06]],[2,[-35.74,-25.6,-13.06]]],
+    "lowerarm_l": [[0,[-52.31,14.01,-92.45]],[2,[-52.31,14.01,-92.45]]],
+    "hand_l": [[0,[18.4,15.77,-1.43]],[2,[18.4,15.77,-1.43]]],
+    "chest": [[0,[4,8,0]],[2,[4,8,0]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17b generated (tools/animedit/gen/hero-shield.mjs)","note":"W-17b: the shield block (upper-body loop): the forearm across the chest, the face forward"}
+}

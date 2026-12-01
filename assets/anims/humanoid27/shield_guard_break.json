@@ -1,0 +1,19 @@
+{
+  "name": "shield_guard_break",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 60,
+  "loop": false,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[5,[0,0,0],"easeOut"],[26,[0,0,0],"smooth"],[60,[0,0,0]]],
+    "upperarm_l": [[0,[-35.74,-25.6,-13.06]],[5,[-8.44,-12.47,33.58],"easeOut"],[26,[-8.44,-12.47,33.58],"smooth"],[60,[-7.73,-4.66,-27.45]]],
+    "lowerarm_l": [[0,[-52.31,14.01,-92.45]],[5,[-33.93,25.27,-3.28],"easeOut"],[26,[-33.93,25.27,-3.28],"smooth"],[60,[-23.03,3.79,-4.58]]],
+    "hand_l": [[0,[18.4,15.77,-1.43]],[5,[10.57,51.1,-16.3],"easeOut"],[26,[10.57,51.1,-16.3],"smooth"],[60,[45.46,28.57,-7.63]]],
+    "spine": [[0,[0,0,0]],[5,[-8,-4,0],"easeOut"],[26,[-6,-4,0],"smooth"],[60,[0,0,0]]],
+    "chest": [[0,[4,8,0]],[5,[-16,-10,6],"easeOut"],[26,[-12,-8,5],"smooth"],[60,[0,0,0]]],
+    "head": [[0,[0,0,0]],[5,[-14,0,4],"easeOut"],[26,[-10,0,3],"smooth"],[60,[0,0,0]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17b generated (tools/animedit/gen/hero-shield.mjs)","note":"W-17b: the guard break (TERV 4.4 \"Áttörés\", 60 f): the guard knocked wide, the chest arched back"}
+}

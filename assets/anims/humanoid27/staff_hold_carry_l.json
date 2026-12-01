@@ -1,0 +1,16 @@
+{
+  "name": "staff_hold_carry_l",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-9.49,-5.59,-27.41]],[2,[-9.49,-5.59,-27.41]]],
+    "lowerarm_l": [[0,[-26.52,-8.22,-15.84]],[2,[-26.52,-8.22,-15.84]]],
+    "hand_l": [[0,[-25.07,-16.39,-6]],[2,[-25.07,-16.39,-6]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17d generated (tools/animedit/gen/hero-spells.mjs)","note":"W-17d: the staff carried in the left hand (the hold layer LEFT clip): a walking staff, upright, its foot near the ground"}
+}

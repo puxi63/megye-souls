@@ -1,0 +1,18 @@
+{
+  "name": "shield_block_hit",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 14,
+  "loop": false,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[3,[0,0,0],"easeOut"],[6,[0,0,0],"smooth"],[14,[0,0,0]]],
+    "upperarm_l": [[0,[-35.74,-25.6,-13.06]],[3,[-28.7,-21.3,-10.84],"easeOut"],[6,[-28.7,-21.3,-10.84],"smooth"],[14,[-35.74,-25.6,-13.06]]],
+    "lowerarm_l": [[0,[-52.31,14.01,-92.45]],[3,[-61.32,14.61,-105.08],"easeOut"],[6,[-61.32,14.61,-105.08],"smooth"],[14,[-52.31,14.01,-92.45]]],
+    "hand_l": [[0,[18.4,15.77,-1.43]],[3,[22.26,15.96,-1.04],"easeOut"],[6,[22.26,15.96,-1.04],"smooth"],[14,[18.4,15.77,-1.43]]],
+    "chest": [[0,[4,8,0]],[3,[-6,12,0],"easeOut"],[6,[-4,11,0],"smooth"],[14,[4,8,0]]],
+    "head": [[0,[0,0,0]],[3,[-6,0,0],"easeOut"],[6,[-4,0,0],"smooth"],[14,[0,0,0]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17b generated (tools/animedit/gen/hero-shield.mjs)","note":"W-17b: the block stagger — the guard driven in by the blow (played at the rate of the stagger)"}
+}
