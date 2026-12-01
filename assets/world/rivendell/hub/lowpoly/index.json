@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "area": "rivendell/hub",
+ "generated": "tools/terrainbake/bake.mjs (lowpoly.mjs) from layout.json `lowpoly` — do not edit",
+ "encoding": "lowpoly/<tx>_<ty>.png: 128 x 128 RGB, corner-aligned like the splat; R dry, G lush, B flower patch (edge at 0.5)",
+ "config": {
+  "palette": {
+   "grassDark": "#3e5236",
+   "grass": "#56693f",
+   "grassLight": "#6c7a48",
+   "bank": "#5f6252",
+   "path": "#9c9480",
+   "mud": "#6a5a42",
+   "rock": "#7f8288",
+   "dry": "#9a7a3e",
+   "lush": "#3c5a36",
+   "flower": "#c09a48",
+   "pathEdge": "#76765c",
+   "shore": "#55604a",
+   "bankGrass": "#40553a"
+  },
+  "heightRange": [
+   6.82,
+   141.04
+  ],
+  "heightK": 0.3,
+  "macroK": 0.35,
+  "jitterK": 0.14,
+  "jitterFade": 56,
+  "slopeK": 0.55,
+  "bankSlope": [
+   0.3,
+   0.36
+  ],
+  "soilSlope": [
+   0.5,
+   0.56
+  ],
+  "wornK": 0.14,
+  "pathEdge": 0.22,
+  "patchK": [
+   0.35,
+   0.8,
+   0.3
+  ],
+  "paint": {
+   "dry": {
+    "scale": 22,
+    "cover": 0.12,
+    "slope": [
+     0.18,
+     0.3
+    ],
+    "high": 0.55
+   },
+   "lush": {
+    "scale": 18,
+    "cover": 0.22,
+    "low": 0.45
+   },
+   "flower": {
+    "scale": 5,
+    "cover": 0.06,
+    "cluster": 34,
+    "clusterCover": 0.35
+   },
+   "pathClear": 1.6
+  },
+  "about": "TERV-2 12.1 Rivendell: the deep green of the valley, the autumn birch gold, pale stone paths, grey-blue rock"
+ },
+ "stats": {
+  "tiles": 32,
+  "heightRange": [
+   6.82,
+   141.04
+  ],
+  "snapped": 89883,
+  "kept": 10469,
+  "snapShare": 0.896,
+  "thresholds": {
+   "dry": 0.2579,
+   "lush": 0.1216,
+   "flower": 0.4552
+  }
+ }
+}
