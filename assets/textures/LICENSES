@@ -1,0 +1,27 @@
+Photo textures of W-28 (assets/textures/photo/). All sources are CC0 1.0 Universal (public domain dedication);
+no attribution is required, the credits below are given as thanks. The files here are processed derivatives
+(graded, flattened, resized, channels repacked) made by tools/phototex/phototex.py from sources.json.
+
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Poly Haven licence: https://polyhaven.com/license
+ambientCG licence: https://docs.ambientcg.com/license/
+
+grass     Grass 004 — ambientCG (ambientcg.com), CC0 — https://ambientcg.com/view?id=Grass004
+          use: terrain layer 0: short downland turf (and the barrow kit's turf / CAP surfaces)
+chalk     Rock Boulder Dry — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/rock_boulder_dry
+          use: terrain layer 1: chalk paths and the chalk cuts
+soil      Forest Ground 05 — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/forest_ground_05
+          use: terrain layer 2: bare earth, paths, the barrow cut faces (kit EARTH)
+rock      Lichen Rock — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/lichen_rock
+          use: terrain layer 3: lichen-patched sarsen rock in the ground
+stone     Rock 08 — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/rock_08
+          use: the sarsen stones and menhirs (src/world/props.js, triplanar; the lichen stays the shader's)
+drystone  Stacked Stone Wall — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/stacked_stone_wall
+          use: barrow interiors: the dry-stone walling (kit WALL, CRACK)
+floor     Monastery Stone Floor — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/monastery_stone_floor
+          use: barrow interiors: the chamber floors (kit FLOOR)
+slab      Rock Face 03 — Poly Haven (polyhaven.com), CC0 — https://polyhaven.com/a/rock_face_03
+          use: barrow interiors and mouths: capstones, ceilings, slabs, the sarsen jambs (kit CEIL, STONE, SARSEN, …)
+
+Everything else in assets/textures/ (the non-photo files) is generated procedurally by tools/texbake and
+tools/terrainbake (no third-party content).

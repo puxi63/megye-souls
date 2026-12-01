@@ -1,0 +1,1907 @@
+{
+ "format": "souls-kit-1",
+ "kit": "trollshaws",
+ "about": "W-32 low-poly kit (tools/propbake). Piece space: metres, +y up, the foot on y 0, facing +z; linear pieces run along x.",
+ "glb": "kit-trollshaws.glb",
+ "impostors": {
+  "albedo": "impostors.png",
+  "normal": "impostors-n.png",
+  "frame": 128,
+  "frames": 8,
+  "rows": 4,
+  "w": 1024,
+  "h": 512
+ },
+ "pieces": [
+  {
+   "id": "bridge_arch_14",
+   "label": "Utolsó Híd: ív-modul (14 m, pálya 12 m)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    348
+   ],
+   "size": [
+    14,
+    12,
+    7.2
+   ],
+   "min": [
+    -7,
+    0,
+    -3.6
+   ],
+   "max": [
+    7,
+    12,
+    3.6
+   ],
+   "radius": 7.8715,
+   "foot": 0,
+   "maxTris": 600,
+   "collide": [
+    {
+     "c": [
+      0,
+      11.6,
+      0
+     ],
+     "h": [
+      7,
+      0.4,
+      2.8
+     ]
+    },
+    {
+     "c": [
+      -5.8,
+      5.6,
+      0
+     ],
+     "h": [
+      1.2,
+      5.6,
+      2.5
+     ]
+    },
+    {
+     "c": [
+      5.8,
+      5.6,
+      0
+     ],
+     "h": [
+      1.2,
+      5.6,
+      2.5
+     ]
+    }
+   ],
+   "length": 14,
+   "deck": {
+    "y": 12
+   },
+   "water": {
+    "y": 1
+   },
+   "canon": "az Utolsó Híd (Last Bridge, FR I/12) — 3 ív [TERV-2 7.4]"
+  },
+  {
+   "id": "bridge_head",
+   "label": "Utolsó Híd: hídfő (6 m, szárnyfalak)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    148
+   ],
+   "size": [
+    6.4679,
+    13,
+    9.3884
+   ],
+   "min": [
+    -3.4679,
+    0,
+    -4.6942
+   ],
+   "max": [
+    3,
+    13,
+    4.6942
+   ],
+   "radius": 5.8363,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      6,
+      0
+     ],
+     "h": [
+      3,
+      6,
+      2.8
+     ]
+    }
+   ],
+   "length": 6,
+   "deck": {
+    "y": 12
+   }
+  },
+  {
+   "id": "parapet_7m",
+   "label": "mellvéd (7 m, alacsony)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    96
+   ],
+   "size": [
+    7,
+    0.64,
+    0.5747
+   ],
+   "min": [
+    -3.5,
+    0,
+    -0.2902
+   ],
+   "max": [
+    3.5,
+    0.64,
+    0.2845
+   ],
+   "radius": 3.512,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.35,
+      0
+     ],
+     "h": [
+      3.5,
+      0.35,
+      0.25
+     ]
+    }
+   ],
+   "length": 7
+  },
+  {
+   "id": "parapet_7m_broken",
+   "label": "mellvéd, leomlott szakasszal",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    160
+   ],
+   "size": [
+    7,
+    0.64,
+    1.3028
+   ],
+   "min": [
+    -3.5,
+    -0.0463,
+    -0.2885
+   ],
+   "max": [
+    3.5,
+    0.64,
+    1.0143
+   ],
+   "radius": 3.644,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -2.55,
+      0.35,
+      0
+     ],
+     "h": [
+      0.95,
+      0.35,
+      0.25
+     ]
+    },
+    {
+     "c": [
+      2.2,
+      0.35,
+      0
+     ],
+     "h": [
+      1.3,
+      0.35,
+      0.25
+     ]
+    }
+   ],
+   "length": 7
+  },
+  {
+   "id": "parapet_marked",
+   "label": "mellvéd tünde-jellel („a híd szabad”)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    106
+   ],
+   "size": [
+    7,
+    0.64,
+    0.5774
+   ],
+   "min": [
+    -3.5,
+    0,
+    -0.2899
+   ],
+   "max": [
+    3.5,
+    0.64,
+    0.2875
+   ],
+   "radius": 3.512,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.35,
+      0
+     ],
+     "h": [
+      3.5,
+      0.35,
+      0.25
+     ]
+    }
+   ],
+   "length": 7,
+   "canon": "tünde-jel a korláton [értelmezés: FR I/12 béril-kő helyett, TERV-2 6.x V01]"
+  },
+  {
+   "id": "gorge_wall_8",
+   "label": "szurdokfal (8 m, 12 m magas)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    220
+   ],
+   "size": [
+    8,
+    12.0577,
+    4.0364
+   ],
+   "min": [
+    -4,
+    0,
+    -2.5
+   ],
+   "max": [
+    4,
+    12.0577,
+    1.5364
+   ],
+   "radius": 4.717,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      6,
+      -1.2
+     ],
+     "h": [
+      4,
+      6,
+      1.3
+     ]
+    }
+   ],
+   "length": 8
+  },
+  {
+   "id": "cliff_rim_8",
+   "label": "sziklaperem (8 m, 6 m magas, ösvény-szél)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    138
+   ],
+   "size": [
+    8,
+    6.3199,
+    2.8104
+   ],
+   "min": [
+    -4,
+    0,
+    -2.5
+   ],
+   "max": [
+    4,
+    6.3199,
+    0.3104
+   ],
+   "radius": 4.717,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      3,
+      -1.2
+     ],
+     "h": [
+      4,
+      3,
+      1.3
+     ]
+    }
+   ],
+   "length": 8
+  },
+  {
+   "id": "stone_circle_ruin",
+   "label": "kőkör-maradvány (18 m Ø, a nyugati hídfőnél)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    268
+   ],
+   "size": [
+    18.9452,
+    1.7979,
+    18.6779
+   ],
+   "min": [
+    -9.4598,
+    -0.1693,
+    -9.292
+   ],
+   "max": [
+    9.4854,
+    1.7979,
+    9.3859
+   ],
+   "radius": 13.3442,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      8.702,
+      0.9239428261294962,
+      -2.297
+     ],
+     "h": [
+      0.5,
+      0.9239428261294962,
+      0.5
+     ]
+    },
+    {
+     "c": [
+      -7.102,
+      0.5968832487240434,
+      -5.529
+     ],
+     "h": [
+      0.5,
+      0.5968832487240434,
+      0.5
+     ]
+    },
+    {
+     "c": [
+      -7.358,
+      0.6501427510753275,
+      5.183
+     ],
+     "h": [
+      0.5,
+      0.6501427510753275,
+      0.5
+     ]
+    },
+    {
+     "c": [
+      -3.959,
+      0.6237332319840789,
+      8.082
+     ],
+     "h": [
+      0.5,
+      0.6237332319840789,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wall_ruin_low",
+   "label": "romos kőfal (4 m, 1,3–1,9 m)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    300
+   ],
+   "size": [
+    3.9939,
+    1.9496,
+    0.8597
+   ],
+   "min": [
+    -1.9974,
+    -0.0089,
+    -0.4247
+   ],
+   "max": [
+    1.9965,
+    1.9496,
+    0.435
+   ],
+   "radius": 2.0442,
+   "foot": 0.6,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.85,
+      0
+     ],
+     "h": [
+      2,
+      0.85,
+      0.42
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 4
+  },
+  {
+   "id": "wall_ruin_broken",
+   "label": "romos kőfal, leomlott (4 m)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    320
+   ],
+   "size": [
+    3.9873,
+    1.6455,
+    2.4032
+   ],
+   "min": [
+    -1.9952,
+    -0.0057,
+    -1.1505
+   ],
+   "max": [
+    1.9921,
+    1.6455,
+    1.2527
+   ],
+   "radius": 2.3559,
+   "foot": 0.8,
+   "collide": [
+    {
+     "c": [
+      -1.5,
+      0.85,
+      0
+     ],
+     "h": [
+      0.5,
+      0.85,
+      0.42
+     ]
+    },
+    {
+     "c": [
+      1.6,
+      0.85,
+      0
+     ],
+     "h": [
+      0.4,
+      0.85,
+      0.42
+     ]
+    },
+    {
+     "c": [
+      0.1,
+      0.25,
+      0
+     ],
+     "h": [
+      1,
+      0.25,
+      0.5
+     ]
+    }
+   ],
+   "conform": true,
+   "length": 4
+  },
+  {
+   "id": "tower_ring",
+   "label": "torony-gyűrű modul (45°, 14 m Ø, 9 m, lőréssel)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    114
+   ],
+   "size": [
+    5.3576,
+    9.4,
+    2.0387
+   ],
+   "min": [
+    -2.6788,
+    0,
+    5.0813
+   ],
+   "max": [
+    2.6788,
+    9.4,
+    7.12
+   ],
+   "radius": 7.6073,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      4.6,
+      6.04
+     ],
+     "h": [
+      2.68,
+      4.6,
+      0.96
+     ]
+    }
+   ],
+   "canon": "toronyrom [értelmezés: „gonosz nép régi várai” a dombokon, FR I/12]"
+  },
+  {
+   "id": "tower_ring_door",
+   "label": "torony-gyűrű modul ajtóval (1,6 × 2,6 m)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    172
+   ],
+   "size": [
+    5.3576,
+    9.3,
+    2.1187
+   ],
+   "min": [
+    -2.6788,
+    -0.04,
+    5.0813
+   ],
+   "max": [
+    2.6788,
+    9.3,
+    7.2
+   ],
+   "radius": 7.6822,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -1.65,
+      4.6,
+      6.04
+     ],
+     "h": [
+      1.03,
+      4.6,
+      0.96
+     ]
+    },
+    {
+     "c": [
+      1.65,
+      4.6,
+      6.04
+     ],
+     "h": [
+      1.03,
+      4.6,
+      0.96
+     ]
+    },
+    {
+     "c": [
+      0,
+      5.8,
+      6.04
+     ],
+     "h": [
+      0.65,
+      3.2,
+      0.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tower_ring_broken",
+   "label": "torony-gyűrű modul, leomlott (1,6–4,5 m)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    200
+   ],
+   "size": [
+    5.3576,
+    4.6,
+    5.3323
+   ],
+   "min": [
+    -2.6788,
+    0,
+    4.2251
+   ],
+   "max": [
+    2.6788,
+    4.6,
+    9.5574
+   ],
+   "radius": 9.9257,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.6,
+      6.04
+     ],
+     "h": [
+      2.68,
+      1.6,
+      0.96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stair_ruin",
+   "label": "romos lépcső (8 fok, 2,8 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    168
+   ],
+   "size": [
+    5.0977,
+    2.4432,
+    2.2797
+   ],
+   "min": [
+    -2.3526,
+    -0.0106,
+    -1.1
+   ],
+   "max": [
+    2.7451,
+    2.4432,
+    1.1797
+   ],
+   "radius": 2.9879,
+   "foot": 0.4,
+   "collide": [
+    {
+     "c": [
+      -1.6,
+      0.175,
+      0
+     ],
+     "h": [
+      0.235,
+      0.175,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      -1.15,
+      0.35,
+      0
+     ],
+     "h": [
+      0.235,
+      0.35,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      -0.7,
+      0.525,
+      0
+     ],
+     "h": [
+      0.235,
+      0.525,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      -0.25,
+      0.7,
+      0
+     ],
+     "h": [
+      0.235,
+      0.7,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      0.2,
+      0.875,
+      0
+     ],
+     "h": [
+      0.235,
+      0.875,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      0.65,
+      1.05,
+      0
+     ],
+     "h": [
+      0.235,
+      1.05,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      1.1,
+      1.135,
+      0
+     ],
+     "h": [
+      0.235,
+      1.135,
+      0.62
+     ]
+    },
+    {
+     "c": [
+      1.55,
+      1.22,
+      0
+     ],
+     "h": [
+      0.235,
+      1.22,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cellar_vault",
+   "label": "pince-bejárat (íves kapu, lefelé vezető lépcső)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    245
+   ],
+   "size": [
+    6.8482,
+    2.87,
+    5.9101
+   ],
+   "min": [
+    -3.4356,
+    -1.2,
+    -5.3884
+   ],
+   "max": [
+    3.4126,
+    2.87,
+    0.5217
+   ],
+   "radius": 6.3905,
+   "foot": 1.2,
+   "collide": [
+    {
+     "c": [
+      -1.02,
+      1.2,
+      0
+     ],
+     "h": [
+      0.3,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "c": [
+      1.02,
+      1.2,
+      0
+     ],
+     "h": [
+      0.3,
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "c": [
+      0,
+      2.4,
+      0
+     ],
+     "h": [
+      1.3,
+      0.3,
+      0.4
+     ]
+    },
+    {
+     "c": [
+      0,
+      0.8,
+      -2.4
+     ],
+     "h": [
+      2.8,
+      0.8,
+      1.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "troll_statue_a",
+   "label": "kőtroll-szobor — Bert [ellenőrizendő] (4,2 m, mutogat)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    844
+   ],
+   "size": [
+    3.705,
+    4.6032,
+    3.4361
+   ],
+   "min": [
+    -1.7679,
+    0.0121,
+    -1.3964
+   ],
+   "max": [
+    1.9371,
+    4.6032,
+    2.0397
+   ],
+   "radius": 2.813,
+   "foot": 1.6,
+   "maxTris": 2500,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.639,
+      0
+     ],
+     "h": [
+      1.332,
+      1.639,
+      1.127
+     ]
+    }
+   ],
+   "canon": "Bert (Bert, Tom és Vilmos [ellenőrizendő a magyar alak]); a póz [értelmezés]"
+  },
+  {
+   "id": "troll_statue_b",
+   "label": "kőtroll-szobor — Tom [ellenőrizendő] (4,0 m, madárfészek a füle mögött)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    916
+   ],
+   "size": [
+    3.4682,
+    4.0514,
+    2.8422
+   ],
+   "min": [
+    -1.7291,
+    0.0115,
+    -1.3267
+   ],
+   "max": [
+    1.7391,
+    4.0514,
+    1.5155
+   ],
+   "radius": 2.3068,
+   "foot": 1.6,
+   "maxTris": 2500,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.561,
+      0
+     ],
+     "h": [
+      1.268,
+      1.561,
+      1.073
+     ]
+    }
+   ],
+   "canon": "Tom [ellenőrizendő]; a fészek a fül mögött: FR I/12; hogy melyik trollon: [értelmezés]"
+  },
+  {
+   "id": "troll_statue_c",
+   "label": "kőtroll-szobor — Vilmos [ellenőrizendő] (3,8 m, lehajol)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    844
+   ],
+   "size": [
+    3.0538,
+    3.503,
+    3.1984
+   ],
+   "min": [
+    -1.5048,
+    0.0109,
+    -1.1245
+   ],
+   "max": [
+    1.549,
+    3.503,
+    2.0739
+   ],
+   "radius": 2.5885,
+   "foot": 1.6,
+   "maxTris": 2500,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.483,
+      0.463
+     ],
+     "h": [
+      1.205,
+      1.483,
+      1.02
+     ]
+    }
+   ],
+   "canon": "Vilmos (William) [ellenőrizendő]; FR I/12: az egyik lehajol, a másik kettő őt bámulja"
+  },
+  {
+   "id": "firepit_old",
+   "label": "a trollok régi tűzhelye (3,2 m, nyárs)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    468
+   ],
+   "size": [
+    4.8318,
+    1.7327,
+    4.0493
+   ],
+   "min": [
+    -2.5318,
+    -0.01,
+    -1.9491
+   ],
+   "max": [
+    2.3,
+    1.7327,
+    2.1002
+   ],
+   "radius": 3.2895,
+   "foot": 1.6,
+   "fire": [
+    0,
+    0.15,
+    0,
+    "campfire"
+   ],
+   "canon": "TV-2 a trollok régi tűzhelye (H 2: a nyárson sülő birka) [TERV-2 7.4]"
+  },
+  {
+   "id": "cave_shell",
+   "label": "troll-barlang szája (11 m széles sziklafal, 3,6 m-es száj)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    338
+   ],
+   "size": [
+    11,
+    7.5103,
+    7.8336
+   ],
+   "min": [
+    -5.5,
+    0,
+    -6.2
+   ],
+   "max": [
+    5.5,
+    7.5103,
+    1.6336
+   ],
+   "radius": 8.2879,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -3.8,
+      3.75,
+      -3
+     ],
+     "h": [
+      1.7,
+      3.75,
+      3.1
+     ]
+    },
+    {
+     "c": [
+      3.8,
+      3.5,
+      -3
+     ],
+     "h": [
+      1.7,
+      3.5,
+      3.1
+     ]
+    },
+    {
+     "c": [
+      0,
+      5.5,
+      -3
+     ],
+     "h": [
+      2.1,
+      1.9,
+      3.1
+     ]
+    },
+    {
+     "c": [
+      0,
+      1.8,
+      -6.2
+     ],
+     "h": [
+      2.1,
+      1.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stone_door",
+   "label": "a barlang kőajtaja (2,2 × 3,3 m, résnyire nyitva)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    96
+   ],
+   "size": [
+    2.3,
+    3.34,
+    1.2792
+   ],
+   "min": [
+    -0.05,
+    0,
+    -0.6119
+   ],
+   "max": [
+    2.25,
+    3.34,
+    0.6673
+   ],
+   "radius": 2.3469,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      1.1,
+      1.65,
+      0
+     ],
+     "h": [
+      1.1,
+      1.65,
+      0.21
+     ]
+    }
+   ],
+   "canon": "kőajtó (H 2: a kulccsal nyitott ajtó)"
+  },
+  {
+   "id": "bones_pile",
+   "label": "csonthalom",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    352
+   ],
+   "size": [
+    1.8335,
+    0.3592,
+    2.5576
+   ],
+   "min": [
+    -0.728,
+    0.0071,
+    -1.1842
+   ],
+   "max": [
+    1.1055,
+    0.3592,
+    1.3734
+   ],
+   "radius": 1.7631,
+   "foot": 1
+  },
+  {
+   "id": "rope_bridge_short",
+   "label": "kötélhíd (8 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    532
+   ],
+   "size": [
+    8.4628,
+    1.25,
+    1.3712
+   ],
+   "min": [
+    -4.2228,
+    -0.59,
+    -0.6856
+   ],
+   "max": [
+    4.24,
+    1.25,
+    0.6856
+   ],
+   "radius": 4.2951,
+   "foot": 0,
+   "collide": [
+    {
+     "c": [
+      -3,
+      -0.281,
+      0
+     ],
+     "h": [
+      1,
+      0.08,
+      0.6
+     ]
+    },
+    {
+     "c": [
+      -1,
+      -0.556,
+      0
+     ],
+     "h": [
+      1,
+      0.08,
+      0.6
+     ]
+    },
+    {
+     "c": [
+      1,
+      -0.556,
+      0
+     ],
+     "h": [
+      1,
+      0.08,
+      0.6
+     ]
+    },
+    {
+     "c": [
+      3,
+      -0.281,
+      0
+     ],
+     "h": [
+      1,
+      0.08,
+      0.6
+     ]
+    }
+   ],
+   "length": 8,
+   "deck": {
+    "y": 0
+   }
+  },
+  {
+   "id": "tree_pine_a",
+   "label": "fenyő, magas (15 m, kúp-rétegek)",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    96,
+    40
+   ],
+   "size": [
+    5.8258,
+    15,
+    5.8258
+   ],
+   "min": [
+    -2.9183,
+    0,
+    -2.8882
+   ],
+   "max": [
+    2.9075,
+    15,
+    2.9376
+   ],
+   "radius": 4.1408,
+   "foot": 0.8,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      0.3,
+      1.5,
+      0.3
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 0,
+    "S": 15.6,
+    "y0": -0.312
+   }
+  },
+  {
+   "id": "tree_pine_b",
+   "label": "fenyő, alacsonyabb, ferde (11 m)",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    80,
+    40
+   ],
+   "size": [
+    4.7037,
+    10.989,
+    4.7095
+   ],
+   "min": [
+    -2.5042,
+    -0.012,
+    -2.3736
+   ],
+   "max": [
+    2.1995,
+    10.989,
+    2.3359
+   ],
+   "radius": 3.4504,
+   "foot": 0.7,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.3,
+      0
+     ],
+     "h": [
+      0.26,
+      1.3,
+      0.26
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 1,
+    "S": 11.441,
+    "y0": -0.2408
+   }
+  },
+  {
+   "id": "tree_beech_autumn",
+   "label": "bükk, őszi lomb (10 m)",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    442,
+    113
+   ],
+   "size": [
+    7.6208,
+    10.8793,
+    6.4514
+   ],
+   "min": [
+    -3.7388,
+    0,
+    -3.4836
+   ],
+   "max": [
+    3.882,
+    10.8793,
+    2.9678
+   ],
+   "radius": 5.2159,
+   "foot": 0.8,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      0.36,
+      1.5,
+      0.36
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 2,
+    "S": 11.3145,
+    "y0": -0.2263
+   }
+  },
+  {
+   "id": "tree_dead_snag",
+   "label": "elhalt fa (csonk, 9 m)",
+   "layer": "crown",
+   "instanced": true,
+   "lods": 2,
+   "tris": [
+    86,
+    26
+   ],
+   "size": [
+    2.1089,
+    9.5,
+    2.6023
+   ],
+   "min": [
+    -1.0364,
+    0,
+    -1.0783
+   ],
+   "max": [
+    1.0725,
+    9.5,
+    1.524
+   ],
+   "radius": 1.8636,
+   "foot": 0.6,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.5,
+      0
+     ],
+     "h": [
+      0.3,
+      1.5,
+      0.3
+     ]
+    }
+   ],
+   "shadow": true,
+   "impostor": {
+    "row": 3,
+    "S": 9.88,
+    "y0": -0.1976
+   }
+  },
+  {
+   "id": "fern_wet",
+   "label": "páfrány, őszi (rozsdás-zöld)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    42
+   ],
+   "size": [
+    1.6719,
+    0.8645,
+    1.8581
+   ],
+   "min": [
+    -0.8651,
+    0,
+    -0.8809
+   ],
+   "max": [
+    0.8068,
+    0.8645,
+    0.9772
+   ],
+   "radius": 1.3051,
+   "foot": 0.6
+  },
+  {
+   "id": "boulder_mossy",
+   "label": "mohás kő (0,9 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    100
+   ],
+   "size": [
+    2.1413,
+    0.8522,
+    1.8365
+   ],
+   "min": [
+    -0.9436,
+    0.0056,
+    -0.9613
+   ],
+   "max": [
+    1.1977,
+    0.8522,
+    0.8752
+   ],
+   "radius": 1.5358,
+   "foot": 1,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.45,
+      0
+     ],
+     "h": [
+      0.8,
+      0.5,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boulder_mossy_large",
+   "label": "nagy mohás szikla (2,5 m)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    140
+   ],
+   "size": [
+    4.5958,
+    2.4713,
+    3.5274
+   ],
+   "min": [
+    -2.1482,
+    0.053,
+    -1.7419
+   ],
+   "max": [
+    2.4476,
+    2.4713,
+    1.7855
+   ],
+   "radius": 3.0296,
+   "foot": 2,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.2,
+      0
+     ],
+     "h": [
+      1.8,
+      1.2,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "log_fallen",
+   "label": "kidőlt fatörzs (7 m, mohás, gyökértányér)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    116
+   ],
+   "size": [
+    7.5359,
+    1.797,
+    1.9487
+   ],
+   "min": [
+    -3.7359,
+    -0.1145,
+    -0.9277
+   ],
+   "max": [
+    3.8,
+    1.797,
+    1.021
+   ],
+   "radius": 3.9348,
+   "foot": 1,
+   "collide": [
+    {
+     "c": [
+      0.3,
+      0.42,
+      0
+     ],
+     "h": [
+      3.5,
+      0.42,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "riverbed_8",
+   "label": "folyómeder-modul, kavicsos (8 × 8 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    232
+   ],
+   "size": [
+    8,
+    0.2813,
+    8
+   ],
+   "min": [
+    -4,
+    -0.1113,
+    -4
+   ],
+   "max": [
+    4,
+    0.2813,
+    4
+   ],
+   "radius": 5.6569,
+   "foot": 0,
+   "water": {
+    "y": 0.6
+   }
+  },
+  {
+   "id": "riverbank_rocks",
+   "label": "parti kövek (csoport, 4 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    240
+   ],
+   "size": [
+    4.4614,
+    0.8417,
+    2.248
+   ],
+   "min": [
+    -2.1132,
+    -0.0235,
+    -1.0332
+   ],
+   "max": [
+    2.3482,
+    0.8417,
+    1.2148
+   ],
+   "radius": 2.6438,
+   "foot": 1.2,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.45,
+      0
+     ],
+     "h": [
+      1.9,
+      0.45,
+      0.8
+     ]
+    }
+   ],
+   "water": {
+    "y": 0.3
+   }
+  },
+  {
+   "id": "ford_rock_cover",
+   "label": "nagy kő a felső zátonyon (2,2 m, fedezék)",
+   "layer": "wall",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    80
+   ],
+   "size": [
+    2.9649,
+    2.2619,
+    2.3603
+   ],
+   "min": [
+    -1.3987,
+    0.1066,
+    -1.1687
+   ],
+   "max": [
+    1.5662,
+    2.2619,
+    1.1916
+   ],
+   "radius": 1.968,
+   "foot": 1.6,
+   "collide": [
+    {
+     "c": [
+      0,
+      1.05,
+      0
+     ],
+     "h": [
+      1.3,
+      1.05,
+      1
+     ]
+    }
+   ],
+   "canon": "TERV-2 7.4 V08: 4 nagy kő (1,5–2,5 m) fedezéknek"
+  },
+  {
+   "id": "white_stone",
+   "label": "a fehér kő (TV-3 újrakezdési kő, 1,3 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    140
+   ],
+   "size": [
+    1.5089,
+    1.5013,
+    1.1423
+   ],
+   "min": [
+    -0.7177,
+    0.0264,
+    -0.3594
+   ],
+   "max": [
+    0.7912,
+    1.5013,
+    0.7829
+   ],
+   "radius": 1.1131,
+   "foot": 1,
+   "collide": [
+    {
+     "c": [
+      0,
+      0.65,
+      0
+     ],
+     "h": [
+      0.42,
+      0.65,
+      0.35
+     ]
+    }
+   ],
+   "canon": "TV-3: a vadcsapás alján álló fehér kő [értelmezés, TERV-2 7.4 V08]"
+  },
+  {
+   "id": "foam_horse_a",
+   "label": "hab-ló, vágtázó (az ár)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    410
+   ],
+   "size": [
+    2.8524,
+    2.8756,
+    4.9579
+   ],
+   "min": [
+    -1.3017,
+    -0.0259,
+    -2.9197
+   ],
+   "max": [
+    1.5507,
+    2.8756,
+    2.0382
+   ],
+   "radius": 3.306,
+   "foot": 0,
+   "water": {
+    "y": 0.35
+   },
+   "canon": "FR I/12: az ár fehér lovai, tajték-sörénnyel"
+  },
+  {
+   "id": "foam_horse_b",
+   "label": "hab-ló, ágaskodó (az ár)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    410
+   ],
+   "size": [
+    2.9569,
+    3.3412,
+    4.9571
+   ],
+   "min": [
+    -1.4436,
+    -0.0259,
+    -3.0162
+   ],
+   "max": [
+    1.5133,
+    3.3412,
+    1.9409
+   ],
+   "radius": 3.3745,
+   "foot": 0,
+   "water": {
+    "y": 0.35
+   },
+   "canon": "FR I/12: az ár fehér lovai"
+  },
+  {
+   "id": "foam_crest",
+   "label": "megtörő hullám-taraj két ló-fejjel (6 m)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    406
+   ],
+   "size": [
+    6,
+    2.7406,
+    2.9005
+   ],
+   "min": [
+    -3,
+    0,
+    -1.45
+   ],
+   "max": [
+    3,
+    2.7406,
+    1.4505
+   ],
+   "radius": 3.3323,
+   "foot": 0,
+   "length": 6,
+   "water": {
+    "y": 0.3
+   },
+   "canon": "FR I/12 (a tajtékos hullám-lovak) [értelmezés: a forma]"
+  },
+  {
+   "id": "ground_trollshaws_4m",
+   "label": "kirakat-talaj, nedves avar (4 × 4 m, segéd)",
+   "layer": "props",
+   "instanced": false,
+   "lods": 1,
+   "tris": [
+    18
+   ],
+   "size": [
+    4,
+    0,
+    4
+   ],
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0,
+    2
+   ],
+   "radius": 2.8284,
+   "foot": 0
+  }
+ ]
+}
