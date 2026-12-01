@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyugathon pengéje</title>
+<!-- Installable PWA (GitHub Pages): the manifest here; the offline cache: sw.js, registered by src/core/pwa.js (W-26). -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#14161c">
+<!-- W-26: room for every URL of the first load (the offline cache stores them; the default buffer holds only 250) -->
+<script>try { performance.setResourceTimingBufferSize(20000); } catch (e) { /* an old browser: the cache fills on use */ }</script>
+<!-- Pinned library versions (TERV D-02): never upgraded during the project. three.module.js pulls ./three.core.js itself. -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/",
+  "three-mesh-bvh": "https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.9.18/src/index.js"
+} }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0c0d11; color: #d8d2c4; }
+  body { font-family: Georgia, 'Times New Roman', serif; }
+  #view { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+  #loading, #title { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #loading { background: #0c0d11; z-index: 20; transition: opacity .4s; }
+  #loading.gone { opacity: 0; pointer-events: none; }
+  #loading p { letter-spacing: .08em; opacity: .8; }
+  #title { z-index: 10; pointer-events: none; text-align: center; background: radial-gradient(ellipse at 50% 60%, #1d2230 0%, #0c0d11 70%); }
+  #title[hidden] { display: none; }
+  #title h1 { font-weight: normal; font-size: clamp(2rem, 6vw, 4.5rem); margin: 0 0 .3em; letter-spacing: .06em; color: #e6dcc4; }
+  #title p { margin: 0; font-style: italic; opacity: .75; font-size: clamp(1rem, 2vw, 1.4rem); }
+  /* The debug line (src/core/debug.js): renderer string, mode and loop state. Always on the title screen (TERV 7.3). */
+  #debugline { position: fixed; left: 8px; bottom: 6px; z-index: 30; font: 12px/1.3 Consolas, monospace; color: #9fb0a0;
+               background: #0008; padding: 2px 6px; pointer-events: none; white-space: pre; }
+  #debugline[hidden] { display: none; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="title" hidden>
+  <h1>Nyugathon pengéje</h1>
+  <p>Köd a Sírbuckákon</p>
+</div>
+<div id="loading"><p>Betöltés …</p></div>
+<div id="debugline" hidden></div>
+<!-- W-21: the themed loading screen (src/ui/loading.js) dresses #loading before main.js starts -->
+<script type="module" src="src/ui/loading.js"></script>
+<script type="module" src="src/main.js"></script>
+<!-- W-26: the offline cache — only on the published site (https), never on the local dev server or the QA pages -->
+<script type="module" src="src/core/pwa.js"></script>
+</body>
+</html>

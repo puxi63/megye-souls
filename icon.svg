@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The app icon: a barrow mound and a standing stone in the mist under a pale moon, a long dagger in front. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1220"/><stop offset=".65" stop-color="#2a3346"/><stop offset="1" stop-color="#4a5466"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a96a8"/><stop offset=".5" stop-color="#eef3ff"/><stop offset="1" stop-color="#7a8698"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f4f1e4"/><stop offset=".7" stop-color="#d8d4c4"/><stop offset="1" stop-color="#d8d4c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <circle cx="370" cy="130" r="54" fill="url(#moon)"/>
+  <!-- The mound and its standing stone. -->
+  <path d="M0 380C90 300 200 270 300 300S450 360 512 350V512H0z" fill="#1c2420"/>
+  <path d="M120 318l8-74 22-6 10 78z" fill="#3a4040"/>
+  <!-- Low mist. -->
+  <path d="M0 390C120 370 220 400 330 384S460 372 512 380V430H0z" fill="#c8d0d8" opacity=".22"/>
+  <!-- The dagger, point up. -->
+  <g transform="rotate(-18 300 300)">
+    <path d="M300 96l14 210h-28z" fill="url(#blade)"/>
+    <path d="M300 110v190" stroke="#ffffff" stroke-width="2" opacity=".6"/>
+    <rect x="262" y="304" width="76" height="14" rx="5" fill="#b08a3a"/>
+    <rect x="292" y="318" width="16" height="64" rx="4" fill="#4a3020"/>
+    <circle cx="300" cy="392" r="12" fill="#b08a3a"/>
+  </g>
+</svg>
