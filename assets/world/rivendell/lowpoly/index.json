@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "area": "rivendell",
+ "generated": "tools/terrainbake/bake.mjs (lowpoly.mjs) from layout.json `lowpoly` — do not edit",
+ "encoding": "lowpoly/<tx>_<ty>.png: 128 x 128 RGB, corner-aligned like the splat; R dry, G lush, B flower patch (edge at 0.5)",
+ "config": {
+  "palette": {
+   "grassDark": "#3f4d36",
+   "grass": "#55613e",
+   "grassLight": "#646c44",
+   "bank": "#5c584a",
+   "path": "#6b5840",
+   "mud": "#584834",
+   "rock": "#7d7468",
+   "dry": "#8a6a3a",
+   "lush": "#3c5233",
+   "flower": "#a8742f",
+   "pathEdge": "#5b5a3e",
+   "shore": "#4c5540",
+   "bankGrass": "#3b4a33"
+  },
+  "heightRange": [
+   -1.76,
+   110.01
+  ],
+  "heightK": 0.3,
+  "macroK": 0.35,
+  "jitterK": 0.14,
+  "jitterFade": 56,
+  "slopeK": 0.55,
+  "bankSlope": [
+   0.3,
+   0.36
+  ],
+  "soilSlope": [
+   0.5,
+   0.56
+  ],
+  "wornK": 0.14,
+  "pathEdge": 0.22,
+  "patchK": [
+   0.35,
+   0.8,
+   0.3
+  ],
+  "paint": {
+   "dry": {
+    "scale": 22,
+    "cover": 0.12,
+    "slope": [
+     0.18,
+     0.3
+    ],
+    "high": 0.55
+   },
+   "lush": {
+    "scale": 18,
+    "cover": 0.22,
+    "low": 0.45
+   },
+   "flower": {
+    "scale": 5,
+    "cover": 0.06,
+    "cluster": 34,
+    "clusterCover": 0.35
+   },
+   "pathClear": 1.6
+  },
+  "about": "the TERV-2 12.1 Trollshaws palette: wet greys, moss, fern, the autumn beech, the muddy road"
+ },
+ "stats": {
+  "tiles": 150,
+  "heightRange": [
+   -1.76,
+   110.01
+  ],
+  "snapped": 449976,
+  "kept": 20424,
+  "snapShare": 0.957,
+  "thresholds": {
+   "dry": 0.2518,
+   "lush": 0.105,
+   "flower": 0.4596
+  }
+ }
+}
