@@ -1,0 +1,20 @@
+{
+  "name": "hold_carry",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-12.97,-6.7,-33.41]],[2,[-12.97,-6.7,-33.41]]],
+    "lowerarm_l": [[0,[-60.55,-20.08,-32.91]],[2,[-60.55,-20.08,-32.91]]],
+    "hand_l": [[0,[12.76,9.58,0.08]],[2,[12.76,9.58,0.08]]],
+    "clavicle_r": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_r": [[0,[6.41,-2.8,27.62]],[2,[6.41,-2.8,27.62]]],
+    "lowerarm_r": [[0,[-9.37,-15.15,-4.38]],[2,[-9.37,-15.15,-4.38]]],
+    "hand_r": [[0,[32.85,-22.1,3.31]],[2,[32.85,-22.1,3.31]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-08d generated (tools/animedit/gen/hero-holds.mjs)","note":"locomotion carry pose: the main weapon down-back at the side, the torch raised in front (the hold layer of src/anim/animator.js)"}
+}

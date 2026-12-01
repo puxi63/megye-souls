@@ -1,0 +1,20 @@
+{
+  "name": "gs_hold_carry",
+  "rig": "humanoid27",
+  "fps": 60,
+  "frames": 2,
+  "loop": true,
+  "keys": {
+    "clavicle_l": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_l": [[0,[-0.79,-1.06,-34.57]],[2,[-0.79,-1.06,-34.57]]],
+    "lowerarm_l": [[0,[21.13,-16.37,19.77]],[2,[21.13,-16.37,19.77]]],
+    "hand_l": [[0,[87.3,39.17,-28.13]],[2,[87.3,39.17,-28.13]]],
+    "clavicle_r": [[0,[0,0,0]],[2,[0,0,0]]],
+    "upperarm_r": [[0,[-1.49,1.32,1.54]],[2,[-1.49,1.32,1.54]]],
+    "lowerarm_r": [[0,[-99.37,31.12,70.08]],[2,[-99.37,31.12,70.08]]],
+    "hand_r": [[0,[-28.97,18.17,7.49]],[2,[-28.97,18.17,7.49]]]
+  },
+  "hips": [],
+  "events": [],
+  "source": {"author":"W-17a generated (tools/animedit/gen/hero-holds.mjs)","note":"W-17b: the greatsword shouldered — the right hand at the front of the right shoulder at chest height, the blade resting on the shoulder, back and up; the left arm free (sides.l off)"}
+}
