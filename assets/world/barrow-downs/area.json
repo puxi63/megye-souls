@@ -1,0 +1,440 @@
+{
+  "format": "souls-area-1",
+  "area": "barrow-downs",
+  "about": "W-20a/b: the playable features of the Barrow-downs slice, Z01-Z17 (TERV 3.2, 3.3, 3.6; E-15, D-09, D-37). Map metres: x east, y north, h up; world X = x, Y = h, Z = -y. The terrain itself is layout.json (W-11); the stones are assets/props/stones/barrow-downs.json (W-14); the barrow kits are src/world/barrowkit.js (W-16). W-20b adds Z10-Z17, W-20c the population, the loot and the time triggers.",
+  "date": { "hu": "Harmadkor 3018, szeptember 26.", "note": "D-09; W-46: the 26th (TERV-2 2.3: the ranger leaves Bombadil's house on the morning of the 26th)" },
+
+  "fires": [
+    { "id": "fire-1", "at": [80.3, 45], "floor": "house", "note": "Tűz-1: Bombadil's hearth on the east wall of the hall (TERV 3.2 Z01)" },
+    { "id": "fire-2", "at": [330, 345], "note": "Tűz-2: the ranger fire in the Z09 hollow (old stone ring, ash, three seat stones)" },
+    { "id": "fire-3", "at": [300, 432], "note": "W-20b: Tűz-3 (Hajnal a halom tetején) on the great mound's top (TERV 3.2 Z13, h 68): out until the banishing (data/progression.js lights: banish)" }
+  ],
+
+  "start": { "at": [71, 53.6], "yaw": 52, "note": "a new game starts in the flagged yard (TERV 3.2 Z01: 'kezdőpont az udvaron'), facing the garden gate; the last fire is Tűz-1 from the start" },
+
+  "house": {
+    "about": "Bombadil's house (TERV 3.2 Z01, E-15, D-37): 25 x 9 m, east-west axis, roof 4 m; the hall 20 x 7 m inside, 2.6 m to the ceiling; the hearth (Tűz-1) on the east wall; a table with bread and honey; windows north to the downs; the door on the north side opens on the flagged yard (12 x 8 m); a garden with a 0.8 m dry-stone wall, its gate at (110, 70).",
+    "footprint": { "x": [57.5, 82.5], "y": [40.5, 49.5] },
+    "hall": { "x": [61, 81], "y": [41.5, 48.5] },
+    "floor": 12.25,
+    "ceiling": 2.6,
+    "roof": { "rise": 4, "overhang": 0.55, "thick": 0.32 },
+    "door": { "x": [70.3, 71.7], "h": 2.1 },
+    "windows": [{ "x": [63.6, 65.0], "sill": 0.9, "top": 1.95 }, { "x": [76.0, 77.4], "sill": 0.9, "top": 1.95 }],
+    "hearth": { "x": [79.7, 81], "y": [43.7, 46.3], "h": 1.25, "mantel": 0.3 },
+    "chimney": { "x": [81.25, 82.3], "y": [44.4, 45.6], "above": 0.8 },
+    "table": { "x": [64.4, 67.6], "y": [44.35, 45.65], "h": 0.76 },
+    "benches": [{ "x": [64.6, 67.4], "y": [43.55, 43.95], "h": 0.45 }, { "x": [64.6, 67.4], "y": [46.05, 46.45], "h": 0.45 }],
+    "yard": { "x": [65, 77], "y": [49.5, 57.5], "top": 12.09 },
+    "garden": {
+      "wall": [[54, 36], [86, 36], [116, 62], [106, 75], [84, 63], [54, 60]],
+      "height": 0.8,
+      "thick": 0.45,
+      "gate": { "at": [109.85, 70], "width": 1.6, "note": "TERV 3.2: the garden gate (110, 70), the exit to the Z02 path" }
+    }
+  },
+
+  "ledge": { "at": [121.2, 73.3], "yaw": 163.3, "size": [3.2, 1.1, 0.6], "note": "TERV 3.2 Z02: the 0.6 m stone ledge across the chalk path, the jump of the tutorial lines (the hero's step is 0.3 m)" },
+
+  "trap": {
+    "about": "TERV 3.2 Z08 / 3.6 'Hamis tűz' - NOT a fire: the cold, shadowless lone stone of the saucer and the bait ring at its foot (FR I/8 the sleep under the stone; the ring bait [értelmezés]). Picking the ring up, or resting 3 s within 3 m of the stone, puts the hero to sleep (180 f black) and he wakes in the misty afternoon.",
+    "stone": "z08-lone",
+    "at": [300, 290],
+    "ring": [300.0, 288.85],
+    "radius": 3,
+    "sitS": 3,
+    "blackFrames": 180,
+    "coldRadius": 6
+  },
+
+  "rv3": {
+    "about": "TERV 3.2 Z07 / 3.6 RV-3: the wedge stone in the north wall of the small barrow's end chamber, kicked out from inside (W-16 door 'rv3-wedge'); the crawl rises to the exit on the saucer hill's south foot (270, 225).",
+    "door": "rv3-wedge",
+    "inside": { "x": [268.7, 271.3], "y": [195.4, 197.5] },
+    "outside": { "x": [269.2, 270.8], "y": [198.1, 201.5] },
+    "frames": 60
+  },
+
+  "cards": [
+    {
+      "id": "tom-song", "at": [72.0, 46.4], "radius": 1.4, "requires": "bossBanished", "learn": "bombadil-song",
+      "prompt": "Bombadil Toma dala",
+      "title": "Bombadil Toma dala",
+      "text": "Mire visszaérsz, Bombadil Toma a kandalló mellett ül és dúdol. Hallotta a dombokról a hajnalt, mondja, és megtanít egy régi dalt: ha a hideg kéz megint utánad nyúl a halmok között, ezt énekeld, és ő meghallja."
+    },
+    {
+      "id": "table", "at": [66, 45], "radius": 2.3,
+      "prompt": "Az asztal",
+      "title": "Az asztal",
+      "text": "Fehér cipó, sárga lépesméz és egy tál tejszín vár az asztalon. Aranymag friss forrásvízzel töltötte meg a kulacsodat, mielőtt kiment a kertbe. Bombadil Toma reggel dalolva indult a dombok közé, és csak ennyit mondott: a halmok között ne pihenj meg ott, ahol nem ég tűz."
+    },
+    {
+      "id": "hearth-tale", "at": [77.6, 45], "radius": 1.5,
+      "prompt": "A kandalló mellett",
+      "title": "Bombadil Toma meséje",
+      "text": "Este, a tűz mellett Bombadil Toma a régi királyokról mesélt, akik a halmok alatt nyugszanak, és a hidegről, amely Angmar felől jött a dombokra. A halmokban most valami ébredezik. Ő maga nem megy oda: az ő földje a folyóig és a dombok aljáig ér."
+    },
+    {
+      "id": "window", "at": [64.3, 47.9], "radius": 1.2,
+      "prompt": "Az ablak",
+      "title": "Kilátás a dombokra",
+      "text": "Az ablakból a dombokra látni: zöld hátak egymás mögött, a tetejükön itt-ott egy kő vagy egy halom. Északon, messze, egy hosszú halom sötét gerince fekszik a szürke ég alatt."
+    }
+  ],
+  "lines": {
+    "start": "Harmadkor 3018, szeptember 26. — Bombadil Toma háza",
+    "respawnHouse": "Mintha messziről dal szólna a dombok felől. Újra Bombadil kandallója előtt ébredsz.",
+    "rv3Kick": "Az ék-kő kirúgása",
+    "rv3Closed": "A követ belülről ékelték be",
+    "rv3Open": "Az ék-kő kifordult: szűk járat vezet felfelé.",
+    "trapSit": "Pihenés — a kő tövében",
+    "trapRing": "Felvenni: arany gyűrű",
+    "trapSleep": "Hideg zsibbadás kúszik fel a kőből. Elnehezül a szemed …",
+    "trapWake": "Köd ült a dombokra. Mennyi ideig aludtál?",
+    "valleyMist": "Fehér köd száll fel a völgy aljáról.",
+    "twoStones": "Sötétség zuhan rád a két kő között. A hangok elhalnak.",
+    "rv1Push": "A fedőkő eltolása",
+    "rv1Closed": "A követ csak a túloldalról lehet eltolni",
+    "rv1Open": "A fedőkő az útra dőlt: szabad a mélyút a kósza-tűz felé.",
+    "rv2Roll": "A kőlap elgördítése",
+    "rv2Closed": "A kőlap nem mozdul",
+    "rv2Open": "A kőlap félregördült: nyitva a bejárati folyosó.",
+    "gateBreak": "A torlasz szétbontása",
+    "gateClosed": "A torlaszt a dombok felől rakták",
+    "gateOpen": "Szétbontottad a torlaszt: szabad az út a Keleti Út felé.",
+    "t1Hit": "A kiálló kőlap megmozdult.",
+    "t1Open": "A kőlap kidőlt: fülke van mögötte.",
+    "t2Open": "A kis halom zárókője lesüllyedt."
+  },
+
+  "rv1": {
+    "about": "TERV 3.2 Z14 / 3.6 RV-1: the fallen capstone across the sunken lane where the lane cuts the south chalk scarp (layout.json W-20b) - pushed over from the forecourt side (60 f) it falls flat on the lane floor, half sunk (top 0.3 m: a step); from the Tűz-2 side it does not move. The W-14 stone z14-capstone (assets/props/stones/barrow-downs.json, at the lane's end) is moved here at load. inward: the map heading towards the forecourt (degrees clockwise from north)",
+    "stone": "z14-capstone",
+    "at": [267.9, 406.9],
+    "inward": 297.8,
+    "scale": [1.5, 1, 1],
+    "closed": { "lean": -80, "sink": -0.6, "shift": 0 },
+    "open": { "lean": 0, "sink": 0.52, "shift": 1.1 },
+    "collider": { "len": 4.6, "depth": 1.0, "h": 2.6 },
+    "reach": 2.4,
+    "frames": 60
+  },
+
+  "rv2": {
+    "about": "TERV 3.4 / 3.6 RV-2: the slab door between the entrance corridor and the antechamber (W-16 door rv2-slab), rolled aside from the antechamber (60 f); from the corridor closed",
+    "door": "rv2-slab",
+    "inside": { "x": [286.0, 287.8], "y": [430.6, 433.4] },
+    "outside": { "x": [283.6, 285.5], "y": [430.9, 433.1] },
+    "floor": 56,
+    "frames": 60
+  },
+
+  "roadGate": {
+    "about": "TERV 3.2 Z17 / 3.6 Kijárat: the barricade of stones and beams in the dike's gate gap (380, 480), broken from the downs side (90 f); from the road side it does not move",
+    "x": [376.6, 383.4],
+    "y": [479.35, 480.65],
+    "height": 2.7,
+    "inside": { "x": [376.8, 383.2], "y": [476.6, 479.3] },
+    "outside": { "x": [376.8, 383.2], "y": [480.7, 483.6] },
+    "frames": 90
+  },
+
+  "t1": {
+    "about": "TERV 3.2 Z10 / 3.6 T-1: the protruding slab of the end chamber's east wall (W-16 door t1-slab): 3 crushing or heavy blows (a blow counts when an attack with a heavy row or blunt damage reaches its active frames within `reach` m of the slab, the hero facing it) - it falls into the chamber and opens the niche",
+    "door": "t1-slab",
+    "at": [462.9, 215.0],
+    "floor": 35.1,
+    "hits": 3,
+    "reach": 2.3,
+    "frames": 40
+  },
+
+  "t2": {
+    "about": "TERV 3.2 Z15 / 3.6 T-2: the small closed barrow's slab (kit z15t2, door t2-slab) sinks once the great barrow's treasure is scattered (state.world.flags.treasureScattered, W-24); the second Westernesse dagger inside (W-17c)",
+    "door": "t2-slab",
+    "chamber": { "x": [429.0, 436.5], "y": [468.8, 471.2] },
+    "frames": 60
+  },
+
+  "t3": {
+    "about": "TERV 3.2 Z11 / 3.6 T-3: the buried crawl in the valley's west wall (kit z11t3; crouch, W-16c): found when the hero enters its chamber",
+    "chamber": { "x": [159.0, 162.0], "y": [378.5, 381.5] }
+  },
+
+  "stones": [
+    { "id": "k20-mound-stone", "shape": "menhir", "at": [395.2, 182.9], "height": 1.7, "yaw": 25, "lean": 5, "leanDir": 200, "lichen": 0.75, "note": "K-20: the stone on the top of the 20 m decoy barrow of Z06 (TERV 3.2 Z06); the loot lies behind it, away from the Z06 -> Z10 trail" }
+  ],
+
+  "blocks": [
+    { "id": "k20-ledge", "at": [312.0, 454.55], "size": [2.4, 1.3], "yaw": 90, "top": 59.0, "bottom": 57.6, "note": "K-20: a chalk ledge on the grave hill's north cliff, 3 m under the plateau edge (drop onto it; 4.1 m down to the ground)" },
+    { "id": "k20-outcrop", "at": [500.0, 405.1], "size": [1.8, 2.6], "yaw": 0, "top": 60.4, "bottom": 55.4, "taper": 0.92, "note": "K-20: a chalk stack in the hill-fort's outer ditch, 2.3 m out from the rampart crest and 0.6 m lower - a running jump from the crest (a jog lands on its near half, a sprint on its far half); 2 m over the rampart's foot, 4.3 m over the ditch" },
+    { "id": "k20-outcrop-lip", "at": [500.0, 406.18], "size": [1.6, 0.42], "yaw": 0, "top": 60.85, "bottom": 60.2, "taper": 0.85, "note": "K-20: the stack's raised north edge - the item behind it is not seen from the ditch's far side" }
+  ],
+
+  "fieldCards": {
+    "about": "W-20h (K-43, coordinates with K-39 #4 / W-20g): the text cards of the open field (features.js: the prompt within radius m and 1.4 m of the ground). The loot of the spots is in placedLoot (w20h-*), the stones and models in assets/props/field/barrow-downs.json.",
+    "list": [
+      { "id": "w20h-body", "at": [359.6, 237.4], "radius": 1.8,
+        "prompt": "A halott utazó", "title": "Halott utazó",
+        "text": "Egy utazó fekszik a fűben, arccal a föld felé; a köpenye alatt már csak csont és rozsdás csat. Nem fegyver ölte meg: a keze most is a tarisznyát szorítja, mintha a hideg ellen. A tarisznyában egy félig írt levél: „A ködben letértünk az útról. Éjjel valami kőről kőre jár a dombokon, és a nevünket suttogja…”" },
+      { "id": "w20h-camp", "at": [251.2, 251.4], "radius": 2.2,
+        "prompt": "Az elhagyott tábor", "title": "Elhagyott tábor",
+        "text": "Kihűlt hamu, egy összecsavart takaró, félbehagyott vacsora. Akik itt táboroztak, sietve mentek el, és nem hajnalban: a lábnyomok nem az út felé vezetnek, hanem a halmok közé, egyenesen, mintha valaki hívta volna őket." },
+      { "id": "w20h-cart", "at": [340.6, 467.6], "radius": 2.2,
+        "prompt": "A törött szekér", "title": "Törött szekér",
+        "text": "Egy szekér az út szélén, az egyik kereke letörve a fűben. A rakomány nagyja eltűnt; ami maradt, azt senki sem kereste. A ló nyomai keletre, Brí felé futnak, sebesen; a gazdájáé sehol." },
+      { "id": "w20h-ruin", "at": [335, 144.2], "radius": 2.6,
+        "prompt": "A régi fal", "title": "Régi fal a gerincen",
+        "text": "Faragott kövek sora a gerincen, félig a gyepbe süllyedve. Egykor őrhely állt itt, amikor még emberek lakták ezeket a dombokat, és a halmokban nyugvó királyok népe vigyázta az utakat. A fal tövében egy rozsdás nyílhegy." }
+    ]
+  },
+
+  "placedLoot": {
+    "about": "W-20b: the loot of the secrets (TERV 3.7 T-1, T-3, T-2) and the three hidden K-20 spots - placed items with the K-20 glint, picked up with E / Y, saved in state.world.pickedLoot (once per save). h: the absolute height (else the ground). requires: the secret that must be open first. The rest of the 3.7 list is W-20c's.",
+    "list": [
+      { "id": "t1-iron", "item": "smithIron", "n": 3, "at": [463.4, 215.25], "h": 35.72, "requires": "t1" },
+      { "id": "t1-chain", "item": "goldChain", "n": 1, "at": [463.4, 214.75], "h": 35.72, "requires": "t1" },
+      { "id": "t3-herbs", "item": "herbBundle", "n": 1, "at": [160.25, 378.72], "h": 31.12 },
+      { "id": "t3-chain", "item": "goldChain", "n": 1, "at": [160.95, 378.72], "h": 31.12 },
+      { "id": "t2-dagger", "item": "westernesse-dagger-2", "n": 1, "at": [435.4, 470.0], "h": 51.12, "requires": "t2" },
+      { "id": "k20-ledge", "item": "ancientWork", "n": 1, "at": [312.3, 454.5], "h": 59.0, "hidden": "ledge" },
+      { "id": "k20-outcrop", "item": "goldChain", "n": 1, "at": [500.1, 404.6], "h": 60.4, "hidden": "outcrop" },
+      { "id": "k20-stone", "item": "smithIron", "n": 2, "at": [395.5, 181.6], "hidden": "stone" },
+      { "id": "z01-tow", "item": "tow", "n": 3, "at": [65.2, 45.1], "note": "W-20c, TERV 3.7 Z01: on the table (the 2 honey breads are the progression's first-visit gift of Tűz-1)" },
+      { "id": "z03-bundle", "item": "smithIron", "n": 1, "at": [169.7, 126.3], "note": "W-20c, Z03: a forsaken bundle at the lone stone" },
+      { "id": "z04-dagger", "item": "rusty-barrow-dagger", "n": 1, "at": [235.0, 92.72], "note": "W-20c, Z04: on the stone shelf (barrowkit z04 shelf)" },
+      { "id": "z04-sword", "item": "rusty-ancient-sword", "n": 1, "at": [233.6, 95.3], "note": "W-20c, Z04: on the bier" },
+      { "id": "z07-mace", "item": "bronze-mace", "n": 1, "at": [271.9, 194.0], "note": "W-20c, Z07: at the end chamber's bier foot, SE corner (on the bier it lay inside the RV-3 kick spot)" },
+      { "id": "z07-staff", "item": "wanderer-staff", "n": 1, "at": [272.1, 196.1], "note": "W-20c [értelmezés]: the wanderer's staff (W-17d; TERV 5.6 names no place) in the Z07 end chamber, east of the bier" },
+      { "id": "z07-iron", "item": "smithIron", "n": 2, "at": [273.9, 184.4], "note": "W-20c, Z07: the east side chamber" },
+      { "id": "z09-athelas-a", "item": "athelas", "n": 1, "at": [333.6, 347.2], "note": "W-20c, Z09: on the hollow's rim (an old Dúnadan camp)" },
+      { "id": "z09-athelas-b", "item": "athelas", "n": 1, "at": [326.4, 347.4] },
+      { "id": "z09-root", "item": "athelasRoot", "n": 1, "at": [334.0, 343.0] },
+      { "id": "z10-work", "item": "ancientWork", "n": 1, "at": [460.0, 216.8], "note": "W-20c, Z10: on the end chamber's bier" },
+      { "id": "z10-iron", "item": "smithIron", "n": 2, "at": [450.0, 210.1], "note": "W-20c, Z10: the south side chamber" },
+      { "id": "z13-work", "item": "ancientWork", "n": 2, "at": [279.0, 428.0], "note": "W-20c, Z13: side chamber B of the entrance corridor" },
+      { "id": "z16-tow", "item": "tow", "n": 2, "at": [500.4, 362.3], "note": "W-20c, Z16: in the tower base (the wight E-31 guards it at night)" },
+      { "id": "z16-iron", "item": "smithIron", "n": 1, "at": [499.5, 361.6] },
+      { "id": "z16-chain", "item": "goldChain", "n": 1, "at": [500.8, 361.4] },
+      { "id": "z17-cart", "item": "smithIron", "n": 1, "at": [330.0, 500.0], "note": "W-20c, Z17: at the abandoned cart's place on the road (the cart model and the 2nd wave weapons: later)" },
+      { "id": "w20h-body-chain", "item": "goldChain", "n": 1, "at": [358.5, 235.6], "note": "W-20h: the dead traveller's purse (fieldCards w20h-body)" },
+      { "id": "w20h-body-tow", "item": "tow", "n": 1, "at": [357.6, 236.5] },
+      { "id": "w20h-camp-tow", "item": "tow", "n": 2, "at": [248.4, 253.2], "note": "W-20h: the abandoned camp's bedroll" },
+      { "id": "w20h-camp-athelas", "item": "athelas", "n": 1, "at": [251.0, 253.6] },
+      { "id": "w20h-cart-iron", "item": "smithIron", "n": 2, "at": [343.9, 467.58], "note": "W-20h: what is left of the cart's load" },
+      { "id": "w20h-ruin-iron", "item": "smithIron", "n": 1, "at": [332.8, 145.0], "note": "W-20h: at the foot of the ridge wall" },
+      { "id": "w20h-gate-work", "item": "ancientWork", "n": 1, "at": [452, 300.6], "note": "W-20h: between the fallen gate posts in the hollow" },
+      { "id": "w20h-cairn1-iron", "item": "smithIron", "n": 1, "at": [199.0, 213.6], "note": "W-20h: at the foot of the cairn (E-73 lurks in it)" },
+      { "id": "w20h-fallen2-chain", "item": "goldChain", "n": 1, "at": [344.3, 268.0], "note": "W-20h: in the hollow under the fallen stone (E-80)" },
+      { "id": "w20h-cairn4-tow", "item": "tow", "n": 2, "at": [249.0, 378.6], "note": "W-20h: at the foot of the cairn above the valley (E-81)" },
+      { "id": "w20h-stone-work", "item": "ancientWork", "n": 1, "at": [354.6, 214.6], "note": "W-20h: in the shade under the leaning stone z06-lone-c (E-82)" }
+    ]
+  },
+
+  "patrols": {
+    "about": "TERV 3.5 patrol splines (map metres; Catmull-Rom through the points, closed loops) for W-20c's population: E-30 the barrow-wight between the great stone circle and the great mound's east slope, E-31 on the hill-fort's rampart crest (a ring, the two gate gaps left out), E-50 the Black Rider on the road (Szelet+). speed m/s, listenEveryS, leash m.",
+    "list": [
+      { "id": "E-30", "type": "barrow-wight", "time": "night", "speed": 0.8, "listenEveryS": 20, "leash": 30, "closed": true,
+        "points": [[421, 459], [408, 453], [392, 448], [376, 446], [362, 444], [355, 437], [355, 427], [363, 421], [376, 428], [392, 438], [408, 449]] },
+      { "id": "E-31", "type": "barrow-wight", "time": "night", "speed": 0.8, "listenEveryS": 20, "leash": 30, "closed": true,
+        "points": [[500.0, 401.0], [505.35, 400.65], [510.61, 399.6], [515.69, 397.88], [520.5, 395.51], [524.96, 392.53], [528.99, 388.99], [532.53, 384.96], [535.51, 380.5], [537.88, 375.69], [539.6, 370.61], [540.65, 365.35], [541.0, 360.0], [540.65, 354.65], [539.6, 349.39], [537.88, 344.31], [535.51, 339.5], [532.53, 335.04], [528.99, 331.01], [524.96, 327.47], [520.5, 324.49], [515.69, 322.12], [510.61, 320.4], [505.35, 319.35], [500.0, 319.0], [494.65, 319.35], [489.39, 320.4], [484.31, 322.12], [479.5, 324.49], [475.04, 327.47], [471.01, 331.01], [467.47, 335.04], [464.49, 339.5], [462.12, 344.31], [460.4, 349.39], [459.35, 354.65], [459.0, 360.0], [459.35, 365.35], [460.4, 370.61], [462.12, 375.69], [464.49, 380.5], [467.47, 384.96], [471.01, 388.99], [475.04, 392.53], [479.5, 395.51], [484.31, 397.88], [489.39, 399.6], [494.65, 400.65]] },
+      { "id": "E-50", "type": "black-rider", "time": "always", "speed": 2.2, "leash": 0, "closed": false, "slicePlus": true,
+        "points": [[232, 500], [300, 501], [380, 500], [470, 500], [574, 500]] }
+    ]
+  },
+
+  "route": {
+    "about": "The main route Tűz-1 -> Tűz-2 (TERV 3.3: the path, the grass, the saucer's west side): hearth, door, yard, garden gate, the Z02 chalk path with its three bends, the Z03 lookout, across the rolling downs (Z06) between the decoy barrows, up the saucer hill's west side, round the bowl on its north-west rim, down to the Z09 hollow. The bench (qa/perf/modes/downs-route.mjs) and qa/area/area.mjs walk it with the real hero; an optional third number is the reach radius of that point (the door).",
+    "points": [[79.0, 45.0], [72.0, 46.6], [71.0, 47.6, 0.4], [71.0, 49.3, 0.5], [71.0, 51.5], [80.0, 55.5], [96.0, 62.5], [109.85, 70.4], [112.5, 71.3], [119.0, 72.2], [126.93, 75.08], [128.6, 76.0], [129.1, 77.6], [128.74, 78.94], [125.26, 87.06], [125.0, 89.0], [127.09, 90.84], [142.91, 95.16], [145.59, 96.51], [147.43, 98.86], [150.57, 105.14], [152.2, 107.8], [154.4, 110.2], [161.6, 116.7], [164.4, 119.4], [168, 123], [176, 134], [196, 166], [222, 202], [246, 236], [266, 266], [281, 287], [292, 306], [306, 322], [320, 337], [329.0, 344.0, 0.6]],
+    "facade": { "from": "fire-1", "to": [270, 175.5], "via": [[79.0, 45.0], [72.0, 46.6], [71.0, 47.6], [71.0, 49.3], [71.0, 51.5], [80.0, 55.5], [96.0, 62.5], [109.85, 70.4], [112.5, 71.3], [119.0, 72.2], [126.93, 75.08], [128.6, 76.0], [129.1, 77.6], [128.74, 78.94], [125.26, 87.06], [125.0, 89.0], [127.09, 90.84], [142.91, 95.16], [145.59, 96.51], [147.43, 98.86], [150.57, 105.14], [152.2, 107.8], [154.4, 110.2], [200, 140], [250, 165], [270, 175.5]] },
+    "west": { "about": "W-20b: Tűz-2 -> the misty valley (Z11) -> the two leaning stones (Z12) -> the saddle track -> the great barrow's forecourt (TERV 3.3 ~330 m); the bench downs-route2 (leg west) and qa/area/area2.mjs walk it", "points": [[329, 344], [320, 337], [310.5, 337.5], [300.5, 337.5], [290.5, 337.5], [280.5, 337.5], [273.5, 331.5], [266.5, 324.5], [259.5, 317.5], [252.5, 310.5], [245.5, 303.5], [238.5, 296.5], [231.5, 289.5], [222.5, 285.5], [212.5, 285.5], [202.5, 285.5], [192.5, 285.5], [184.5, 290.5], [182.5, 301.5], [182.5, 311.5], [182.5, 321.5], [180, 330], [180.5, 339.5], [180.5, 349.5], [180.5, 359.5], [181.5, 368.5], [183.5, 379.5], [183.5, 389.5], [183.5, 399.5], [182.5, 408.5], [182.5, 419.5], [183.5, 428.5], [184.2, 436], [185, 441], [185, 445], [185.8, 449], [187, 452], [195.5, 456.5], [200, 457], [209.5, 455.5], [218.5, 454.5], [222, 452], [231.5, 449.5], [238, 442], [244, 436], [250, 433.5], [254, 432]] },
+    "lane": { "about": "W-20b: the RV-1 sunken lane from the forecourt (through the capstone's cut) down to Tűz-2 (TERV 3.3: 120 m, <= 25 s at the sprint)", "points": [[254, 430], [250, 425], [252, 418], [259.5, 413.5], [266, 408], [268.6, 406.4], [275, 403.2], [285, 398], [300, 378], [318, 360], [324.5, 350.5], [329, 344]] },
+    "east": { "about": "W-20b: Tűz-2 -> Z10 (into the cross chamber and out) -> Z16 (through the west gate gap, the fort, out east) -> round the rampart -> Z15 -> the road gate (the bench downs-route2, leg east)", "points": [[329, 344], [320, 337], [325.5, 329.5], [332.5, 322.5], [339.5, 315.5], [346.5, 308.5], [353.5, 301.5], [360.5, 294.5], [367.5, 287.5], [374.5, 280.5], [381.5, 273.5], [388.5, 266.5], [395.5, 259.5], [402.5, 252.5], [408.5, 244.5], [415.5, 237.5], [417.5, 228.5], [424.5, 221.5], [430, 216], [436, 215], [440, 215], [445, 215], [451, 215], [445, 215], [440, 215], [433, 215.5], [430.5, 225.5], [430.5, 245.5], [430.5, 265.5], [430.5, 285.5], [430.5, 305.5], [430.5, 315.5], [436.5, 323.5], [443.5, 330.5], [449.5, 338.5], [449.5, 348.5], [449.5, 357.5], [459, 360], [478.5, 360.5], [498.5, 360.5], [519.5, 360.5], [539.5, 360.5], [550.5, 362.5], [550.5, 382.5], [543.5, 389.5], [536.5, 396.5], [528.5, 402.5], [520.5, 407.5], [511.5, 409.5], [492.5, 411.5], [482.5, 411.5], [474.5, 416.5], [462.5, 426.5], [448.5, 440.5], [434.5, 454.5], [425.5, 458.5], [420, 460], [411.5, 463.5], [402.5, 466.5], [392.5, 466.5], [383.5, 470.5], [380, 477.5]] },
+    "rv3": { "about": "the saucer top (the bowl's south rim) down to the RV-3 exit, through the crawl into the end chamber", "via": [[296, 270], [286, 252], [276, 236], [270, 227], [270, 224.6], [270, 210], [270, 198.8], [270, 196]] }
+  },
+
+  "zones": [
+    { "id": "Z01", "hu": "Bombadil háza", "at": [70, 45], "h": 12 },
+    { "id": "Z02", "hu": "Felkapaszkodó ösvény", "at": [130, 76], "h": 17 },
+    { "id": "Z03", "hu": "Kilátó-domb", "at": [170, 125], "h": 48 },
+    { "id": "Z04", "hu": "Beomlott halom", "at": [235, 95], "h": 34 },
+    { "id": "Z05", "hu": "Déli völgy és gerinc", "at": [335, 101], "h": 30 },
+    { "id": "Z06", "hu": "Hullámzó gyep", "at": [300, 200], "h": 40 },
+    { "id": "Z07", "hu": "Kis halom", "at": [270, 200], "h": 38 },
+    { "id": "Z08", "hu": "Csészealj-tető", "at": [300, 290], "h": 55 },
+    { "id": "Z09", "hu": "Kósza-tűz", "at": [330, 345], "h": 50 },
+    { "id": "Z10", "hu": "Közepes halom", "at": [455, 215], "h": 36 },
+    { "id": "Z11", "hu": "Ködös völgy", "at": [180, 370], "h": 30 },
+    { "id": "Z12", "hu": "Két dőlt kő", "at": [185, 445], "h": 34 },
+    { "id": "Z13", "hu": "Sír-domb és a nagy halom", "at": [300, 432], "h": 62 },
+    { "id": "Z14", "hu": "Mélyút", "at": [290, 390], "h": 54 },
+    { "id": "Z15", "hu": "Nagy kőkör", "at": [420, 460], "h": 52 },
+    { "id": "Z16", "hu": "Földsánc-erőd", "at": [500, 360], "h": 58 },
+    { "id": "Z17", "hu": "Töltés, kapu és a Keleti Út", "at": [380, 490], "h": 50 }
+  ],
+
+  "population": {
+    "about": "W-20c: the TERV 3.5 population (E-01...E-35; the Szelet+ E-40...E-50 and the boss are not here). Map metres, yaw = map heading (deg clockwise from north). time: always | night | mistNight (the misty afternoon and the night). mode: ambush (the barrow-dead #7, slumped among the bones) | wall (the crawling hand clings to the nearest wall) | ceiling (W-20c: the crawling hand waits on the ceiling and drops when the hero walks under it; ceil = the ceiling height over the floor). after: present only once that one was killed (E-02 rises after E-01). patrol: map points walked in turn (ping-pong; patrolRef: a closed spline of `patrols`) at the type's walk speed. drop: a guaranteed item at the remains until the hero owns it (TERV 3.7). room: the room (group size <= 3, TERV 3.5). The nav spawn groups (nav/groups.json) are written from this list by qa/area/gen-groups.mjs.",
+    "list": [
+      { "id": "E-01", "type": "barrowdead-shield", "at": [233.0, 93.4], "yaw": 60, "time": "always", "room": "z04-chamber", "drop": "round-shield", "note": "alone at the chamber's back, beyond the light shaft (first showing)" },
+      { "id": "E-02", "type": "barrowdead-shield", "at": [236.4, 93.9], "yaw": 300, "time": "always", "room": "z04-chamber", "mode": "ambush", "after": "E-01", "note": "lies among the bones; rises only after E-01's death" },
+      { "id": "E-03", "type": "barrowdead-shield", "at": [269.6, 183.0], "yaw": 0, "time": "always", "room": "z07-corridor", "patrol": [[269.6, 183.0], [269.6, 191.5]], "note": "the pair's 8.5 m beat in the corridor" },
+      { "id": "E-04", "type": "barrowdead-shield", "at": [270.5, 191.5], "yaw": 180, "time": "always", "room": "z07-corridor", "patrol": [[270.5, 191.5], [270.5, 183.0]] },
+      { "id": "E-05", "type": "barrowdead-shield", "at": [273.6, 185.0], "yaw": 270, "time": "always", "room": "z07-side-e" },
+      { "id": "E-06", "type": "barrowdead-shield", "at": [268.2, 196.0], "yaw": 180, "time": "always", "room": "z07-end", "note": "by the bier" },
+      { "id": "E-07", "type": "barrowdead-2h", "at": [268.4, 194.2], "yaw": 90, "time": "always", "room": "z07-end", "patrol": [[268.4, 194.2], [271.8, 194.2]], "note": "walks its round dragging the sword (W-13c: the drag during a slow walk)" },
+      { "id": "E-08", "type": "crawlhand", "at": [266.0, 190.6], "time": "always", "room": "z07-side-w", "mode": "wall" },
+      { "id": "E-09", "type": "crawlhand", "at": [266.2, 188.4], "time": "always", "room": "z07-side-w", "mode": "wall" },
+      { "id": "E-10", "type": "crawlhand", "at": [267.6, 190.9], "time": "always", "room": "z07-side-w" },
+      { "id": "E-11", "type": "barrowdead-shield", "at": [441.8, 214.6], "yaw": 90, "time": "always", "room": "z10-corridor", "patrol": [[441.8, 214.6], [447.6, 214.6]] },
+      { "id": "E-12", "type": "barrowdead-shield", "at": [447.6, 215.4], "yaw": 270, "time": "always", "room": "z10-corridor", "patrol": [[447.6, 215.4], [441.8, 215.4]] },
+      { "id": "E-25", "type": "crawlhand", "at": [444.6, 215.0], "yaw": 270, "time": "always", "room": "z10-corridor", "mode": "ceiling", "ceil": 2.8, "note": "K-20 / E-25: on the corridor ceiling, drops when the hero walks under it" },
+      { "id": "E-16", "type": "barrowdead-2h", "at": [451.4, 215.0], "yaw": 270, "time": "always", "room": "z10-cross", "drop": "ancient-greatsword", "note": "stands in the cross chamber's middle" },
+      { "id": "E-26", "type": "crawlhand", "at": [450.0, 215.5], "yaw": 270, "time": "always", "room": "z10-cross", "mode": "ceiling", "ceil": 3.0, "note": "over E-16, by the chamber's entry" },
+      { "id": "E-13", "type": "barrowdead-shield", "at": [451.0, 219.4], "yaw": 180, "time": "always", "room": "z10-side-n" },
+      { "id": "E-14", "type": "barrowdead-shield", "at": [451.0, 210.6], "yaw": 0, "time": "always", "room": "z10-side-s" },
+      { "id": "E-22", "type": "crawlhand", "at": [452.2, 211.8], "time": "always", "room": "z10-side-s" },
+      { "id": "E-15", "type": "barrowdead-shield", "at": [459.4, 214.0], "yaw": 270, "time": "always", "room": "z10-end" },
+      { "id": "E-20", "type": "barrowdead-2h", "at": [461.6, 214.6], "yaw": 270, "time": "always", "room": "z10-end", "note": "by the bier" },
+      { "id": "E-21", "type": "crawlhand", "at": [462.4, 212.9], "time": "always", "room": "z10-end" },
+      { "id": "E-32", "type": "barrowdead-2h", "at": [254.0, 428.5], "yaw": 270, "time": "always", "room": "z13-forecourt" },
+      { "id": "E-33", "type": "barrowdead-2h", "at": [254.0, 435.5], "yaw": 270, "time": "always", "room": "z13-forecourt" },
+      { "id": "E-34", "type": "barrowdead-guard", "at": [283.6, 431.5], "yaw": 270, "time": "always", "room": "z13-corridor", "drop": "cardolan-mail", "note": "one-time elite, facing west (the hero from the slab door sees its back)" },
+      { "id": "E-35", "type": "barrowdead-guard", "at": [283.6, 432.5], "yaw": 270, "time": "always", "room": "z13-corridor", "drop": "bronze-circlet" },
+      { "id": "E-17", "type": "crawlhand", "at": [297.4, 292.4], "time": "night", "room": "z08-stone" },
+      { "id": "E-18", "type": "crawlhand", "at": [302.8, 292.2], "time": "night", "room": "z08-stone" },
+      { "id": "E-19", "type": "crawlhand", "at": [300.3, 287.0], "time": "night", "room": "z08-stone" },
+      { "id": "E-23", "type": "barrowdead-shield", "at": [270.5, 173.5], "yaw": 180, "time": "night", "room": "z07-forecourt" },
+      { "id": "E-24a", "type": "barrowdead-shield", "at": [434.0, 213.4], "yaw": 270, "time": "night", "room": "z10-forecourt" },
+      { "id": "E-24b", "type": "barrowdead-shield", "at": [434.0, 216.6], "yaw": 270, "time": "night", "room": "z10-forecourt" },
+      { "id": "E-27", "type": "crawlhand", "at": [179.0, 326.0], "time": "mistNight", "room": "z11-valley" },
+      { "id": "E-28", "type": "crawlhand", "at": [181.5, 334.0], "time": "mistNight", "room": "z11-valley" },
+      { "id": "E-30", "type": "wight", "at": [421.0, 459.0], "yaw": 250, "time": "night", "room": "z15-circle", "patrolRef": "E-30", "note": "returns until the great barrow's treasure is scattered (flags.treasureScattered)" },
+      { "id": "E-31", "type": "wight", "at": [500.0, 401.0], "yaw": 90, "time": "night", "room": "z16-rampart", "patrolRef": "E-31" }
+    ],
+    "field": {
+      "about": "W-20h (K-41) [értelmezés]: the barrow-dead out on the open downs in the mist and at night (time mistNight; by day the sunlight crumbles them, so they are not there). Groups of 2-3 at the standing stones, the dead traveller, the Z12 two stones and the broken cart on the road verge; two patrols walk between the barrows (Z04 -> Z07, Z07 -> Z10). leash: how far from the group's point (m) the chase may go (population.js moves the brain's home after the hero inside it). Same fields as the list; ids E-61 ... E-72 (not TERV 3.5 numbers). W-20h day (the user, 2026-11-17: occasional encounters by day too, every ~60-90 s of walking, each guarding something): E-73 ... E-81 crawling hands lurking in cairns, long grass, under stones, the cart and the body (mode lurk: hidden under the ground line, they leap when the hero comes within 3 m), E-82 / E-83 barrow-dead in deep shade (shade: m of shade around the point, beyond it the sun crumbles them; a barrow's own passage counts as shade) [értelmezés]. K-48: E-84 ... E-86 shades (árnyharcos) drift in the mist only (time mist) between the barrows and the standing stones. W-13d (K-48 / K-52): E-90 ... E-106 the brigand bands B1 ... B5 by day (time day: morning, noon, dawn) at the cart, the road west, the abandoned camp, the Z09 fire and the Z06 meadow; `band` = the band id (alarm, encircling, archers behind); at mist / nightfall a member that is not fighting walks to its band's camp (bands.<id>.camp) and goes. W-13e (K-48; the user 2026-11-19): E-110 ... E-124 the orc raiders: O1 ... O3 by night and in the mist (time mistNight: big orc + small orcs + archer) on the Z05 south ridge, the Z05/Z06 ruin-wall ridge and the Z03 lookout hill; O4 / O5 by day (time day: small orcs and an archer only — the big ones never come out by day) on the east meadow and the Z05 valley floor; the bands' camps are their lairs (at dawn / mist fall a calm member slinks there and goes; a big orc caught in the light breaks off and runs there). Kept clear of the brigands' day bands, the Black Rider's road band (y 446-516) and the great barrow's forecourt. W-13f (K-48): E-150 ... E-159 the wolf packs W1 ... W3 (W-13g: at any time — time always for the leader and 1-2 wolves, the rest time night: by day and in the mist 2-3, at night 3-4) on the east side of the Z06 meadow, the east meadow and the slope between the saucer and the sunken lane, kept clear of the day bands; `band` = the pack id (src/actors/wolf/pack.js: the howl, the ring, 2 biting at once per pack); the bands' camps are their dens (at dawn a calm pack slinks there and goes).",
+      "list": [
+        { "id": "E-61", "type": "barrowdead-shield", "at": [318.0, 100.0], "yaw": 250, "time": "mistNight", "room": "out-z05-stone", "leash": 36, "note": "at the Z05 lone stone in the valley" },
+        { "id": "E-62", "type": "barrowdead-2h", "at": [322.0, 104.0], "yaw": 200, "time": "mistNight", "room": "out-z05-stone", "leash": 36 },
+        { "id": "E-63", "type": "barrowdead-shield", "at": [361.0, 238.0], "yaw": 220, "time": "mistNight", "room": "out-z06-traveller", "leash": 36, "note": "over the dead traveller (W-20h fieldCards)" },
+        { "id": "E-64", "type": "barrowdead-2h", "at": [356.0, 239.5], "yaw": 160, "time": "mistNight", "room": "out-z06-traveller", "leash": 36 },
+        { "id": "E-65", "type": "barrowdead-shield", "at": [192.0, 452.0], "yaw": 180, "time": "mistNight", "room": "out-z12-stones", "leash": 34, "note": "at the two leaning stones, the head of the misty valley" },
+        { "id": "E-66", "type": "barrowdead-shield", "at": [196.8, 452.0], "yaw": 200, "time": "mistNight", "room": "out-z12-stones", "leash": 34 },
+        { "id": "E-67", "type": "barrowdead-2h", "at": [191.0, 454.5], "yaw": 160, "time": "mistNight", "room": "out-z12-stones", "leash": 34 },
+        { "id": "E-68", "type": "barrowdead-shield", "at": [335.7, 466.0], "yaw": 90, "time": "mistNight", "room": "out-z17-cart", "leash": 36, "note": "the broken cart on the road verge" },
+        { "id": "E-69", "type": "barrowdead-2h", "at": [351.0, 466.0], "yaw": 270, "time": "mistNight", "room": "out-z17-cart", "leash": 36 },
+        { "id": "E-70", "type": "barrowdead-shield", "at": [250.0, 100.0], "yaw": 10, "time": "mistNight", "room": "out-patrol-z04-z07", "leash": 40, "patrol": [[250.0, 100.0], [256.0, 130.0], [262.0, 160.0]], "note": "walks between the Z04 and the Z07 mounds" },
+        { "id": "E-71", "type": "barrowdead-2h", "at": [290.0, 190.0], "yaw": 80, "time": "mistNight", "room": "out-patrol-z07-z10", "leash": 40, "patrol": [[290.0, 190.0], [348.7, 202.8], [420.0, 214.0]], "note": "the pair walks between the Z07 and the Z10 mounds" },
+        { "id": "E-72", "type": "barrowdead-shield", "at": [300.0, 194.0], "yaw": 80, "time": "mistNight", "room": "out-patrol-z07-z10", "leash": 40, "patrol": [[300.0, 194.0], [348.7, 202.8], [410.0, 210.0]] },
+        { "id": "E-73", "type": "crawlhand", "at": [203.0, 215.0], "yaw": 270, "time": "always", "room": "day-cairn1", "mode": "lurk", "note": "W-20h day [értelmezés]: in the cairn's stones; guards the cairn's iron (w20h-cairn1-iron)" },
+        { "id": "E-74", "type": "crawlhand", "at": [253.5, 254.5], "yaw": 200, "time": "always", "room": "day-camp", "mode": "lurk", "note": "W-20h day [értelmezés]: in the long grass around the abandoned camp (its card and loot)" },
+        { "id": "E-75", "type": "crawlhand", "at": [247.0, 249.5], "yaw": 40, "time": "always", "room": "day-camp", "mode": "lurk", "note": "W-20h day: the camp's second hand (guards the bedroll's loot w20h-camp-tow)" },
+        { "id": "E-76", "type": "crawlhand", "at": [359.2, 234.8], "yaw": 300, "time": "always", "room": "day-traveller", "mode": "lurk", "note": "W-20h day [értelmezés]: under the dead traveller's cloak (his card and purse)" },
+        { "id": "E-77", "type": "crawlhand", "at": [343.6, 470.5], "yaw": 180, "time": "always", "room": "day-cart", "mode": "lurk", "note": "W-20h day [értelmezés]: under the broken cart (its card and load)" },
+        { "id": "E-78", "type": "crawlhand", "at": [333.0, 147.2], "yaw": 90, "time": "always", "room": "day-ruin-ridge", "mode": "lurk", "note": "W-20h day [értelmezés]: in the rubble of the ridge wall (its card, the iron at its foot, the view over the Z05 valley)" },
+        { "id": "E-79", "type": "crawlhand", "at": [452.6, 297.2], "yaw": 0, "time": "always", "room": "day-ruin-gate", "mode": "lurk", "note": "W-20h day [értelmezés]: under the fallen lintel of the gate posts (guards the ancient work between them, w20h-gate-work)" },
+        { "id": "E-80", "type": "crawlhand", "at": [343.5, 269.0], "yaw": 220, "time": "always", "room": "day-fallen-stone", "mode": "lurk", "note": "W-20h day [értelmezés]: in the hollow under the fallen standing stone (w20h-fallen2-chain)" },
+        { "id": "E-81", "type": "crawlhand", "at": [252.8, 380.0], "yaw": 270, "time": "always", "room": "day-cairn4", "mode": "lurk", "note": "W-20h day [értelmezés]: in the cairn above the misty valley (w20h-cairn4-tow, the view down the valley)" },
+        { "id": "E-82", "type": "barrowdead-shield", "at": [354.0, 213.0], "yaw": 240, "time": "always", "room": "day-z06-shade", "mode": "ambush", "shade": 3.0, "note": "W-20h day [értelmezés]: slumped in the deep shade under the leaning standing stone z06-lone-c; in the sun beyond 3 m it crumbles; guards w20h-stone-work (Z12 is no day spot: the valley trigger brings the mist there)" },
+        { "id": "E-83", "type": "barrowdead-shield", "at": [241.5, 95.0], "yaw": 90, "time": "always", "room": "z04-corridor", "note": "W-20h day [értelmezés]: lurks in the Z04 entrance passage, in the shade of the mouth (guards the way to the Z04 chamber's loot); out in the sun it crumbles" },
+        { "id": "E-84", "type": "shade", "at": [285.0, 175.0], "yaw": 100, "time": "mist", "room": "mist-shades-z07", "patrol": [[285.0, 175.0], [305.0, 170.0], [330.0, 180.0]], "note": "W-20h / K-48 [értelmezés]: shades drift in the mist between the Z07 mound and the Z06 standing stones (fog only)" },
+        { "id": "E-85", "type": "shade", "at": [288.0, 172.0], "yaw": 100, "time": "mist", "room": "mist-shades-z07", "patrol": [[288.0, 172.0], [306.0, 167.0], [327.0, 177.0]] },
+        { "id": "E-86", "type": "shade", "at": [312.0, 318.0], "yaw": 200, "time": "mist", "room": "mist-shades-z08", "patrol": [[312.0, 318.0], [300.0, 350.0], [290.0, 380.0]], "note": "W-20h / K-48 [értelmezés]: below the saucer, towards the sunken lane and the great mound (fog only)" },
+        { "id": "E-90", "type": "brigand-knife", "at": [338.0, 461.5], "yaw": 20, "time": "day", "room": "day-b1-cart", "band": "B1", "note": "W-13d / K-52 [értelmezés]: the band at the broken cart on the East Road verge — picking over the load" },
+        { "id": "E-91", "type": "brigand-club", "at": [345.5, 463.0], "yaw": 330, "time": "day", "room": "day-b1-cart", "band": "B1" },
+        { "id": "E-92", "type": "brigand-spear", "at": [340.5, 458.0], "yaw": 0, "time": "day", "room": "day-b1-cart", "band": "B1" },
+        { "id": "E-93", "type": "brigand-archer", "at": [349.0, 456.0], "yaw": 310, "time": "day", "room": "day-b1-cart", "band": "B1", "note": "on the bank above the road, watching west" },
+        { "id": "E-94", "type": "brigand-club", "at": [301.0, 474.5], "yaw": 90, "time": "day", "room": "day-b2-road", "band": "B2", "note": "W-13d: the western stretch of the road — a waylaying party" },
+        { "id": "E-95", "type": "brigand-maul", "at": [303.5, 477.5], "yaw": 80, "time": "day", "room": "day-b2-road", "band": "B2" },
+        { "id": "E-96", "type": "brigand-archer", "at": [302.0, 472.0], "yaw": 100, "time": "day", "room": "day-b2-road", "band": "B2" },
+        { "id": "E-97", "type": "brigand-knife", "at": [259.0, 256.5], "yaw": 250, "time": "day", "room": "day-b3-camp", "band": "B3", "note": "W-13d: the abandoned camp taken over by day (the crawling hands still lurk in its grass)" },
+        { "id": "E-98", "type": "brigand-spear", "at": [262.5, 252.0], "yaw": 230, "time": "day", "room": "day-b3-camp", "band": "B3" },
+        { "id": "E-99", "type": "brigand-club", "at": [257.0, 249.0], "yaw": 280, "time": "day", "room": "day-b3-camp", "band": "B3" },
+        { "id": "E-100", "type": "brigand-maul", "at": [263.5, 259.5], "yaw": 240, "time": "day", "room": "day-b3-camp", "band": "B3" },
+        { "id": "E-101", "type": "brigand-knife", "at": [320.0, 337.0], "yaw": 170, "time": "day", "room": "day-b4-fire", "band": "B4", "note": "W-13d: near the Z09 wanderer fire (≥ 20 m from Tűz-2)" },
+        { "id": "E-102", "type": "brigand-spear", "at": [323.5, 340.0], "yaw": 190, "time": "day", "room": "day-b4-fire", "band": "B4" },
+        { "id": "E-103", "type": "brigand-archer", "at": [326.0, 334.0], "yaw": 200, "time": "day", "room": "day-b4-fire", "band": "B4" },
+        { "id": "E-104", "type": "brigand-knife", "at": [314.0, 214.0], "yaw": 130, "time": "day", "room": "day-b5-meadow", "band": "B5", "note": "W-13d: two knife men and an archer in the rolling Z06 grass — the flankers" },
+        { "id": "E-105", "type": "brigand-knife", "at": [318.0, 218.5], "yaw": 150, "time": "day", "room": "day-b5-meadow", "band": "B5" },
+        { "id": "E-106", "type": "brigand-archer", "at": [311.5, 223.0], "yaw": 140, "time": "day", "room": "day-b5-meadow", "band": "B5" },
+        { "id": "E-110", "type": "orc-big", "at": [380.0, 50.0], "yaw": 200, "time": "mistNight", "room": "night-o1-ridge", "band": "O1" },
+        { "id": "E-111", "type": "orc-small", "at": [376.5, 53.5], "yaw": 180, "time": "mistNight", "room": "night-o1-ridge", "band": "O1" },
+        { "id": "E-112", "type": "orc-small", "at": [384.0, 54.0], "yaw": 220, "time": "mistNight", "room": "night-o1-ridge", "band": "O1" },
+        { "id": "E-113", "type": "orc-archer", "at": [379.0, 44.5], "yaw": 200, "time": "mistNight", "room": "night-o1-ridge", "band": "O1" },
+        { "id": "E-114", "type": "orc-big", "at": [380.0, 140.0], "yaw": 250, "time": "mistNight", "room": "night-o2-ruinwall", "band": "O2" },
+        { "id": "E-115", "type": "orc-small", "at": [376.0, 136.5], "yaw": 230, "time": "mistNight", "room": "night-o2-ruinwall", "band": "O2" },
+        { "id": "E-116", "type": "orc-archer", "at": [386.0, 143.5], "yaw": 250, "time": "mistNight", "room": "night-o2-ruinwall", "band": "O2" },
+        { "id": "E-117", "type": "orc-big", "at": [170.0, 125.0], "yaw": 90, "time": "mistNight", "room": "night-o3-lookout", "band": "O3" },
+        { "id": "E-118", "type": "orc-small", "at": [173.5, 121.5], "yaw": 70, "time": "mistNight", "room": "night-o3-lookout", "band": "O3" },
+        { "id": "E-119", "type": "orc-small", "at": [166.5, 128.5], "yaw": 110, "time": "mistNight", "room": "night-o3-lookout", "band": "O3" },
+        { "id": "E-120", "type": "orc-small", "at": [455.0, 262.0], "yaw": 250, "time": "day", "room": "day-o4-eastmeadow", "band": "O4" },
+        { "id": "E-121", "type": "orc-small", "at": [459.0, 266.5], "yaw": 230, "time": "day", "room": "day-o4-eastmeadow", "band": "O4" },
+        { "id": "E-122", "type": "orc-archer", "at": [462.5, 258.0], "yaw": 250, "time": "day", "room": "day-o4-eastmeadow", "band": "O4" },
+        { "id": "E-123", "type": "orc-small", "at": [398.0, 96.0], "yaw": 200, "time": "day", "room": "day-o5-valley", "band": "O5" },
+        { "id": "E-124", "type": "orc-archer", "at": [402.5, 92.0], "yaw": 210, "time": "day", "room": "day-o5-valley", "band": "O5" },
+        { "id": "E-150", "type": "wolf-leader", "at": [335.0, 250.0], "yaw": 200, "time": "always", "room": "w1-meadow", "band": "W1", "note": "W-13f / K-48 [értelmezés]; W-13g (the user: wolves at any time): a pack on the east side of the Z06 rolling grass, clear of the brigands B5 (~35 m); by day and in the mist the leader + 1, at night the third joins" },
+        { "id": "E-151", "type": "wolf", "at": [331.5, 253.0], "yaw": 170, "time": "always", "room": "w1-meadow", "band": "W1" },
+        { "id": "E-152", "type": "wolf", "at": [338.5, 253.5], "yaw": 220, "time": "night", "room": "w1-meadow", "band": "W1" },
+        { "id": "E-153", "type": "wolf-leader", "at": [490.0, 280.0], "yaw": 250, "time": "always", "room": "w2-eastmeadow", "band": "W2", "note": "W-13f / W-13g: the big pack of the east meadow, moved east of the orcs O4 (~34 m); by day 3, at night 4" },
+        { "id": "E-154", "type": "wolf", "at": [486.0, 283.5], "yaw": 230, "time": "always", "room": "w2-eastmeadow", "band": "W2" },
+        { "id": "E-155", "type": "wolf", "at": [493.5, 284.0], "yaw": 260, "time": "always", "room": "w2-eastmeadow", "band": "W2" },
+        { "id": "E-156", "type": "wolf", "at": [488.0, 276.0], "yaw": 280, "time": "night", "room": "w2-eastmeadow", "band": "W2" },
+        { "id": "E-157", "type": "wolf-leader", "at": [290.0, 318.0], "yaw": 20, "time": "always", "room": "w3-slope", "band": "W3", "note": "W-13f / W-13g: on the slope between the saucer and the sunken lane, ~48 m from Tűz-2, clear of the brigands B4; by day 2, at night 3" },
+        { "id": "E-158", "type": "wolf", "at": [286.5, 315.0], "yaw": 350, "time": "always", "room": "w3-slope", "band": "W3" },
+        { "id": "E-159", "type": "wolf", "at": [293.5, 314.5], "yaw": 40, "time": "night", "room": "w3-slope", "band": "W3" }
+      ],
+      "bands": {
+        "B1": { "camp": [318.0, 452.0], "room": "day-b1-cart" },
+        "B2": { "camp": [288.0, 488.0], "room": "day-b2-road" },
+        "B3": { "camp": [236.0, 262.0], "room": "day-b3-camp" },
+        "B4": { "camp": [334.0, 350.0], "room": "day-b4-fire" },
+        "B5": { "camp": [300.0, 232.0], "room": "day-b5-meadow" },
+        "O1": { "camp": [395.0, 35.0], "room": "night-o1-ridge" },
+        "O2": { "camp": [400.0, 128.0], "room": "night-o2-ruinwall" },
+        "O3": { "camp": [155.0, 112.0], "room": "night-o3-lookout" },
+        "O4": { "camp": [472.0, 248.0], "room": "day-o4-eastmeadow" },
+        "O5": { "camp": [412.0, 82.0], "room": "day-o5-valley" },
+        "W1": { "camp": [350.0, 262.0], "room": "w1-meadow" },
+        "W2": { "camp": [502.0, 292.0], "room": "w2-eastmeadow" },
+        "W3": { "camp": [280.0, 306.0], "room": "w3-slope" }
+      }
+    }
+  },
+
+  "barrowSites": [
+    { "id": "z04", "at": [235, 95], "r": 9, "note": "W-20c → W-22 #6 (ctx.barrowSites): the mounds a wight summons crawling hands near (within 15 m of r)" },
+    { "id": "z07", "at": [270, 200], "r": 14 },
+    { "id": "z10", "at": [455, 215], "r": 16 },
+    { "id": "z13", "at": [300, 432], "r": 30 },
+    { "id": "z15t2", "at": [435, 470], "r": 5 }
+  ],
+
+  "tutorial": {
+    "about": "W-20c: the tutorial lines (TERV 3.2 Z02, Z04; K-19, K-25, K-18/K-22): shown once per save (state.world.flags.tut), when the hero enters the circle (at, r) or on an event. {command} = the button glyph of the player's current device (src/ui/text.js).",
+    "list": [
+      { "id": "move", "at": [104, 64], "r": 7, "text": "{move} Mozgás · {look} Kamera · {sprint} tartva: futás" },
+      { "id": "jump", "at": [119.0, 78.0], "r": 6, "text": "{jump} Ugrás: fel a kőpadkára" },
+      { "id": "lock", "at": [246.5, 95.0], "r": 5, "text": "{lockOn} Célpont rögzítése · {roll} Gurulás · {light} Ütés · {heavy} Erős ütés" },
+      { "id": "guard", "at": [238.5, 95.0], "r": 2.5, "text": "{offhand} Védekezés a bal kézzel · a sírhalott a napfénysávban elporlad: csald a fénybe" },
+      { "id": "flask", "event": "hurt", "text": "{useItem} Ivás a kulacsból · tűznél újratöltődik" },
+      { "id": "pickup", "event": "glint", "text": "A halvány csillogás zsákmányt jelöl · {interact} Felvenni" },
+      { "id": "crouch-rv3", "at": [270.0, 197.2], "r": 1.8, "text": "{crouch} Guggolás: a szűk járatokon csak így férsz át" },
+      { "id": "crouch-t3", "at": [168.0, 380.0], "r": 3.0, "text": "{crouch} Guggolás: a szűk járatokon csak így férsz át" },
+      { "id": "twohand", "at": [270.0, 178.5], "r": 3.0, "text": "{twoHand} Kétkezes fogás: erősebb ütés, a pajzs és a fáklya az övre kerül" },
+      { "id": "stomp", "event": "flipped", "text": "A kúszó kar a hátára fordult · {light} Taposás" },
+      { "id": "parry", "event": "shieldUp", "text": "{offhand} a csapás pillanatában: hárítás · utána {light}: riposzt" },
+      { "id": "staff", "event": "staff", "text": "Öreg vándorbot · {equipment} a bal kézbe téve {offhand}: varázslat (ének váltása: {throwStone})" },
+      { "id": "night", "event": "night", "text": "Éjjel újak járnak a dombokon. A fáklya az övön is ég, tűznél feltöltődik" }
+    ]
+  },
+
+  "debugEnemies": {
+    "about": "&enemies=1 (debug only; the real population is W-20c): a few placeholders on the route",
+    "list": [
+      { "type": "barrowdead-shield", "at": [248, 96], "yaw": 270 },
+      { "type": "barrowdead-shield", "at": [240, 228], "yaw": 200 },
+      { "type": "barrowdead-2h", "at": [270, 172], "yaw": 180 }
+    ]
+  }
+}
